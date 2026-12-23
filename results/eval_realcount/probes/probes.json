@@ -1,0 +1,23 @@
+{
+  "P1_window_presence": {
+    "acc_cv": 0.7279,
+    "acc_folds": [
+      0.679,
+      0.6538,
+      0.9294,
+      0.5422,
+      0.8353
+    ],
+    "majority_baseline": 0.7136,
+    "n_windows": 412,
+    "visible_rate": 0.7136
+  },
+  "P2_global_count": {
+    "acc_cv": 0.3333,
+    "duration_only_baseline": 0.3333,
+    "permutation_mean": 0.3667,
+    "permutation_p95": 0.5583,
+    "chance": 0.3333,
+    "n": 18
+  }
+}

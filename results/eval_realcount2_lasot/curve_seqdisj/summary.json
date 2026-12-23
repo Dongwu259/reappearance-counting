@@ -1,0 +1,142 @@
+{
+  "n_clips": 16,
+  "n_valid": 46,
+  "variants": {
+    "gt": {
+      "n": 2,
+      "acc": 0.5,
+      "by_k": {
+        "1": "1/1",
+        "2": "0/1"
+      },
+      "slot_acc": 1.0,
+      "boundary_f1": 1.0,
+      "absent_recall": 1.0,
+      "pred_dist": {
+        "A": 2
+      }
+    },
+    "gt_flip_10": {
+      "n": 2,
+      "acc": 0.0,
+      "by_k": {
+        "1": "0/1",
+        "2": "0/1"
+      },
+      "slot_acc": 0.8778,
+      "boundary_f1": 0.7333,
+      "absent_recall": 0.75,
+      "pred_dist": {
+        "B": 1,
+        "A": 1
+      }
+    },
+    "gt_flip_20": {
+      "n": 2,
+      "acc": 0.5,
+      "by_k": {
+        "1": "1/1",
+        "2": "0/1"
+      },
+      "slot_acc": 0.8703,
+      "boundary_f1": 0.7222,
+      "absent_recall": 1.0,
+      "pred_dist": {
+        "A": 2
+      }
+    },
+    "gt_flip_30": {
+      "n": 2,
+      "acc": 0.0,
+      "by_k": {
+        "1": "0/1",
+        "2": "0/1"
+      },
+      "slot_acc": 0.6482,
+      "boundary_f1": 0.6222,
+      "absent_recall": 1.0,
+      "pred_dist": {
+        "B": 1,
+        "A": 1
+      }
+    },
+    "gt_all_present": {
+      "n": 2,
+      "acc": 0.0,
+      "by_k": {
+        "1": "0/1",
+        "2": "0/1"
+      },
+      "slot_acc": 0.9334,
+      "boundary_f1": 1.0,
+      "absent_recall": 0.5,
+      "pred_dist": {
+        "C": 1,
+        "A": 1
+      }
+    },
+    "gt_no_transitions": {
+      "n": 2,
+      "acc": 0.5,
+      "by_k": {
+        "1": "1/1",
+        "2": "0/1"
+      },
+      "slot_acc": 0.8778,
+      "boundary_f1": 0.0,
+      "absent_recall": 1.0,
+      "pred_dist": {
+        "A": 1,
+        "C": 1
+      }
+    },
+    "head": {
+      "n": 2,
+      "acc": 0.5,
+      "by_k": {
+        "1": "1/1",
+        "2": "0/1"
+      },
+      "slot_acc": 0.737,
+      "boundary_f1": 0.25,
+      "absent_recall": 0.5,
+      "pred_dist": {
+        "A": 2
+      }
+    },
+    "head_patch_absences": {
+      "n": 16,
+      "acc": 0.5625,
+      "by_k": {
+        "1": "3/7",
+        "2": "4/6",
+        "3": "2/3"
+      },
+      "slot_acc": 0.6264,
+      "boundary_f1": 0.2939,
+      "absent_recall": 1.0,
+      "pred_dist": {
+        "A": 4,
+        "C": 6,
+        "B": 6
+      }
+    },
+    "head_patch_both": {
+      "n": 16,
+      "acc": 0.6875,
+      "by_k": {
+        "1": "4/7",
+        "2": "4/6",
+        "3": "3/3"
+      },
+      "slot_acc": 0.7961,
+      "boundary_f1": 0.832,
+      "absent_recall": 1.0,
+      "pred_dist": {
+        "A": 7,
+        "B": 4,
+        "C": 5
+      }
+    }
+  }
+}

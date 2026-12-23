@@ -1,0 +1,245 @@
+{"class": "跳舞的人", "seq": "ballet", "uncertain": false, "n_frames": 1389, "k": 2, "f0": 879, "f1": 1086, "strict_start": false, "episodes": [[894, 1086], [1041, 1086]]}
+{"class": "跳舞的人", "seq": "ballet", "uncertain": false, "n_frames": 1389, "k": 2, "f0": 1026, "f1": 1238, "strict_start": false, "episodes": [[1041, 1238], [1193, 1238]]}
+{"class": "跳舞的人", "seq": "ballet", "uncertain": false, "n_frames": 1389, "k": 2, "f0": 1178, "f1": 1386, "strict_start": false, "episodes": [[1193, 1386], [1341, 1386]]}
+{"class": "跳舞的人", "seq": "ballet", "uncertain": false, "n_frames": 1389, "k": 2, "f0": 863, "f1": 1086, "strict_start": true, "episodes": [[894, 1086], [1041, 1086]]}
+{"class": "跳舞的人", "seq": "ballet", "uncertain": false, "n_frames": 1389, "k": 2, "f0": 1014, "f1": 1238, "strict_start": true, "episodes": [[1041, 1238], [1193, 1238]]}
+{"class": "跳舞的人", "seq": "ballet", "uncertain": false, "n_frames": 1389, "k": 2, "f0": 1165, "f1": 1386, "strict_start": true, "episodes": [[1193, 1386], [1341, 1386]]}
+{"class": "跳舞的人", "seq": "ballet", "uncertain": false, "n_frames": 1389, "k": 3, "f0": 734, "f1": 1086, "strict_start": false, "episodes": [[749, 1086], [894, 1086], [1041, 1086]]}
+{"class": "跳舞的人", "seq": "ballet", "uncertain": false, "n_frames": 1389, "k": 3, "f0": 879, "f1": 1238, "strict_start": false, "episodes": [[894, 1238], [1041, 1238], [1193, 1238]]}
+{"class": "跳舞的人", "seq": "ballet", "uncertain": false, "n_frames": 1389, "k": 3, "f0": 1026, "f1": 1386, "strict_start": false, "episodes": [[1041, 1386], [1193, 1386], [1341, 1386]]}
+{"class": "跳舞的人", "seq": "ballet", "uncertain": false, "n_frames": 1389, "k": 3, "f0": 710, "f1": 1086, "strict_start": true, "episodes": [[749, 1086], [894, 1086], [1041, 1086]]}
+{"class": "跳舞的人", "seq": "ballet", "uncertain": false, "n_frames": 1389, "k": 3, "f0": 863, "f1": 1238, "strict_start": true, "episodes": [[894, 1238], [1041, 1238], [1193, 1238]]}
+{"class": "跳舞的人", "seq": "ballet", "uncertain": false, "n_frames": 1389, "k": 3, "f0": 1014, "f1": 1386, "strict_start": true, "episodes": [[1041, 1386], [1193, 1386], [1341, 1386]]}
+{"class": "自行车", "seq": "bicycle", "uncertain": false, "n_frames": 2842, "k": 2, "f0": 2223, "f1": 2440, "strict_start": false, "episodes": [[2238, 2440], [2395, 2440]]}
+{"class": "自行车", "seq": "bicycle", "uncertain": false, "n_frames": 2842, "k": 2, "f0": 2380, "f1": 2583, "strict_start": false, "episodes": [[2395, 2583], [2538, 2583]]}
+{"class": "自行车", "seq": "bicycle", "uncertain": false, "n_frames": 2842, "k": 2, "f0": 2523, "f1": 2740, "strict_start": false, "episodes": [[2538, 2740], [2695, 2740]]}
+{"class": "自行车", "seq": "bicycle", "uncertain": false, "n_frames": 2842, "k": 2, "f0": 2214, "f1": 2440, "strict_start": true, "episodes": [[2238, 2440], [2395, 2440]]}
+{"class": "自行车", "seq": "bicycle", "uncertain": false, "n_frames": 2842, "k": 2, "f0": 2364, "f1": 2583, "strict_start": true, "episodes": [[2395, 2583], [2538, 2583]]}
+{"class": "自行车", "seq": "bicycle", "uncertain": false, "n_frames": 2842, "k": 2, "f0": 2514, "f1": 2740, "strict_start": true, "episodes": [[2538, 2740], [2695, 2740]]}
+{"class": "自行车", "seq": "bicycle", "uncertain": false, "n_frames": 2842, "k": 3, "f0": 2082, "f1": 2440, "strict_start": false, "episodes": [[2097, 2440], [2238, 2440], [2395, 2440]]}
+{"class": "自行车", "seq": "bicycle", "uncertain": false, "n_frames": 2842, "k": 3, "f0": 2223, "f1": 2583, "strict_start": false, "episodes": [[2238, 2583], [2395, 2583], [2538, 2583]]}
+{"class": "自行车", "seq": "bicycle", "uncertain": false, "n_frames": 2842, "k": 3, "f0": 2380, "f1": 2740, "strict_start": false, "episodes": [[2395, 2740], [2538, 2740], [2695, 2740]]}
+{"class": "自行车", "seq": "bicycle", "uncertain": false, "n_frames": 2842, "k": 3, "f0": 2062, "f1": 2440, "strict_start": true, "episodes": [[2097, 2440], [2238, 2440], [2395, 2440]]}
+{"class": "自行车", "seq": "bicycle", "uncertain": false, "n_frames": 2842, "k": 3, "f0": 2214, "f1": 2583, "strict_start": true, "episodes": [[2238, 2583], [2395, 2583], [2538, 2583]]}
+{"class": "自行车", "seq": "bicycle", "uncertain": false, "n_frames": 2842, "k": 3, "f0": 2364, "f1": 2740, "strict_start": true, "episodes": [[2395, 2740], [2538, 2740], [2695, 2740]]}
+{"class": "鸟", "seq": "bird1", "uncertain": false, "n_frames": 2437, "k": 1, "f0": 268, "f1": 519, "strict_start": true, "episodes": [[474, 519]]}
+{"class": "鸟", "seq": "bird1", "uncertain": false, "n_frames": 2437, "k": 1, "f0": 655, "f1": 816, "strict_start": true, "episodes": [[771, 816]]}
+{"class": "鸟", "seq": "bird1", "uncertain": false, "n_frames": 2437, "k": 1, "f0": 1933, "f1": 2151, "strict_start": true, "episodes": [[2106, 2151]]}
+{"class": "鸟", "seq": "bird1", "uncertain": false, "n_frames": 2437, "k": 2, "f0": 1545, "f1": 1848, "strict_start": false, "episodes": [[1560, 1848], [1803, 1848]]}
+{"class": "鸟", "seq": "bird1", "uncertain": false, "n_frames": 2437, "k": 2, "f0": 1860, "f1": 2151, "strict_start": false, "episodes": [[1875, 2151], [2106, 2151]]}
+{"class": "鸟", "seq": "bird1", "uncertain": false, "n_frames": 2437, "k": 2, "f0": 2091, "f1": 2316, "strict_start": false, "episodes": [[2106, 2316], [2271, 2316]]}
+{"class": "鸟", "seq": "bird1", "uncertain": false, "n_frames": 2437, "k": 2, "f0": 1741, "f1": 1920, "strict_start": true, "episodes": [[1803, 1920], [1875, 1920]]}
+{"class": "鸟", "seq": "bird1", "uncertain": false, "n_frames": 2437, "k": 2, "f0": 1852, "f1": 2151, "strict_start": true, "episodes": [[1875, 2151], [2106, 2151]]}
+{"class": "鸟", "seq": "bird1", "uncertain": false, "n_frames": 2437, "k": 2, "f0": 1933, "f1": 2316, "strict_start": true, "episodes": [[2106, 2316], [2271, 2316]]}
+{"class": "鸟", "seq": "bird1", "uncertain": false, "n_frames": 2437, "k": 3, "f0": 1545, "f1": 1920, "strict_start": false, "episodes": [[1560, 1920], [1803, 1920], [1875, 1920]]}
+{"class": "鸟", "seq": "bird1", "uncertain": false, "n_frames": 2437, "k": 3, "f0": 1788, "f1": 2151, "strict_start": false, "episodes": [[1803, 2151], [1875, 2151], [2106, 2151]]}
+{"class": "鸟", "seq": "bird1", "uncertain": false, "n_frames": 2437, "k": 3, "f0": 1860, "f1": 2316, "strict_start": false, "episodes": [[1875, 2316], [2106, 2316], [2271, 2316]]}
+{"class": "鸟", "seq": "bird1", "uncertain": false, "n_frames": 2437, "k": 3, "f0": 1477, "f1": 1920, "strict_start": true, "episodes": [[1560, 1920], [1803, 1920], [1875, 1920]]}
+{"class": "鸟", "seq": "bird1", "uncertain": false, "n_frames": 2437, "k": 3, "f0": 1741, "f1": 2151, "strict_start": true, "episodes": [[1803, 2151], [1875, 2151], [2106, 2151]]}
+{"class": "鸟", "seq": "bird1", "uncertain": false, "n_frames": 2437, "k": 3, "f0": 1852, "f1": 2316, "strict_start": true, "episodes": [[1875, 2316], [2106, 2316], [2271, 2316]]}
+{"class": "船", "seq": "boat", "uncertain": false, "n_frames": 7524, "k": 1, "f0": 1621, "f1": 1787, "strict_start": true, "episodes": [[1742, 1787]]}
+{"class": "船", "seq": "boat", "uncertain": false, "n_frames": 7524, "k": 1, "f0": 3063, "f1": 3717, "strict_start": true, "episodes": [[3672, 3717]]}
+{"class": "船", "seq": "boat", "uncertain": false, "n_frames": 7524, "k": 2, "f0": 4937, "f1": 5253, "strict_start": true, "episodes": [[5037, 5253], [5208, 5253]]}
+{"class": "船", "seq": "boat", "uncertain": false, "n_frames": 7524, "k": 2, "f0": 5022, "f1": 5253, "strict_start": false, "episodes": [[5037, 5253], [5208, 5253]]}
+{"class": "汽车", "seq": "car1", "uncertain": false, "n_frames": 2629, "k": 1, "f0": 2194, "f1": 2421, "strict_start": true, "episodes": [[2376, 2421]]}
+{"class": "汽车", "seq": "carchase", "uncertain": false, "n_frames": 9928, "k": 1, "f0": 409, "f1": 630, "strict_start": true, "episodes": [[585, 630]]}
+{"class": "汽车", "seq": "carchase", "uncertain": false, "n_frames": 9928, "k": 1, "f0": 8351, "f1": 8816, "strict_start": true, "episodes": [[8771, 8816]]}
+{"class": "汽车", "seq": "carchase", "uncertain": false, "n_frames": 9928, "k": 2, "f0": 8756, "f1": 8929, "strict_start": false, "episodes": [[8771, 8929], [8884, 8929]]}
+{"class": "汽车", "seq": "carchase", "uncertain": false, "n_frames": 9928, "k": 2, "f0": 8869, "f1": 9277, "strict_start": false, "episodes": [[8884, 9277], [9232, 9277]]}
+{"class": "汽车", "seq": "carchase", "uncertain": false, "n_frames": 9928, "k": 2, "f0": 9217, "f1": 9681, "strict_start": false, "episodes": [[9232, 9681], [9636, 9681]]}
+{"class": "汽车", "seq": "carchase", "uncertain": false, "n_frames": 9928, "k": 2, "f0": 8351, "f1": 8929, "strict_start": true, "episodes": [[8771, 8929], [8884, 8929]]}
+{"class": "汽车", "seq": "carchase", "uncertain": false, "n_frames": 9928, "k": 2, "f0": 8860, "f1": 9277, "strict_start": true, "episodes": [[8884, 9277], [9232, 9277]]}
+{"class": "汽车", "seq": "carchase", "uncertain": false, "n_frames": 9928, "k": 2, "f0": 9209, "f1": 9681, "strict_start": true, "episodes": [[9232, 9681], [9636, 9681]]}
+{"class": "汽车", "seq": "carchase", "uncertain": false, "n_frames": 9928, "k": 3, "f0": 4748, "f1": 5369, "strict_start": false, "episodes": [[4763, 5369], [5174, 5369], [5324, 5369]]}
+{"class": "汽车", "seq": "carchase", "uncertain": false, "n_frames": 9928, "k": 3, "f0": 8204, "f1": 8929, "strict_start": false, "episodes": [[8219, 8929], [8771, 8929], [8884, 8929]]}
+{"class": "汽车", "seq": "carchase", "uncertain": false, "n_frames": 9928, "k": 3, "f0": 8756, "f1": 9277, "strict_start": false, "episodes": [[8771, 9277], [8884, 9277], [9232, 9277]]}
+{"class": "汽车", "seq": "carchase", "uncertain": false, "n_frames": 9928, "k": 3, "f0": 409, "f1": 1055, "strict_start": true, "episodes": [[585, 1055], [658, 1055], [1010, 1055]]}
+{"class": "汽车", "seq": "carchase", "uncertain": false, "n_frames": 9928, "k": 3, "f0": 4741, "f1": 5369, "strict_start": true, "episodes": [[4763, 5369], [5174, 5369], [5324, 5369]]}
+{"class": "猫", "seq": "cat1", "uncertain": true, "n_frames": 1664, "k": 1, "f0": 640, "f1": 1079, "strict_start": true, "episodes": [[1034, 1079]]}
+{"class": "猫", "seq": "cat1", "uncertain": true, "n_frames": 1664, "k": 1, "f0": 1327, "f1": 1532, "strict_start": true, "episodes": [[1487, 1532]]}
+{"class": "猫", "seq": "cat1", "uncertain": true, "n_frames": 1664, "k": 2, "f0": 1019, "f1": 1532, "strict_start": false, "episodes": [[1034, 1532], [1487, 1532]]}
+{"class": "猫", "seq": "cat2", "uncertain": false, "n_frames": 2756, "k": 2, "f0": 857, "f1": 1512, "strict_start": false, "episodes": [[872, 1512], [1467, 1512]]}
+{"class": "猫", "seq": "cat2", "uncertain": false, "n_frames": 2756, "k": 2, "f0": 1452, "f1": 1926, "strict_start": false, "episodes": [[1467, 1926], [1881, 1926]]}
+{"class": "猫", "seq": "cat2", "uncertain": false, "n_frames": 2756, "k": 2, "f0": 1866, "f1": 2511, "strict_start": false, "episodes": [[1881, 2511], [2466, 2511]]}
+{"class": "猫", "seq": "cat2", "uncertain": false, "n_frames": 2756, "k": 2, "f0": 844, "f1": 1512, "strict_start": true, "episodes": [[872, 1512], [1467, 1512]]}
+{"class": "猫", "seq": "cat2", "uncertain": false, "n_frames": 2756, "k": 2, "f0": 1447, "f1": 1926, "strict_start": true, "episodes": [[1467, 1926], [1881, 1926]]}
+{"class": "猫", "seq": "cat2", "uncertain": false, "n_frames": 2756, "k": 2, "f0": 1859, "f1": 2511, "strict_start": true, "episodes": [[1881, 2511], [2466, 2511]]}
+{"class": "猫", "seq": "cat2", "uncertain": false, "n_frames": 2756, "k": 3, "f0": 0, "f1": 627, "strict_start": false, "episodes": [[0, 627], [507, 627], [582, 627]]}
+{"class": "猫", "seq": "cat2", "uncertain": false, "n_frames": 2756, "k": 3, "f0": 492, "f1": 720, "strict_start": false, "episodes": [[507, 720], [582, 720], [675, 720]]}
+{"class": "猫", "seq": "cat2", "uncertain": false, "n_frames": 2756, "k": 3, "f0": 567, "f1": 917, "strict_start": false, "episodes": [[582, 917], [675, 917], [872, 917]]}
+{"class": "猫", "seq": "cat2", "uncertain": false, "n_frames": 2756, "k": 3, "f0": 487, "f1": 720, "strict_start": true, "episodes": [[507, 720], [582, 720], [675, 720]]}
+{"class": "猫", "seq": "cat2", "uncertain": false, "n_frames": 2756, "k": 3, "f0": 570, "f1": 917, "strict_start": true, "episodes": [[582, 917], [675, 917], [872, 917]]}
+{"class": "鹿", "seq": "deer", "uncertain": false, "n_frames": 1500, "k": 2, "f0": 0, "f1": 356, "strict_start": false, "episodes": [[0, 356], [311, 356]]}
+{"class": "鹿", "seq": "deer", "uncertain": false, "n_frames": 1500, "k": 2, "f0": 296, "f1": 733, "strict_start": false, "episodes": [[311, 733], [688, 733]]}
+{"class": "鹿", "seq": "deer", "uncertain": false, "n_frames": 1500, "k": 2, "f0": 228, "f1": 733, "strict_start": true, "episodes": [[311, 733], [688, 733]]}
+{"class": "鹿", "seq": "deer", "uncertain": false, "n_frames": 1500, "k": 3, "f0": 0, "f1": 733, "strict_start": false, "episodes": [[0, 733], [311, 733], [688, 733]]}
+{"class": "狗", "seq": "dog", "uncertain": false, "n_frames": 1829, "k": 2, "f0": 0, "f1": 307, "strict_start": false, "episodes": [[0, 307], [262, 307]]}
+{"class": "狗", "seq": "dog", "uncertain": false, "n_frames": 1829, "k": 2, "f0": 326, "f1": 894, "strict_start": false, "episodes": [[341, 894], [849, 894]]}
+{"class": "狗", "seq": "dog", "uncertain": false, "n_frames": 1829, "k": 2, "f0": 217, "f1": 386, "strict_start": true, "episodes": [[262, 386], [341, 386]]}
+{"class": "狗", "seq": "dog", "uncertain": false, "n_frames": 1829, "k": 2, "f0": 319, "f1": 894, "strict_start": true, "episodes": [[341, 894], [849, 894]]}
+{"class": "狗", "seq": "dog", "uncertain": false, "n_frames": 1829, "k": 3, "f0": 0, "f1": 386, "strict_start": false, "episodes": [[0, 386], [262, 386], [341, 386]]}
+{"class": "狗", "seq": "dog", "uncertain": false, "n_frames": 1829, "k": 3, "f0": 247, "f1": 894, "strict_start": false, "episodes": [[262, 894], [341, 894], [849, 894]]}
+{"class": "狗", "seq": "dog", "uncertain": false, "n_frames": 1829, "k": 3, "f0": 217, "f1": 894, "strict_start": true, "episodes": [[262, 894], [341, 894], [849, 894]]}
+{"class": "龙形风筝", "seq": "dragon", "uncertain": true, "n_frames": 4474, "k": 1, "f0": 537, "f1": 874, "strict_start": true, "episodes": [[829, 874]]}
+{"class": "龙形风筝", "seq": "dragon", "uncertain": true, "n_frames": 4474, "k": 1, "f0": 1614, "f1": 1863, "strict_start": true, "episodes": [[1818, 1863]]}
+{"class": "龙形风筝", "seq": "dragon", "uncertain": true, "n_frames": 4474, "k": 1, "f0": 2849, "f1": 3057, "strict_start": true, "episodes": [[3012, 3057]]}
+{"class": "龙形风筝", "seq": "dragon", "uncertain": true, "n_frames": 4474, "k": 2, "f0": 3170, "f1": 3588, "strict_start": false, "episodes": [[3185, 3588], [3543, 3588]]}
+{"class": "龙形风筝", "seq": "dragon", "uncertain": true, "n_frames": 4474, "k": 2, "f0": 3528, "f1": 3838, "strict_start": false, "episodes": [[3543, 3838], [3793, 3838]]}
+{"class": "龙形风筝", "seq": "dragon", "uncertain": true, "n_frames": 4474, "k": 2, "f0": 3778, "f1": 4168, "strict_start": false, "episodes": [[3793, 4168], [4123, 4168]]}
+{"class": "龙形风筝", "seq": "dragon", "uncertain": true, "n_frames": 4474, "k": 2, "f0": 3154, "f1": 3588, "strict_start": true, "episodes": [[3185, 3588], [3543, 3588]]}
+{"class": "龙形风筝", "seq": "dragon", "uncertain": true, "n_frames": 4474, "k": 2, "f0": 3449, "f1": 3838, "strict_start": true, "episodes": [[3543, 3838], [3793, 3838]]}
+{"class": "龙形风筝", "seq": "dragon", "uncertain": true, "n_frames": 4474, "k": 2, "f0": 3775, "f1": 4168, "strict_start": true, "episodes": [[3793, 4168], [4123, 4168]]}
+{"class": "龙形风筝", "seq": "dragon", "uncertain": true, "n_frames": 4474, "k": 3, "f0": 2997, "f1": 3588, "strict_start": false, "episodes": [[3012, 3588], [3185, 3588], [3543, 3588]]}
+{"class": "龙形风筝", "seq": "dragon", "uncertain": true, "n_frames": 4474, "k": 3, "f0": 3170, "f1": 3838, "strict_start": false, "episodes": [[3185, 3838], [3543, 3838], [3793, 3838]]}
+{"class": "龙形风筝", "seq": "dragon", "uncertain": true, "n_frames": 4474, "k": 3, "f0": 3528, "f1": 4168, "strict_start": false, "episodes": [[3543, 4168], [3793, 4168], [4123, 4168]]}
+{"class": "龙形风筝", "seq": "dragon", "uncertain": true, "n_frames": 4474, "k": 3, "f0": 2849, "f1": 3588, "strict_start": true, "episodes": [[3012, 3588], [3185, 3588], [3543, 3588]]}
+{"class": "龙形风筝", "seq": "dragon", "uncertain": true, "n_frames": 4474, "k": 3, "f0": 3154, "f1": 3838, "strict_start": true, "episodes": [[3185, 3838], [3543, 3838], [3793, 3838]]}
+{"class": "龙形风筝", "seq": "dragon", "uncertain": true, "n_frames": 4474, "k": 3, "f0": 3449, "f1": 4168, "strict_start": true, "episodes": [[3543, 4168], [3793, 4168], [4123, 4168]]}
+{"class": "赛车", "seq": "f1", "uncertain": true, "n_frames": 3535, "k": 1, "f0": 2701, "f1": 3397, "strict_start": true, "episodes": [[3352, 3397]]}
+{"class": "赛车", "seq": "f1", "uncertain": true, "n_frames": 3535, "k": 2, "f0": 0, "f1": 258, "strict_start": false, "episodes": [[0, 258], [213, 258]]}
+{"class": "骑车的人", "seq": "following", "uncertain": true, "n_frames": 12509, "k": 2, "f0": 0, "f1": 331, "strict_start": false, "episodes": [[0, 331], [286, 331]]}
+{"class": "骑车的人", "seq": "following", "uncertain": true, "n_frames": 12509, "k": 3, "f0": 12124, "f1": 12334, "strict_start": false, "episodes": [[12139, 12334], [12214, 12334], [12289, 12334]]}
+{"class": "骑车的人", "seq": "following", "uncertain": true, "n_frames": 12509, "k": 3, "f0": 12199, "f1": 12409, "strict_start": false, "episodes": [[12214, 12409], [12289, 12409], [12364, 12409]]}
+{"class": "骑车的人", "seq": "following", "uncertain": true, "n_frames": 12509, "k": 3, "f0": 12274, "f1": 12484, "strict_start": false, "episodes": [[12289, 12484], [12364, 12484], [12439, 12484]]}
+{"class": "骑车的人", "seq": "following", "uncertain": true, "n_frames": 12509, "k": 3, "f0": 12117, "f1": 12334, "strict_start": true, "episodes": [[12139, 12334], [12214, 12334], [12289, 12334]]}
+{"class": "骑车的人", "seq": "following", "uncertain": true, "n_frames": 12509, "k": 3, "f0": 12192, "f1": 12409, "strict_start": true, "episodes": [[12214, 12409], [12289, 12409], [12364, 12409]]}
+{"class": "骑车的人", "seq": "following", "uncertain": true, "n_frames": 12509, "k": 3, "f0": 12267, "f1": 12484, "strict_start": true, "episodes": [[12289, 12484], [12364, 12484], [12439, 12484]]}
+{"class": "狗", "seq": "freesbiedog", "uncertain": false, "n_frames": 3176, "k": 2, "f0": 1266, "f1": 1769, "strict_start": true, "episodes": [[1321, 1769], [1724, 1769]]}
+{"class": "狗", "seq": "freesbiedog", "uncertain": false, "n_frames": 3176, "k": 2, "f0": 1705, "f1": 1868, "strict_start": true, "episodes": [[1724, 1868], [1823, 1868]]}
+{"class": "狗", "seq": "freesbiedog", "uncertain": false, "n_frames": 3176, "k": 2, "f0": 1306, "f1": 1769, "strict_start": false, "episodes": [[1321, 1769], [1724, 1769]]}
+{"class": "狗", "seq": "freesbiedog", "uncertain": false, "n_frames": 3176, "k": 2, "f0": 1709, "f1": 1868, "strict_start": false, "episodes": [[1724, 1868], [1823, 1868]]}
+{"class": "狗", "seq": "freesbiedog", "uncertain": false, "n_frames": 3176, "k": 3, "f0": 1266, "f1": 1868, "strict_start": true, "episodes": [[1321, 1868], [1724, 1868], [1823, 1868]]}
+{"class": "狗", "seq": "freesbiedog", "uncertain": false, "n_frames": 3176, "k": 3, "f0": 1306, "f1": 1868, "strict_start": false, "episodes": [[1321, 1868], [1724, 1868], [1823, 1868]]}
+{"class": "游泳的人", "seq": "freestyle", "uncertain": true, "n_frames": 2256, "k": 2, "f0": 0, "f1": 334, "strict_start": false, "episodes": [[0, 334], [289, 334]]}
+{"class": "游泳的人", "seq": "freestyle", "uncertain": true, "n_frames": 2256, "k": 3, "f0": 1849, "f1": 2059, "strict_start": false, "episodes": [[1864, 2059], [1939, 2059], [2014, 2059]]}
+{"class": "游泳的人", "seq": "freestyle", "uncertain": true, "n_frames": 2256, "k": 3, "f0": 1924, "f1": 2134, "strict_start": false, "episodes": [[1939, 2134], [2014, 2134], [2089, 2134]]}
+{"class": "游泳的人", "seq": "freestyle", "uncertain": true, "n_frames": 2256, "k": 3, "f0": 1999, "f1": 2209, "strict_start": false, "episodes": [[2014, 2209], [2089, 2209], [2164, 2209]]}
+{"class": "游泳的人", "seq": "freestyle", "uncertain": true, "n_frames": 2256, "k": 3, "f0": 1842, "f1": 2059, "strict_start": true, "episodes": [[1864, 2059], [1939, 2059], [2014, 2059]]}
+{"class": "游泳的人", "seq": "freestyle", "uncertain": true, "n_frames": 2256, "k": 3, "f0": 1917, "f1": 2134, "strict_start": true, "episodes": [[1939, 2134], [2014, 2134], [2089, 2134]]}
+{"class": "游泳的人", "seq": "freestyle", "uncertain": true, "n_frames": 2256, "k": 3, "f0": 1992, "f1": 2209, "strict_start": true, "episodes": [[2014, 2209], [2089, 2209], [2164, 2209]]}
+{"class": "人", "seq": "group2", "uncertain": true, "n_frames": 2683, "k": 2, "f0": 0, "f1": 186, "strict_start": false, "episodes": [[0, 186], [141, 186]]}
+{"class": "人", "seq": "group2", "uncertain": true, "n_frames": 2683, "k": 2, "f0": 126, "f1": 648, "strict_start": false, "episodes": [[141, 648], [603, 648]]}
+{"class": "人", "seq": "group2", "uncertain": true, "n_frames": 2683, "k": 2, "f0": 2367, "f1": 2683, "strict_start": false, "episodes": [[2382, 2683], [2646, 2683]]}
+{"class": "人", "seq": "group2", "uncertain": true, "n_frames": 2683, "k": 2, "f0": 97, "f1": 648, "strict_start": true, "episodes": [[141, 648], [603, 648]]}
+{"class": "人", "seq": "group2", "uncertain": true, "n_frames": 2683, "k": 2, "f0": 2365, "f1": 2683, "strict_start": true, "episodes": [[2382, 2683], [2646, 2683]]}
+{"class": "人", "seq": "group2", "uncertain": true, "n_frames": 2683, "k": 3, "f0": 0, "f1": 648, "strict_start": false, "episodes": [[0, 648], [141, 648], [603, 648]]}
+{"class": "人", "seq": "group3", "uncertain": true, "n_frames": 5527, "k": 1, "f0": 1834, "f1": 1986, "strict_start": true, "episodes": [[1941, 1986]]}
+{"class": "人", "seq": "group3", "uncertain": true, "n_frames": 5527, "k": 2, "f0": 1834, "f1": 2373, "strict_start": true, "episodes": [[1941, 2373], [2328, 2373]]}
+{"class": "人", "seq": "group3", "uncertain": true, "n_frames": 5527, "k": 2, "f0": 4861, "f1": 5166, "strict_start": true, "episodes": [[4905, 5166], [5121, 5166]]}
+{"class": "人", "seq": "group3", "uncertain": true, "n_frames": 5527, "k": 2, "f0": 1926, "f1": 2373, "strict_start": false, "episodes": [[1941, 2373], [2328, 2373]]}
+{"class": "人", "seq": "group3", "uncertain": true, "n_frames": 5527, "k": 2, "f0": 4890, "f1": 5166, "strict_start": false, "episodes": [[4905, 5166], [5121, 5166]]}
+{"class": "直升机", "seq": "helicopter", "uncertain": false, "n_frames": 4519, "k": 1, "f0": 1627, "f1": 1883, "strict_start": true, "episodes": [[1838, 1883]]}
+{"class": "直升机", "seq": "helicopter", "uncertain": false, "n_frames": 4519, "k": 2, "f0": 3359, "f1": 4060, "strict_start": true, "episodes": [[3386, 4060], [4015, 4060]]}
+{"class": "直升机", "seq": "helicopter", "uncertain": false, "n_frames": 4519, "k": 2, "f0": 3371, "f1": 4060, "strict_start": false, "episodes": [[3386, 4060], [4015, 4060]]}
+{"class": "骑马的人", "seq": "horseride", "uncertain": true, "n_frames": 14485, "k": 1, "f0": 4489, "f1": 4671, "strict_start": true, "episodes": [[4626, 4671]]}
+{"class": "骑马的人", "seq": "horseride", "uncertain": true, "n_frames": 14485, "k": 2, "f0": 4489, "f1": 4859, "strict_start": true, "episodes": [[4626, 4859], [4814, 4859]]}
+{"class": "骑马的人", "seq": "horseride", "uncertain": true, "n_frames": 14485, "k": 2, "f0": 4611, "f1": 4859, "strict_start": false, "episodes": [[4626, 4859], [4814, 4859]]}
+{"class": "狗", "seq": "liverRun", "uncertain": true, "n_frames": 29700, "k": 1, "f0": 3712, "f1": 4137, "strict_start": true, "episodes": [[4092, 4137]]}
+{"class": "狗", "seq": "liverRun", "uncertain": true, "n_frames": 29700, "k": 1, "f0": 29396, "f1": 29601, "strict_start": true, "episodes": [[29556, 29601]]}
+{"class": "狗", "seq": "liverRun", "uncertain": true, "n_frames": 29700, "k": 2, "f0": 28538, "f1": 29019, "strict_start": true, "episodes": [[28595, 29019], [28974, 29019]]}
+{"class": "狗", "seq": "liverRun", "uncertain": true, "n_frames": 29700, "k": 2, "f0": 28907, "f1": 29205, "strict_start": true, "episodes": [[28974, 29205], [29160, 29205]]}
+{"class": "狗", "seq": "liverRun", "uncertain": true, "n_frames": 29700, "k": 2, "f0": 29075, "f1": 29601, "strict_start": true, "episodes": [[29160, 29601], [29556, 29601]]}
+{"class": "狗", "seq": "liverRun", "uncertain": true, "n_frames": 29700, "k": 2, "f0": 28580, "f1": 29019, "strict_start": false, "episodes": [[28595, 29019], [28974, 29019]]}
+{"class": "狗", "seq": "liverRun", "uncertain": true, "n_frames": 29700, "k": 2, "f0": 28959, "f1": 29205, "strict_start": false, "episodes": [[28974, 29205], [29160, 29205]]}
+{"class": "狗", "seq": "liverRun", "uncertain": true, "n_frames": 29700, "k": 2, "f0": 29145, "f1": 29601, "strict_start": false, "episodes": [[29160, 29601], [29556, 29601]]}
+{"class": "狗", "seq": "liverRun", "uncertain": true, "n_frames": 29700, "k": 3, "f0": 24726, "f1": 25312, "strict_start": true, "episodes": [[24767, 25312], [24822, 25312], [25267, 25312]]}
+{"class": "狗", "seq": "liverRun", "uncertain": true, "n_frames": 29700, "k": 3, "f0": 28538, "f1": 29205, "strict_start": true, "episodes": [[28595, 29205], [28974, 29205], [29160, 29205]]}
+{"class": "狗", "seq": "liverRun", "uncertain": true, "n_frames": 29700, "k": 3, "f0": 28907, "f1": 29601, "strict_start": true, "episodes": [[28974, 29601], [29160, 29601], [29556, 29601]]}
+{"class": "狗", "seq": "liverRun", "uncertain": true, "n_frames": 29700, "k": 3, "f0": 24752, "f1": 25312, "strict_start": false, "episodes": [[24767, 25312], [24822, 25312], [25267, 25312]]}
+{"class": "狗", "seq": "liverRun", "uncertain": true, "n_frames": 29700, "k": 3, "f0": 28580, "f1": 29205, "strict_start": false, "episodes": [[28595, 29205], [28974, 29205], [29160, 29205]]}
+{"class": "狗", "seq": "liverRun", "uncertain": true, "n_frames": 29700, "k": 3, "f0": 28959, "f1": 29601, "strict_start": false, "episodes": [[28974, 29601], [29160, 29601], [29556, 29601]]}
+{"class": "滑板的人", "seq": "longboard", "uncertain": true, "n_frames": 7059, "k": 2, "f0": 1979, "f1": 2207, "strict_start": false, "episodes": [[1994, 2207], [2162, 2207]]}
+{"class": "滑板的人", "seq": "longboard", "uncertain": true, "n_frames": 7059, "k": 2, "f0": 5382, "f1": 6068, "strict_start": false, "episodes": [[5397, 6068], [6023, 6068]]}
+{"class": "滑板的人", "seq": "longboard", "uncertain": true, "n_frames": 7059, "k": 2, "f0": 6008, "f1": 6291, "strict_start": false, "episodes": [[6023, 6291], [6246, 6291]]}
+{"class": "滑板的人", "seq": "longboard", "uncertain": true, "n_frames": 7059, "k": 2, "f0": 2095, "f1": 2294, "strict_start": true, "episodes": [[2162, 2294], [2249, 2294]]}
+{"class": "滑板的人", "seq": "longboard", "uncertain": true, "n_frames": 7059, "k": 2, "f0": 5349, "f1": 6068, "strict_start": true, "episodes": [[5397, 6068], [6023, 6068]]}
+{"class": "滑板的人", "seq": "longboard", "uncertain": true, "n_frames": 7059, "k": 2, "f0": 6011, "f1": 6291, "strict_start": true, "episodes": [[6023, 6291], [6246, 6291]]}
+{"class": "滑板的人", "seq": "longboard", "uncertain": true, "n_frames": 7059, "k": 3, "f0": 1979, "f1": 2294, "strict_start": false, "episodes": [[1994, 2294], [2162, 2294], [2249, 2294]]}
+{"class": "滑板的人", "seq": "longboard", "uncertain": true, "n_frames": 7059, "k": 3, "f0": 2147, "f1": 2339, "strict_start": false, "episodes": [[2162, 2339], [2249, 2339], [2294, 2339]]}
+{"class": "滑板的人", "seq": "longboard", "uncertain": true, "n_frames": 7059, "k": 3, "f0": 2234, "f1": 2427, "strict_start": false, "episodes": [[2249, 2427], [2294, 2427], [2382, 2427]]}
+{"class": "滑板的人", "seq": "longboard", "uncertain": true, "n_frames": 7059, "k": 3, "f0": 1963, "f1": 2294, "strict_start": true, "episodes": [[1994, 2294], [2162, 2294], [2249, 2294]]}
+{"class": "滑板的人", "seq": "longboard", "uncertain": true, "n_frames": 7059, "k": 3, "f0": 2095, "f1": 2339, "strict_start": true, "episodes": [[2162, 2339], [2249, 2339], [2294, 2339]]}
+{"class": "滑板的人", "seq": "longboard", "uncertain": true, "n_frames": 7059, "k": 3, "f0": 2207, "f1": 2427, "strict_start": true, "episodes": [[2249, 2427], [2294, 2427], [2382, 2427]]}
+{"class": "降落伞", "seq": "parachute", "uncertain": true, "n_frames": 2858, "k": 1, "f0": 1285, "f1": 1601, "strict_start": true, "episodes": [[1556, 1601]]}
+{"class": "人", "seq": "person14", "uncertain": true, "n_frames": 2923, "k": 2, "f0": 0, "f1": 231, "strict_start": false, "episodes": [[0, 231], [186, 231]]}
+{"class": "人", "seq": "person17", "uncertain": true, "n_frames": 2347, "k": 2, "f0": 0, "f1": 648, "strict_start": false, "episodes": [[0, 648], [603, 648]]}
+{"class": "人", "seq": "person19", "uncertain": true, "n_frames": 4357, "k": 1, "f0": 3094, "f1": 3255, "strict_start": true, "episodes": [[3210, 3255]]}
+{"class": "人", "seq": "person19", "uncertain": true, "n_frames": 4357, "k": 2, "f0": 3094, "f1": 3345, "strict_start": true, "episodes": [[3210, 3345], [3300, 3345]]}
+{"class": "人", "seq": "person19", "uncertain": true, "n_frames": 4357, "k": 2, "f0": 3286, "f1": 3657, "strict_start": true, "episodes": [[3300, 3657], [3612, 3657]]}
+{"class": "人", "seq": "person19", "uncertain": true, "n_frames": 4357, "k": 2, "f0": 3583, "f1": 3741, "strict_start": true, "episodes": [[3612, 3741], [3696, 3741]]}
+{"class": "人", "seq": "person19", "uncertain": true, "n_frames": 4357, "k": 2, "f0": 3195, "f1": 3345, "strict_start": false, "episodes": [[3210, 3345], [3300, 3345]]}
+{"class": "人", "seq": "person19", "uncertain": true, "n_frames": 4357, "k": 2, "f0": 3285, "f1": 3657, "strict_start": false, "episodes": [[3300, 3657], [3612, 3657]]}
+{"class": "人", "seq": "person19", "uncertain": true, "n_frames": 4357, "k": 3, "f0": 3094, "f1": 3657, "strict_start": true, "episodes": [[3210, 3657], [3300, 3657], [3612, 3657]]}
+{"class": "人", "seq": "person19", "uncertain": true, "n_frames": 4357, "k": 3, "f0": 3286, "f1": 3741, "strict_start": true, "episodes": [[3300, 3741], [3612, 3741], [3696, 3741]]}
+{"class": "人", "seq": "person19", "uncertain": true, "n_frames": 4357, "k": 3, "f0": 3195, "f1": 3657, "strict_start": false, "episodes": [[3210, 3657], [3300, 3657], [3612, 3657]]}
+{"class": "人", "seq": "person19", "uncertain": true, "n_frames": 4357, "k": 3, "f0": 3285, "f1": 3741, "strict_start": false, "episodes": [[3300, 3741], [3612, 3741], [3696, 3741]]}
+{"class": "人", "seq": "person7", "uncertain": true, "n_frames": 2065, "k": 2, "f0": 694, "f1": 1287, "strict_start": true, "episodes": [[723, 1287], [1242, 1287]]}
+{"class": "人", "seq": "person7", "uncertain": true, "n_frames": 2065, "k": 2, "f0": 708, "f1": 1287, "strict_start": false, "episodes": [[723, 1287], [1242, 1287]]}
+{"class": "轮滑的人", "seq": "rollerman", "uncertain": true, "n_frames": 1712, "k": 1, "f0": 338, "f1": 688, "strict_start": true, "episodes": [[643, 688]]}
+{"class": "轮滑的人", "seq": "rollerman", "uncertain": true, "n_frames": 1712, "k": 2, "f0": 0, "f1": 688, "strict_start": false, "episodes": [[0, 688], [643, 688]]}
+{"class": "sitcom 中的人", "seq": "sitcom", "uncertain": true, "n_frames": 3898, "k": 1, "f0": 421, "f1": 575, "strict_start": true, "episodes": [[530, 575]]}
+{"class": "sitcom 中的人", "seq": "sitcom", "uncertain": true, "n_frames": 3898, "k": 1, "f0": 1587, "f1": 1740, "strict_start": true, "episodes": [[1695, 1740]]}
+{"class": "sitcom 中的人", "seq": "sitcom", "uncertain": true, "n_frames": 3898, "k": 1, "f0": 1843, "f1": 2059, "strict_start": true, "episodes": [[2014, 2059]]}
+{"class": "sitcom 中的人", "seq": "sitcom", "uncertain": true, "n_frames": 3898, "k": 2, "f0": 808, "f1": 1431, "strict_start": false, "episodes": [[823, 1431], [1386, 1431]]}
+{"class": "sitcom 中的人", "seq": "sitcom", "uncertain": true, "n_frames": 3898, "k": 2, "f0": 1371, "f1": 1740, "strict_start": false, "episodes": [[1386, 1740], [1695, 1740]]}
+{"class": "sitcom 中的人", "seq": "sitcom", "uncertain": true, "n_frames": 3898, "k": 2, "f0": 1680, "f1": 2059, "strict_start": false, "episodes": [[1695, 2059], [2014, 2059]]}
+{"class": "sitcom 中的人", "seq": "sitcom", "uncertain": true, "n_frames": 3898, "k": 2, "f0": 766, "f1": 1431, "strict_start": true, "episodes": [[823, 1431], [1386, 1431]]}
+{"class": "sitcom 中的人", "seq": "sitcom", "uncertain": true, "n_frames": 3898, "k": 2, "f0": 1343, "f1": 1740, "strict_start": true, "episodes": [[1386, 1740], [1695, 1740]]}
+{"class": "sitcom 中的人", "seq": "sitcom", "uncertain": true, "n_frames": 3898, "k": 2, "f0": 1587, "f1": 2059, "strict_start": true, "episodes": [[1695, 2059], [2014, 2059]]}
+{"class": "sitcom 中的人", "seq": "sitcom", "uncertain": true, "n_frames": 3898, "k": 3, "f0": 235, "f1": 575, "strict_start": false, "episodes": [[250, 575], [388, 575], [530, 575]]}
+{"class": "sitcom 中的人", "seq": "sitcom", "uncertain": true, "n_frames": 3898, "k": 3, "f0": 373, "f1": 868, "strict_start": false, "episodes": [[388, 868], [530, 868], [823, 868]]}
+{"class": "sitcom 中的人", "seq": "sitcom", "uncertain": true, "n_frames": 3898, "k": 3, "f0": 1371, "f1": 2059, "strict_start": false, "episodes": [[1386, 2059], [1695, 2059], [2014, 2059]]}
+{"class": "sitcom 中的人", "seq": "sitcom", "uncertain": true, "n_frames": 3898, "k": 3, "f0": 140, "f1": 575, "strict_start": true, "episodes": [[250, 575], [388, 575], [530, 575]]}
+{"class": "sitcom 中的人", "seq": "sitcom", "uncertain": true, "n_frames": 3898, "k": 3, "f0": 285, "f1": 868, "strict_start": true, "episodes": [[388, 868], [530, 868], [823, 868]]}
+{"class": "sitcom 中的人", "seq": "sitcom", "uncertain": true, "n_frames": 3898, "k": 3, "f0": 1343, "f1": 2059, "strict_start": true, "episodes": [[1386, 2059], [1695, 2059], [2014, 2059]]}
+{"class": "滑雪的人", "seq": "skiing", "uncertain": true, "n_frames": 2654, "k": 1, "f0": 416, "f1": 653, "strict_start": true, "episodes": [[608, 653]]}
+{"class": "滑雪的人", "seq": "skiing", "uncertain": true, "n_frames": 2654, "k": 2, "f0": 290, "f1": 653, "strict_start": false, "episodes": [[305, 653], [608, 653]]}
+{"class": "滑雪的人", "seq": "skiing", "uncertain": true, "n_frames": 2654, "k": 2, "f0": 1410, "f1": 1853, "strict_start": false, "episodes": [[1425, 1853], [1808, 1853]]}
+{"class": "滑雪的人", "seq": "skiing", "uncertain": true, "n_frames": 2654, "k": 2, "f0": 1793, "f1": 2161, "strict_start": false, "episodes": [[1808, 2161], [2116, 2161]]}
+{"class": "滑雪的人", "seq": "skiing", "uncertain": true, "n_frames": 2654, "k": 2, "f0": 203, "f1": 653, "strict_start": true, "episodes": [[305, 653], [608, 653]]}
+{"class": "滑雪的人", "seq": "skiing", "uncertain": true, "n_frames": 2654, "k": 2, "f0": 1412, "f1": 1853, "strict_start": true, "episodes": [[1425, 1853], [1808, 1853]]}
+{"class": "滑雪的人", "seq": "skiing", "uncertain": true, "n_frames": 2654, "k": 2, "f0": 1791, "f1": 2161, "strict_start": true, "episodes": [[1808, 2161], [2116, 2161]]}
+{"class": "滑雪的人", "seq": "skiing", "uncertain": true, "n_frames": 2654, "k": 3, "f0": 0, "f1": 653, "strict_start": false, "episodes": [[0, 653], [305, 653], [608, 653]]}
+{"class": "滑雪的人", "seq": "skiing", "uncertain": true, "n_frames": 2654, "k": 3, "f0": 1412, "f1": 2161, "strict_start": true, "episodes": [[1425, 2161], [1808, 2161], [2116, 2161]]}
+{"class": "走钢丝的人", "seq": "tightrope", "uncertain": true, "n_frames": 2291, "k": 2, "f0": 1778, "f1": 1983, "strict_start": false, "episodes": [[1793, 1983], [1938, 1983]]}
+{"class": "走钢丝的人", "seq": "tightrope", "uncertain": true, "n_frames": 2291, "k": 2, "f0": 1923, "f1": 2138, "strict_start": false, "episodes": [[1938, 2138], [2093, 2138]]}
+{"class": "走钢丝的人", "seq": "tightrope", "uncertain": true, "n_frames": 2291, "k": 2, "f0": 2078, "f1": 2282, "strict_start": false, "episodes": [[2093, 2282], [2237, 2282]]}
+{"class": "走钢丝的人", "seq": "tightrope", "uncertain": true, "n_frames": 2291, "k": 2, "f0": 1765, "f1": 1983, "strict_start": true, "episodes": [[1793, 1983], [1938, 1983]]}
+{"class": "走钢丝的人", "seq": "tightrope", "uncertain": true, "n_frames": 2291, "k": 2, "f0": 1913, "f1": 2138, "strict_start": true, "episodes": [[1938, 2138], [2093, 2138]]}
+{"class": "走钢丝的人", "seq": "tightrope", "uncertain": true, "n_frames": 2291, "k": 2, "f0": 2066, "f1": 2282, "strict_start": true, "episodes": [[2093, 2282], [2237, 2282]]}
+{"class": "走钢丝的人", "seq": "tightrope", "uncertain": true, "n_frames": 2291, "k": 3, "f0": 1623, "f1": 1983, "strict_start": false, "episodes": [[1638, 1983], [1793, 1983], [1938, 1983]]}
+{"class": "走钢丝的人", "seq": "tightrope", "uncertain": true, "n_frames": 2291, "k": 3, "f0": 1778, "f1": 2138, "strict_start": false, "episodes": [[1793, 2138], [1938, 2138], [2093, 2138]]}
+{"class": "走钢丝的人", "seq": "tightrope", "uncertain": true, "n_frames": 2291, "k": 3, "f0": 1923, "f1": 2282, "strict_start": false, "episodes": [[1938, 2282], [2093, 2282], [2237, 2282]]}
+{"class": "走钢丝的人", "seq": "tightrope", "uncertain": true, "n_frames": 2291, "k": 3, "f0": 1613, "f1": 1983, "strict_start": true, "episodes": [[1638, 1983], [1793, 1983], [1938, 1983]]}
+{"class": "走钢丝的人", "seq": "tightrope", "uncertain": true, "n_frames": 2291, "k": 3, "f0": 1765, "f1": 2138, "strict_start": true, "episodes": [[1793, 2138], [1938, 2138], [2093, 2138]]}
+{"class": "走钢丝的人", "seq": "tightrope", "uncertain": true, "n_frames": 2291, "k": 3, "f0": 1913, "f1": 2282, "strict_start": true, "episodes": [[1938, 2282], [2093, 2282], [2237, 2282]]}
+{"class": "无人机", "seq": "uav1", "uncertain": false, "n_frames": 3469, "k": 2, "f0": 2170, "f1": 2517, "strict_start": true, "episodes": [[2202, 2517], [2472, 2517]]}
+{"class": "无人机", "seq": "uav1", "uncertain": false, "n_frames": 3469, "k": 2, "f0": 3169, "f1": 3348, "strict_start": true, "episodes": [[3222, 3348], [3303, 3348]]}
+{"class": "无人机", "seq": "uav1", "uncertain": false, "n_frames": 3469, "k": 2, "f0": 2187, "f1": 2517, "strict_start": false, "episodes": [[2202, 2517], [2472, 2517]]}
+{"class": "汽车", "seq": "volkswagen", "uncertain": false, "n_frames": 8576, "k": 1, "f0": 2714, "f1": 2894, "strict_start": true, "episodes": [[2849, 2894]]}
+{"class": "热身的人", "seq": "warmup", "uncertain": true, "n_frames": 3961, "k": 2, "f0": 2727, "f1": 3049, "strict_start": false, "episodes": [[2742, 3049], [3004, 3049]]}
+{"class": "热身的人", "seq": "warmup", "uncertain": true, "n_frames": 3961, "k": 2, "f0": 2989, "f1": 3383, "strict_start": false, "episodes": [[3004, 3383], [3338, 3383]]}
+{"class": "热身的人", "seq": "warmup", "uncertain": true, "n_frames": 3961, "k": 2, "f0": 3323, "f1": 3631, "strict_start": false, "episodes": [[3338, 3631], [3586, 3631]]}
+{"class": "热身的人", "seq": "warmup", "uncertain": true, "n_frames": 3961, "k": 2, "f0": 2704, "f1": 3049, "strict_start": true, "episodes": [[2742, 3049], [3004, 3049]]}
+{"class": "热身的人", "seq": "warmup", "uncertain": true, "n_frames": 3961, "k": 2, "f0": 2981, "f1": 3383, "strict_start": true, "episodes": [[3004, 3383], [3338, 3383]]}
+{"class": "热身的人", "seq": "warmup", "uncertain": true, "n_frames": 3961, "k": 2, "f0": 3294, "f1": 3631, "strict_start": true, "episodes": [[3338, 3631], [3586, 3631]]}
+{"class": "热身的人", "seq": "warmup", "uncertain": true, "n_frames": 3961, "k": 3, "f0": 290, "f1": 798, "strict_start": false, "episodes": [[305, 798], [472, 798], [753, 798]]}
+{"class": "热身的人", "seq": "warmup", "uncertain": true, "n_frames": 3961, "k": 3, "f0": 2727, "f1": 3383, "strict_start": false, "episodes": [[2742, 3383], [3004, 3383], [3338, 3383]]}
+{"class": "热身的人", "seq": "warmup", "uncertain": true, "n_frames": 3961, "k": 3, "f0": 2989, "f1": 3631, "strict_start": false, "episodes": [[3004, 3631], [3338, 3631], [3586, 3631]]}
+{"class": "热身的人", "seq": "warmup", "uncertain": true, "n_frames": 3961, "k": 3, "f0": 263, "f1": 798, "strict_start": true, "episodes": [[305, 798], [472, 798], [753, 798]]}
+{"class": "热身的人", "seq": "warmup", "uncertain": true, "n_frames": 3961, "k": 3, "f0": 2704, "f1": 3383, "strict_start": true, "episodes": [[2742, 3383], [3004, 3383], [3338, 3383]]}
+{"class": "热身的人", "seq": "warmup", "uncertain": true, "n_frames": 3961, "k": 3, "f0": 2981, "f1": 3631, "strict_start": true, "episodes": [[3004, 3631], [3338, 3631], [3586, 3631]]}
+{"class": "翼装飞行者", "seq": "wingsuit", "uncertain": true, "n_frames": 2508, "k": 1, "f0": 1808, "f1": 1977, "strict_start": true, "episodes": [[1932, 1977]]}
+{"class": "翼装飞行者", "seq": "wingsuit", "uncertain": true, "n_frames": 2508, "k": 2, "f0": 1808, "f1": 2219, "strict_start": true, "episodes": [[1932, 2219], [2174, 2219]]}
+{"class": "翼装飞行者", "seq": "wingsuit", "uncertain": true, "n_frames": 2508, "k": 2, "f0": 2157, "f1": 2455, "strict_start": true, "episodes": [[2174, 2455], [2410, 2455]]}
+{"class": "翼装飞行者", "seq": "wingsuit", "uncertain": true, "n_frames": 2508, "k": 2, "f0": 1917, "f1": 2219, "strict_start": false, "episodes": [[1932, 2219], [2174, 2219]]}
+{"class": "翼装飞行者", "seq": "wingsuit", "uncertain": true, "n_frames": 2508, "k": 2, "f0": 2159, "f1": 2455, "strict_start": false, "episodes": [[2174, 2455], [2410, 2455]]}
+{"class": "翼装飞行者", "seq": "wingsuit", "uncertain": true, "n_frames": 2508, "k": 3, "f0": 1808, "f1": 2455, "strict_start": true, "episodes": [[1932, 2455], [2174, 2455], [2410, 2455]]}
+{"class": "翼装飞行者", "seq": "wingsuit", "uncertain": true, "n_frames": 2508, "k": 3, "f0": 1917, "f1": 2455, "strict_start": false, "episodes": [[1932, 2455], [2174, 2455], [2410, 2455]]}
+{"class": "摩托车", "seq": "yamaha", "uncertain": false, "n_frames": 3143, "k": 2, "f0": 0, "f1": 334, "strict_start": false, "episodes": [[0, 334], [289, 334]]}
+{"class": "摩托车", "seq": "yamaha", "uncertain": false, "n_frames": 3143, "k": 3, "f0": 2747, "f1": 2959, "strict_start": false, "episodes": [[2762, 2959], [2839, 2959], [2914, 2959]]}
+{"class": "摩托车", "seq": "yamaha", "uncertain": false, "n_frames": 3143, "k": 3, "f0": 2824, "f1": 3035, "strict_start": false, "episodes": [[2839, 3035], [2914, 3035], [2990, 3035]]}
+{"class": "摩托车", "seq": "yamaha", "uncertain": false, "n_frames": 3143, "k": 3, "f0": 2899, "f1": 3107, "strict_start": false, "episodes": [[2914, 3107], [2990, 3107], [3062, 3107]]}
+{"class": "摩托车", "seq": "yamaha", "uncertain": false, "n_frames": 3143, "k": 3, "f0": 2742, "f1": 2959, "strict_start": true, "episodes": [[2762, 2959], [2839, 2959], [2914, 2959]]}
+{"class": "摩托车", "seq": "yamaha", "uncertain": false, "n_frames": 3143, "k": 3, "f0": 2818, "f1": 3035, "strict_start": true, "episodes": [[2839, 3035], [2914, 3035], [2990, 3035]]}
+{"class": "摩托车", "seq": "yamaha", "uncertain": false, "n_frames": 3143, "k": 3, "f0": 2892, "f1": 3107, "strict_start": true, "episodes": [[2914, 3107], [2990, 3107], [3062, 3107]]}

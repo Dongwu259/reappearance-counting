@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite the paper and the archived artifact."
+type: software
+title: "Repairing Reappearance Counting in Video LLMs and Measuring Its Dependence on Event Evidence"
+version: "2.1"
+date-released: "2026-12-23"
+authors:
+  - family-names: "Qian"
+    given-names: "Dongwu"
+    affiliation: "Independent Researcher"
+repository-code: "https://github.com/Dongwu259/reappearance-counting"
+url: "https://arxiv.org/abs/2611.09949"
+license: "MIT"
+keywords:
+  - "video LLMs"
+  - "temporal perception"
+  - "object counting"
+  - "reproducibility"

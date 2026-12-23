@@ -1,0 +1,5811 @@
+{
+  "oof_auc": 0.9908755961820667,
+  "n_rows": 5000,
+  "parser_correct_rate": 0.4958,
+  "eval": {
+    "seq": {
+      "gt": {
+        "gate_auc_parser_correct": null,
+        "gate": [
+          0.987,
+          0.965,
+          0.984,
+          0.946,
+          0.471,
+          0.978,
+          0.977,
+          0.761,
+          0.41,
+          0.196,
+          0.938,
+          0.926,
+          0.926,
+          0.892,
+          0.958,
+          0.991,
+          0.518,
+          0.822
+        ],
+        "results": {
+          "thr_0.0": {
+            "acc": 1.0,
+            "correct": 18,
+            "parser_used": 18
+          },
+          "thr_0.3": {
+            "acc": 1.0,
+            "correct": 18,
+            "parser_used": 17
+          },
+          "thr_0.5": {
+            "acc": 1.0,
+            "correct": 18,
+            "parser_used": 15
+          },
+          "thr_0.7": {
+            "acc": 1.0,
+            "correct": 18,
+            "parser_used": 14
+          },
+          "thr_0.9": {
+            "acc": 1.0,
+            "correct": 18,
+            "parser_used": 11
+          }
+        },
+        "per_clip": [
+          {
+            "file": "realcount_v1/clips/rc_bird1_k1_001.mp4",
+            "k": 1,
+            "parser": 1,
+            "llm": 1,
+            "gate": 0.987,
+            "use_parser": true,
+            "hybrid": 1,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_boat_k1_002.mp4",
+            "k": 1,
+            "parser": 1,
+            "llm": 1,
+            "gate": 0.965,
+            "use_parser": true,
+            "hybrid": 1,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_car1_k1_004.mp4",
+            "k": 1,
+            "parser": 1,
+            "llm": 1,
+            "gate": 0.984,
+            "use_parser": true,
+            "hybrid": 1,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_helicopter_k1_011.mp4",
+            "k": 1,
+            "parser": 1,
+            "llm": 1,
+            "gate": 0.946,
+            "use_parser": true,
+            "hybrid": 1,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_ballet_k2_020.mp4",
+            "k": 2,
+            "parser": 2,
+            "llm": 2,
+            "gate": 0.471,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_freesbiedog_k2_030.mp4",
+            "k": 2,
+            "parser": 2,
+            "llm": 2,
+            "gate": 0.978,
+            "use_parser": true,
+            "hybrid": 2,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_skiing_k2_034.mp4",
+            "k": 2,
+            "parser": 2,
+            "llm": 2,
+            "gate": 0.977,
+            "use_parser": true,
+            "hybrid": 2,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_uav1_k2_037.mp4",
+            "k": 2,
+            "parser": 2,
+            "llm": 2,
+            "gate": 0.761,
+            "use_parser": true,
+            "hybrid": 2,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_wingsuit_k2_039.mp4",
+            "k": 2,
+            "parser": 2,
+            "llm": 2,
+            "gate": 0.41,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_ballet_k3_040.mp4",
+            "k": 3,
+            "parser": 3,
+            "llm": 3,
+            "gate": 0.196,
+            "use_parser": false,
+            "hybrid": 3,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_skiing_k3_053.mp4",
+            "k": 3,
+            "parser": 3,
+            "llm": 3,
+            "gate": 0.938,
+            "use_parser": true,
+            "hybrid": 3,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_yamaha_k3_058.mp4",
+            "k": 3,
+            "parser": 3,
+            "llm": 3,
+            "gate": 0.926,
+            "use_parser": true,
+            "hybrid": 3,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_yamaha_k3_059.mp4",
+            "k": 3,
+            "parser": 3,
+            "llm": 3,
+            "gate": 0.926,
+            "use_parser": true,
+            "hybrid": 3,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips_refill/rf_skiing_000.mp4",
+            "k": 2,
+            "parser": 2,
+            "llm": 2,
+            "gate": 0.892,
+            "use_parser": true,
+            "hybrid": 2,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips_refill/rf_freesbiedog_001.mp4",
+            "k": 3,
+            "parser": 3,
+            "llm": 2,
+            "gate": 0.958,
+            "use_parser": true,
+            "hybrid": 3,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips_refill/rf_bird1_004.mp4",
+            "k": 1,
+            "parser": 1,
+            "llm": 1,
+            "gate": 0.991,
+            "use_parser": true,
+            "hybrid": 1,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips_refill/rf_bicycle_005.mp4",
+            "k": 3,
+            "parser": 3,
+            "llm": 3,
+            "gate": 0.518,
+            "use_parser": true,
+            "hybrid": 3,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips_refill/rf_bicycle_007.mp4",
+            "k": 2,
+            "parser": 2,
+            "llm": 2,
+            "gate": 0.822,
+            "use_parser": true,
+            "hybrid": 2,
+            "correct": true
+          }
+        ]
+      },
+      "gt_flip_10": {
+        "gate_auc_parser_correct": 1.0,
+        "gate": [
+          0.004,
+          0.965,
+          0.006,
+          0.946,
+          0.591,
+          0.0,
+          0.977,
+          0.303,
+          0.026,
+          0.017,
+          0.0,
+          0.906,
+          0.926,
+          0.194,
+          0.002,
+          0.991,
+          0.009,
+          0.177
+        ],
+        "results": {
+          "thr_0.0": {
+            "acc": 0.3333333333333333,
+            "correct": 6,
+            "parser_used": 18
+          },
+          "thr_0.3": {
+            "acc": 0.6111111111111112,
+            "correct": 11,
+            "parser_used": 8
+          },
+          "thr_0.5": {
+            "acc": 0.6666666666666666,
+            "correct": 12,
+            "parser_used": 7
+          },
+          "thr_0.7": {
+            "acc": 0.6666666666666666,
+            "correct": 12,
+            "parser_used": 6
+          },
+          "thr_0.9": {
+            "acc": 0.6666666666666666,
+            "correct": 12,
+            "parser_used": 6
+          }
+        },
+        "per_clip": [
+          {
+            "file": "realcount_v1/clips/rc_bird1_k1_001.mp4",
+            "k": 1,
+            "parser": 4,
+            "llm": 2,
+            "gate": 0.004,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips/rc_boat_k1_002.mp4",
+            "k": 1,
+            "parser": 1,
+            "llm": 1,
+            "gate": 0.965,
+            "use_parser": true,
+            "hybrid": 1,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_car1_k1_004.mp4",
+            "k": 1,
+            "parser": 2,
+            "llm": 2,
+            "gate": 0.006,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips/rc_helicopter_k1_011.mp4",
+            "k": 1,
+            "parser": 1,
+            "llm": 1,
+            "gate": 0.946,
+            "use_parser": true,
+            "hybrid": 1,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_ballet_k2_020.mp4",
+            "k": 2,
+            "parser": 3,
+            "llm": 3,
+            "gate": 0.591,
+            "use_parser": true,
+            "hybrid": 3,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips/rc_freesbiedog_k2_030.mp4",
+            "k": 2,
+            "parser": 7,
+            "llm": 3,
+            "gate": 0.0,
+            "use_parser": false,
+            "hybrid": 3,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips/rc_skiing_k2_034.mp4",
+            "k": 2,
+            "parser": 2,
+            "llm": 2,
+            "gate": 0.977,
+            "use_parser": true,
+            "hybrid": 2,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_uav1_k2_037.mp4",
+            "k": 2,
+            "parser": 3,
+            "llm": 2,
+            "gate": 0.303,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_wingsuit_k2_039.mp4",
+            "k": 2,
+            "parser": 4,
+            "llm": 2,
+            "gate": 0.026,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_ballet_k3_040.mp4",
+            "k": 3,
+            "parser": 4,
+            "llm": 3,
+            "gate": 0.017,
+            "use_parser": false,
+            "hybrid": 3,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_skiing_k3_053.mp4",
+            "k": 3,
+            "parser": 7,
+            "llm": 3,
+            "gate": 0.0,
+            "use_parser": false,
+            "hybrid": 3,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_yamaha_k3_058.mp4",
+            "k": 3,
+            "parser": 3,
+            "llm": 3,
+            "gate": 0.906,
+            "use_parser": true,
+            "hybrid": 3,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_yamaha_k3_059.mp4",
+            "k": 3,
+            "parser": 3,
+            "llm": 3,
+            "gate": 0.926,
+            "use_parser": true,
+            "hybrid": 3,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips_refill/rf_skiing_000.mp4",
+            "k": 2,
+            "parser": 3,
+            "llm": 3,
+            "gate": 0.194,
+            "use_parser": false,
+            "hybrid": 3,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips_refill/rf_freesbiedog_001.mp4",
+            "k": 3,
+            "parser": 7,
+            "llm": 3,
+            "gate": 0.002,
+            "use_parser": false,
+            "hybrid": 3,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips_refill/rf_bird1_004.mp4",
+            "k": 1,
+            "parser": 1,
+            "llm": 1,
+            "gate": 0.991,
+            "use_parser": true,
+            "hybrid": 1,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips_refill/rf_bicycle_005.mp4",
+            "k": 3,
+            "parser": 4,
+            "llm": 3,
+            "gate": 0.009,
+            "use_parser": false,
+            "hybrid": 3,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips_refill/rf_bicycle_007.mp4",
+            "k": 2,
+            "parser": 4,
+            "llm": 3,
+            "gate": 0.177,
+            "use_parser": false,
+            "hybrid": 3,
+            "correct": false
+          }
+        ]
+      },
+      "gt_flip_20": {
+        "gate_auc_parser_correct": 0.9538461538461538,
+        "gate": [
+          0.003,
+          0.003,
+          0.283,
+          0.243,
+          0.498,
+          0.0,
+          0.0,
+          0.0,
+          0.901,
+          0.196,
+          0.001,
+          0.906,
+          0.591,
+          0.12,
+          0.014,
+          0.45,
+          0.121,
+          0.073
+        ],
+        "results": {
+          "thr_0.0": {
+            "acc": 0.2777777777777778,
+            "correct": 5,
+            "parser_used": 18
+          },
+          "thr_0.3": {
+            "acc": 0.5555555555555556,
+            "correct": 10,
+            "parser_used": 5
+          },
+          "thr_0.5": {
+            "acc": 0.5555555555555556,
+            "correct": 10,
+            "parser_used": 3
+          },
+          "thr_0.7": {
+            "acc": 0.5555555555555556,
+            "correct": 10,
+            "parser_used": 2
+          },
+          "thr_0.9": {
+            "acc": 0.5555555555555556,
+            "correct": 10,
+            "parser_used": 2
+          }
+        },
+        "per_clip": [
+          {
+            "file": "realcount_v1/clips/rc_bird1_k1_001.mp4",
+            "k": 1,
+            "parser": 3,
+            "llm": 2,
+            "gate": 0.003,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips/rc_boat_k1_002.mp4",
+            "k": 1,
+            "parser": 2,
+            "llm": 2,
+            "gate": 0.003,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips/rc_car1_k1_004.mp4",
+            "k": 1,
+            "parser": 3,
+            "llm": 2,
+            "gate": 0.283,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips/rc_helicopter_k1_011.mp4",
+            "k": 1,
+            "parser": 2,
+            "llm": 2,
+            "gate": 0.243,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips/rc_ballet_k2_020.mp4",
+            "k": 2,
+            "parser": 2,
+            "llm": 2,
+            "gate": 0.498,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_freesbiedog_k2_030.mp4",
+            "k": 2,
+            "parser": 6,
+            "llm": 3,
+            "gate": 0.0,
+            "use_parser": false,
+            "hybrid": 3,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips/rc_skiing_k2_034.mp4",
+            "k": 2,
+            "parser": 4,
+            "llm": 3,
+            "gate": 0.0,
+            "use_parser": false,
+            "hybrid": 3,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips/rc_uav1_k2_037.mp4",
+            "k": 2,
+            "parser": 6,
+            "llm": 2,
+            "gate": 0.0,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_wingsuit_k2_039.mp4",
+            "k": 2,
+            "parser": 2,
+            "llm": 3,
+            "gate": 0.901,
+            "use_parser": true,
+            "hybrid": 2,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_ballet_k3_040.mp4",
+            "k": 3,
+            "parser": 3,
+            "llm": 3,
+            "gate": 0.196,
+            "use_parser": false,
+            "hybrid": 3,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_skiing_k3_053.mp4",
+            "k": 3,
+            "parser": 11,
+            "llm": 3,
+            "gate": 0.001,
+            "use_parser": false,
+            "hybrid": 3,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_yamaha_k3_058.mp4",
+            "k": 3,
+            "parser": 3,
+            "llm": 3,
+            "gate": 0.906,
+            "use_parser": true,
+            "hybrid": 3,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_yamaha_k3_059.mp4",
+            "k": 3,
+            "parser": 3,
+            "llm": 3,
+            "gate": 0.591,
+            "use_parser": true,
+            "hybrid": 3,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips_refill/rf_skiing_000.mp4",
+            "k": 2,
+            "parser": 5,
+            "llm": 3,
+            "gate": 0.12,
+            "use_parser": false,
+            "hybrid": 3,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips_refill/rf_freesbiedog_001.mp4",
+            "k": 3,
+            "parser": 6,
+            "llm": 3,
+            "gate": 0.014,
+            "use_parser": false,
+            "hybrid": 3,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips_refill/rf_bird1_004.mp4",
+            "k": 1,
+            "parser": 2,
+            "llm": 2,
+            "gate": 0.45,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips_refill/rf_bicycle_005.mp4",
+            "k": 3,
+            "parser": 4,
+            "llm": 3,
+            "gate": 0.121,
+            "use_parser": false,
+            "hybrid": 3,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips_refill/rf_bicycle_007.mp4",
+            "k": 2,
+            "parser": 3,
+            "llm": 2,
+            "gate": 0.073,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": true
+          }
+        ]
+      },
+      "gt_flip_30": {
+        "gate_auc_parser_correct": 0.8,
+        "gate": [
+          0.22,
+          0.581,
+          0.942,
+          0.169,
+          0.006,
+          0.0,
+          0.0,
+          0.175,
+          0.001,
+          0.01,
+          0.001,
+          0.0,
+          0.544,
+          0.0,
+          0.0,
+          0.45,
+          0.022,
+          0.393
+        ],
+        "results": {
+          "thr_0.0": {
+            "acc": 0.16666666666666666,
+            "correct": 3,
+            "parser_used": 18
+          },
+          "thr_0.3": {
+            "acc": 0.5,
+            "correct": 9,
+            "parser_used": 5
+          },
+          "thr_0.5": {
+            "acc": 0.5,
+            "correct": 9,
+            "parser_used": 3
+          },
+          "thr_0.7": {
+            "acc": 0.5,
+            "correct": 9,
+            "parser_used": 1
+          },
+          "thr_0.9": {
+            "acc": 0.5,
+            "correct": 9,
+            "parser_used": 1
+          }
+        },
+        "per_clip": [
+          {
+            "file": "realcount_v1/clips/rc_bird1_k1_001.mp4",
+            "k": 1,
+            "parser": 2,
+            "llm": 2,
+            "gate": 0.22,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips/rc_boat_k1_002.mp4",
+            "k": 1,
+            "parser": 2,
+            "llm": 2,
+            "gate": 0.581,
+            "use_parser": true,
+            "hybrid": 2,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips/rc_car1_k1_004.mp4",
+            "k": 1,
+            "parser": 1,
+            "llm": 2,
+            "gate": 0.942,
+            "use_parser": true,
+            "hybrid": 1,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_helicopter_k1_011.mp4",
+            "k": 1,
+            "parser": 2,
+            "llm": 2,
+            "gate": 0.169,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips/rc_ballet_k2_020.mp4",
+            "k": 2,
+            "parser": 2,
+            "llm": 2,
+            "gate": 0.006,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_freesbiedog_k2_030.mp4",
+            "k": 2,
+            "parser": 8,
+            "llm": 3,
+            "gate": 0.0,
+            "use_parser": false,
+            "hybrid": 3,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips/rc_skiing_k2_034.mp4",
+            "k": 2,
+            "parser": 5,
+            "llm": 3,
+            "gate": 0.0,
+            "use_parser": false,
+            "hybrid": 3,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips/rc_uav1_k2_037.mp4",
+            "k": 2,
+            "parser": 3,
+            "llm": 2,
+            "gate": 0.175,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_wingsuit_k2_039.mp4",
+            "k": 2,
+            "parser": 8,
+            "llm": 2,
+            "gate": 0.001,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_ballet_k3_040.mp4",
+            "k": 3,
+            "parser": 6,
+            "llm": 3,
+            "gate": 0.01,
+            "use_parser": false,
+            "hybrid": 3,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_skiing_k3_053.mp4",
+            "k": 3,
+            "parser": 9,
+            "llm": 3,
+            "gate": 0.001,
+            "use_parser": false,
+            "hybrid": 3,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_yamaha_k3_058.mp4",
+            "k": 3,
+            "parser": 4,
+            "llm": 2,
+            "gate": 0.0,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips/rc_yamaha_k3_059.mp4",
+            "k": 3,
+            "parser": 3,
+            "llm": 3,
+            "gate": 0.544,
+            "use_parser": true,
+            "hybrid": 3,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips_refill/rf_skiing_000.mp4",
+            "k": 2,
+            "parser": 5,
+            "llm": 3,
+            "gate": 0.0,
+            "use_parser": false,
+            "hybrid": 3,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips_refill/rf_freesbiedog_001.mp4",
+            "k": 3,
+            "parser": 8,
+            "llm": 3,
+            "gate": 0.0,
+            "use_parser": false,
+            "hybrid": 3,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips_refill/rf_bird1_004.mp4",
+            "k": 1,
+            "parser": 2,
+            "llm": 2,
+            "gate": 0.45,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips_refill/rf_bicycle_005.mp4",
+            "k": 3,
+            "parser": 4,
+            "llm": 3,
+            "gate": 0.022,
+            "use_parser": false,
+            "hybrid": 3,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips_refill/rf_bicycle_007.mp4",
+            "k": 2,
+            "parser": 3,
+            "llm": 3,
+            "gate": 0.393,
+            "use_parser": false,
+            "hybrid": 3,
+            "correct": false
+          }
+        ]
+      },
+      "gt_flip_40": {
+        "gate_auc_parser_correct": 0.7058823529411764,
+        "gate": [
+          0.001,
+          0.651,
+          0.323,
+          0.223,
+          0.003,
+          0.0,
+          0.002,
+          0.003,
+          0.011,
+          0.315,
+          0.001,
+          0.23,
+          0.413,
+          0.001,
+          0.001,
+          0.574,
+          0.012,
+          0.009
+        ],
+        "results": {
+          "thr_0.0": {
+            "acc": 0.05555555555555555,
+            "correct": 1,
+            "parser_used": 18
+          },
+          "thr_0.3": {
+            "acc": 0.2777777777777778,
+            "correct": 5,
+            "parser_used": 5
+          },
+          "thr_0.5": {
+            "acc": 0.3888888888888889,
+            "correct": 7,
+            "parser_used": 2
+          },
+          "thr_0.7": {
+            "acc": 0.3888888888888889,
+            "correct": 7,
+            "parser_used": 0
+          },
+          "thr_0.9": {
+            "acc": 0.3888888888888889,
+            "correct": 7,
+            "parser_used": 0
+          }
+        },
+        "per_clip": [
+          {
+            "file": "realcount_v1/clips/rc_bird1_k1_001.mp4",
+            "k": 1,
+            "parser": 3,
+            "llm": 2,
+            "gate": 0.001,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips/rc_boat_k1_002.mp4",
+            "k": 1,
+            "parser": 2,
+            "llm": 2,
+            "gate": 0.651,
+            "use_parser": true,
+            "hybrid": 2,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips/rc_car1_k1_004.mp4",
+            "k": 1,
+            "parser": 2,
+            "llm": 2,
+            "gate": 0.323,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips/rc_helicopter_k1_011.mp4",
+            "k": 1,
+            "parser": 3,
+            "llm": 3,
+            "gate": 0.223,
+            "use_parser": false,
+            "hybrid": 3,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips/rc_ballet_k2_020.mp4",
+            "k": 2,
+            "parser": 5,
+            "llm": 3,
+            "gate": 0.003,
+            "use_parser": false,
+            "hybrid": 3,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips/rc_freesbiedog_k2_030.mp4",
+            "k": 2,
+            "parser": 7,
+            "llm": 3,
+            "gate": 0.0,
+            "use_parser": false,
+            "hybrid": 3,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips/rc_skiing_k2_034.mp4",
+            "k": 2,
+            "parser": 4,
+            "llm": 3,
+            "gate": 0.002,
+            "use_parser": false,
+            "hybrid": 3,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips/rc_uav1_k2_037.mp4",
+            "k": 2,
+            "parser": 4,
+            "llm": 2,
+            "gate": 0.003,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_wingsuit_k2_039.mp4",
+            "k": 2,
+            "parser": 7,
+            "llm": 2,
+            "gate": 0.011,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_ballet_k3_040.mp4",
+            "k": 3,
+            "parser": 4,
+            "llm": 3,
+            "gate": 0.315,
+            "use_parser": false,
+            "hybrid": 3,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_skiing_k3_053.mp4",
+            "k": 3,
+            "parser": 12,
+            "llm": 3,
+            "gate": 0.001,
+            "use_parser": false,
+            "hybrid": 3,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_yamaha_k3_058.mp4",
+            "k": 3,
+            "parser": 3,
+            "llm": 2,
+            "gate": 0.23,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips/rc_yamaha_k3_059.mp4",
+            "k": 3,
+            "parser": 2,
+            "llm": 3,
+            "gate": 0.413,
+            "use_parser": false,
+            "hybrid": 3,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips_refill/rf_skiing_000.mp4",
+            "k": 2,
+            "parser": 5,
+            "llm": 3,
+            "gate": 0.001,
+            "use_parser": false,
+            "hybrid": 3,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips_refill/rf_freesbiedog_001.mp4",
+            "k": 3,
+            "parser": 9,
+            "llm": 3,
+            "gate": 0.001,
+            "use_parser": false,
+            "hybrid": 3,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips_refill/rf_bird1_004.mp4",
+            "k": 1,
+            "parser": 2,
+            "llm": 2,
+            "gate": 0.574,
+            "use_parser": true,
+            "hybrid": 2,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips_refill/rf_bicycle_005.mp4",
+            "k": 3,
+            "parser": 6,
+            "llm": 3,
+            "gate": 0.012,
+            "use_parser": false,
+            "hybrid": 3,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips_refill/rf_bicycle_007.mp4",
+            "k": 2,
+            "parser": 4,
+            "llm": 3,
+            "gate": 0.009,
+            "use_parser": false,
+            "hybrid": 3,
+            "correct": false
+          }
+        ]
+      },
+      "gt_flip_50": {
+        "gate_auc_parser_correct": 0.96875,
+        "gate": [
+          0.019,
+          0.974,
+          0.425,
+          0.075,
+          0.135,
+          0.005,
+          0.001,
+          0.001,
+          0.01,
+          0.002,
+          0.001,
+          0.002,
+          0.006,
+          0.816,
+          0.003,
+          0.295,
+          0.002,
+          0.006
+        ],
+        "results": {
+          "thr_0.0": {
+            "acc": 0.1111111111111111,
+            "correct": 2,
+            "parser_used": 18
+          },
+          "thr_0.3": {
+            "acc": 0.5555555555555556,
+            "correct": 10,
+            "parser_used": 3
+          },
+          "thr_0.5": {
+            "acc": 0.5,
+            "correct": 9,
+            "parser_used": 2
+          },
+          "thr_0.7": {
+            "acc": 0.5,
+            "correct": 9,
+            "parser_used": 2
+          },
+          "thr_0.9": {
+            "acc": 0.5,
+            "correct": 9,
+            "parser_used": 1
+          }
+        },
+        "per_clip": [
+          {
+            "file": "realcount_v1/clips/rc_bird1_k1_001.mp4",
+            "k": 1,
+            "parser": 4,
+            "llm": 2,
+            "gate": 0.019,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips/rc_boat_k1_002.mp4",
+            "k": 1,
+            "parser": 1,
+            "llm": 1,
+            "gate": 0.974,
+            "use_parser": true,
+            "hybrid": 1,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_car1_k1_004.mp4",
+            "k": 1,
+            "parser": 1,
+            "llm": 2,
+            "gate": 0.425,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips/rc_helicopter_k1_011.mp4",
+            "k": 1,
+            "parser": 3,
+            "llm": 3,
+            "gate": 0.075,
+            "use_parser": false,
+            "hybrid": 3,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips/rc_ballet_k2_020.mp4",
+            "k": 2,
+            "parser": 3,
+            "llm": 2,
+            "gate": 0.135,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_freesbiedog_k2_030.mp4",
+            "k": 2,
+            "parser": 9,
+            "llm": 3,
+            "gate": 0.005,
+            "use_parser": false,
+            "hybrid": 3,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips/rc_skiing_k2_034.mp4",
+            "k": 2,
+            "parser": 7,
+            "llm": 3,
+            "gate": 0.001,
+            "use_parser": false,
+            "hybrid": 3,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips/rc_uav1_k2_037.mp4",
+            "k": 2,
+            "parser": 6,
+            "llm": 2,
+            "gate": 0.001,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_wingsuit_k2_039.mp4",
+            "k": 2,
+            "parser": 5,
+            "llm": 2,
+            "gate": 0.01,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_ballet_k3_040.mp4",
+            "k": 3,
+            "parser": 5,
+            "llm": 3,
+            "gate": 0.002,
+            "use_parser": false,
+            "hybrid": 3,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_skiing_k3_053.mp4",
+            "k": 3,
+            "parser": 14,
+            "llm": 3,
+            "gate": 0.001,
+            "use_parser": false,
+            "hybrid": 3,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_yamaha_k3_058.mp4",
+            "k": 3,
+            "parser": 5,
+            "llm": 3,
+            "gate": 0.002,
+            "use_parser": false,
+            "hybrid": 3,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_yamaha_k3_059.mp4",
+            "k": 3,
+            "parser": 4,
+            "llm": 2,
+            "gate": 0.006,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips_refill/rf_skiing_000.mp4",
+            "k": 2,
+            "parser": 4,
+            "llm": 3,
+            "gate": 0.816,
+            "use_parser": true,
+            "hybrid": 4,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips_refill/rf_freesbiedog_001.mp4",
+            "k": 3,
+            "parser": 6,
+            "llm": 3,
+            "gate": 0.003,
+            "use_parser": false,
+            "hybrid": 3,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips_refill/rf_bird1_004.mp4",
+            "k": 1,
+            "parser": 3,
+            "llm": 2,
+            "gate": 0.295,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips_refill/rf_bicycle_005.mp4",
+            "k": 3,
+            "parser": 7,
+            "llm": 3,
+            "gate": 0.002,
+            "use_parser": false,
+            "hybrid": 3,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips_refill/rf_bicycle_007.mp4",
+            "k": 2,
+            "parser": 4,
+            "llm": 3,
+            "gate": 0.006,
+            "use_parser": false,
+            "hybrid": 3,
+            "correct": false
+          }
+        ]
+      },
+      "gt_jitter_p1": {
+        "gate_auc_parser_correct": 1.0,
+        "gate": [
+          0.032,
+          0.97,
+          0.023,
+          0.973,
+          0.01,
+          0.002,
+          0.012,
+          0.036,
+          0.051,
+          0.002,
+          0.001,
+          0.011,
+          0.011,
+          0.03,
+          0.003,
+          0.08,
+          0.001,
+          0.179
+        ],
+        "results": {
+          "thr_0.0": {
+            "acc": 0.1111111111111111,
+            "correct": 2,
+            "parser_used": 18
+          },
+          "thr_0.3": {
+            "acc": 0.8333333333333334,
+            "correct": 15,
+            "parser_used": 2
+          },
+          "thr_0.5": {
+            "acc": 0.8333333333333334,
+            "correct": 15,
+            "parser_used": 2
+          },
+          "thr_0.7": {
+            "acc": 0.8333333333333334,
+            "correct": 15,
+            "parser_used": 2
+          },
+          "thr_0.9": {
+            "acc": 0.8333333333333334,
+            "correct": 15,
+            "parser_used": 2
+          }
+        },
+        "per_clip": [
+          {
+            "file": "realcount_v1/clips/rc_bird1_k1_001.mp4",
+            "k": 1,
+            "parser": 2,
+            "llm": 2,
+            "gate": 0.032,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips/rc_boat_k1_002.mp4",
+            "k": 1,
+            "parser": 1,
+            "llm": 1,
+            "gate": 0.97,
+            "use_parser": true,
+            "hybrid": 1,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_car1_k1_004.mp4",
+            "k": 1,
+            "parser": 2,
+            "llm": 1,
+            "gate": 0.023,
+            "use_parser": false,
+            "hybrid": 1,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_helicopter_k1_011.mp4",
+            "k": 1,
+            "parser": 1,
+            "llm": 2,
+            "gate": 0.973,
+            "use_parser": true,
+            "hybrid": 1,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_ballet_k2_020.mp4",
+            "k": 2,
+            "parser": 4,
+            "llm": 2,
+            "gate": 0.01,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_freesbiedog_k2_030.mp4",
+            "k": 2,
+            "parser": 4,
+            "llm": 2,
+            "gate": 0.002,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_skiing_k2_034.mp4",
+            "k": 2,
+            "parser": 3,
+            "llm": 2,
+            "gate": 0.012,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_uav1_k2_037.mp4",
+            "k": 2,
+            "parser": 4,
+            "llm": 2,
+            "gate": 0.036,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_wingsuit_k2_039.mp4",
+            "k": 2,
+            "parser": 3,
+            "llm": 2,
+            "gate": 0.051,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_ballet_k3_040.mp4",
+            "k": 3,
+            "parser": 6,
+            "llm": 3,
+            "gate": 0.002,
+            "use_parser": false,
+            "hybrid": 3,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_skiing_k3_053.mp4",
+            "k": 3,
+            "parser": 6,
+            "llm": 3,
+            "gate": 0.001,
+            "use_parser": false,
+            "hybrid": 3,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_yamaha_k3_058.mp4",
+            "k": 3,
+            "parser": 5,
+            "llm": 3,
+            "gate": 0.011,
+            "use_parser": false,
+            "hybrid": 3,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_yamaha_k3_059.mp4",
+            "k": 3,
+            "parser": 5,
+            "llm": 3,
+            "gate": 0.011,
+            "use_parser": false,
+            "hybrid": 3,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips_refill/rf_skiing_000.mp4",
+            "k": 2,
+            "parser": 4,
+            "llm": 3,
+            "gate": 0.03,
+            "use_parser": false,
+            "hybrid": 3,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips_refill/rf_freesbiedog_001.mp4",
+            "k": 3,
+            "parser": 6,
+            "llm": 3,
+            "gate": 0.003,
+            "use_parser": false,
+            "hybrid": 3,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips_refill/rf_bird1_004.mp4",
+            "k": 1,
+            "parser": 2,
+            "llm": 2,
+            "gate": 0.08,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips_refill/rf_bicycle_005.mp4",
+            "k": 3,
+            "parser": 5,
+            "llm": 3,
+            "gate": 0.001,
+            "use_parser": false,
+            "hybrid": 3,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips_refill/rf_bicycle_007.mp4",
+            "k": 2,
+            "parser": 3,
+            "llm": 2,
+            "gate": 0.179,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": true
+          }
+        ]
+      },
+      "gt_jitter_m1": {
+        "gate_auc_parser_correct": 0.987012987012987,
+        "gate": [
+          0.987,
+          0.965,
+          0.984,
+          0.946,
+          0.505,
+          0.967,
+          0.011,
+          0.137,
+          0.066,
+          0.001,
+          0.701,
+          0.028,
+          0.028,
+          0.028,
+          0.008,
+          0.991,
+          0.002,
+          0.278
+        ],
+        "results": {
+          "thr_0.0": {
+            "acc": 0.3888888888888889,
+            "correct": 7,
+            "parser_used": 18
+          },
+          "thr_0.3": {
+            "acc": 0.8333333333333334,
+            "correct": 15,
+            "parser_used": 8
+          },
+          "thr_0.5": {
+            "acc": 0.8333333333333334,
+            "correct": 15,
+            "parser_used": 8
+          },
+          "thr_0.7": {
+            "acc": 0.8333333333333334,
+            "correct": 15,
+            "parser_used": 7
+          },
+          "thr_0.9": {
+            "acc": 0.8888888888888888,
+            "correct": 16,
+            "parser_used": 6
+          }
+        },
+        "per_clip": [
+          {
+            "file": "realcount_v1/clips/rc_bird1_k1_001.mp4",
+            "k": 1,
+            "parser": 1,
+            "llm": 1,
+            "gate": 0.987,
+            "use_parser": true,
+            "hybrid": 1,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_boat_k1_002.mp4",
+            "k": 1,
+            "parser": 1,
+            "llm": 1,
+            "gate": 0.965,
+            "use_parser": true,
+            "hybrid": 1,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_car1_k1_004.mp4",
+            "k": 1,
+            "parser": 1,
+            "llm": 1,
+            "gate": 0.984,
+            "use_parser": true,
+            "hybrid": 1,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_helicopter_k1_011.mp4",
+            "k": 1,
+            "parser": 1,
+            "llm": 1,
+            "gate": 0.946,
+            "use_parser": true,
+            "hybrid": 1,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_ballet_k2_020.mp4",
+            "k": 2,
+            "parser": 2,
+            "llm": 2,
+            "gate": 0.505,
+            "use_parser": true,
+            "hybrid": 2,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_freesbiedog_k2_030.mp4",
+            "k": 2,
+            "parser": 2,
+            "llm": 2,
+            "gate": 0.967,
+            "use_parser": true,
+            "hybrid": 2,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_skiing_k2_034.mp4",
+            "k": 2,
+            "parser": 3,
+            "llm": 2,
+            "gate": 0.011,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_uav1_k2_037.mp4",
+            "k": 2,
+            "parser": 3,
+            "llm": 2,
+            "gate": 0.137,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_wingsuit_k2_039.mp4",
+            "k": 2,
+            "parser": 3,
+            "llm": 2,
+            "gate": 0.066,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_ballet_k3_040.mp4",
+            "k": 3,
+            "parser": 5,
+            "llm": 3,
+            "gate": 0.001,
+            "use_parser": false,
+            "hybrid": 3,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_skiing_k3_053.mp4",
+            "k": 3,
+            "parser": 4,
+            "llm": 3,
+            "gate": 0.701,
+            "use_parser": true,
+            "hybrid": 4,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips/rc_yamaha_k3_058.mp4",
+            "k": 3,
+            "parser": 5,
+            "llm": 3,
+            "gate": 0.028,
+            "use_parser": false,
+            "hybrid": 3,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_yamaha_k3_059.mp4",
+            "k": 3,
+            "parser": 5,
+            "llm": 3,
+            "gate": 0.028,
+            "use_parser": false,
+            "hybrid": 3,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips_refill/rf_skiing_000.mp4",
+            "k": 2,
+            "parser": 4,
+            "llm": 3,
+            "gate": 0.028,
+            "use_parser": false,
+            "hybrid": 3,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips_refill/rf_freesbiedog_001.mp4",
+            "k": 3,
+            "parser": 4,
+            "llm": 2,
+            "gate": 0.008,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips_refill/rf_bird1_004.mp4",
+            "k": 1,
+            "parser": 1,
+            "llm": 1,
+            "gate": 0.991,
+            "use_parser": true,
+            "hybrid": 1,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips_refill/rf_bicycle_005.mp4",
+            "k": 3,
+            "parser": 5,
+            "llm": 3,
+            "gate": 0.002,
+            "use_parser": false,
+            "hybrid": 3,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips_refill/rf_bicycle_007.mp4",
+            "k": 2,
+            "parser": 3,
+            "llm": 2,
+            "gate": 0.278,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": true
+          }
+        ]
+      },
+      "gt_all_present": {
+        "gate_auc_parser_correct": null,
+        "gate": [
+          0.011,
+          0.069,
+          0.007,
+          0.016,
+          0.016,
+          0.882,
+          0.011,
+          0.002,
+          0.002,
+          0.0,
+          0.78,
+          0.003,
+          0.003,
+          0.002,
+          0.001,
+          0.036,
+          0.001,
+          0.003
+        ],
+        "results": {
+          "thr_0.0": {
+            "acc": 0.0,
+            "correct": 0,
+            "parser_used": 18
+          },
+          "thr_0.3": {
+            "acc": 0.5,
+            "correct": 9,
+            "parser_used": 2
+          },
+          "thr_0.5": {
+            "acc": 0.5,
+            "correct": 9,
+            "parser_used": 2
+          },
+          "thr_0.7": {
+            "acc": 0.5,
+            "correct": 9,
+            "parser_used": 2
+          },
+          "thr_0.9": {
+            "acc": 0.6111111111111112,
+            "correct": 11,
+            "parser_used": 0
+          }
+        },
+        "per_clip": [
+          {
+            "file": "realcount_v1/clips/rc_bird1_k1_001.mp4",
+            "k": 1,
+            "parser": 2,
+            "llm": 2,
+            "gate": 0.011,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips/rc_boat_k1_002.mp4",
+            "k": 1,
+            "parser": 2,
+            "llm": 2,
+            "gate": 0.069,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips/rc_car1_k1_004.mp4",
+            "k": 1,
+            "parser": 2,
+            "llm": 2,
+            "gate": 0.007,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips/rc_helicopter_k1_011.mp4",
+            "k": 1,
+            "parser": 2,
+            "llm": 2,
+            "gate": 0.016,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips/rc_ballet_k2_020.mp4",
+            "k": 2,
+            "parser": 3,
+            "llm": 2,
+            "gate": 0.016,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_freesbiedog_k2_030.mp4",
+            "k": 2,
+            "parser": 3,
+            "llm": 2,
+            "gate": 0.882,
+            "use_parser": true,
+            "hybrid": 3,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips/rc_skiing_k2_034.mp4",
+            "k": 2,
+            "parser": 3,
+            "llm": 2,
+            "gate": 0.011,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_uav1_k2_037.mp4",
+            "k": 2,
+            "parser": 4,
+            "llm": 2,
+            "gate": 0.002,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_wingsuit_k2_039.mp4",
+            "k": 2,
+            "parser": 4,
+            "llm": 2,
+            "gate": 0.002,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_ballet_k3_040.mp4",
+            "k": 3,
+            "parser": 5,
+            "llm": 3,
+            "gate": 0.0,
+            "use_parser": false,
+            "hybrid": 3,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_skiing_k3_053.mp4",
+            "k": 3,
+            "parser": 4,
+            "llm": 3,
+            "gate": 0.78,
+            "use_parser": true,
+            "hybrid": 4,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips/rc_yamaha_k3_058.mp4",
+            "k": 3,
+            "parser": 6,
+            "llm": 3,
+            "gate": 0.003,
+            "use_parser": false,
+            "hybrid": 3,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_yamaha_k3_059.mp4",
+            "k": 3,
+            "parser": 6,
+            "llm": 3,
+            "gate": 0.003,
+            "use_parser": false,
+            "hybrid": 3,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips_refill/rf_skiing_000.mp4",
+            "k": 2,
+            "parser": 4,
+            "llm": 3,
+            "gate": 0.002,
+            "use_parser": false,
+            "hybrid": 3,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips_refill/rf_freesbiedog_001.mp4",
+            "k": 3,
+            "parser": 5,
+            "llm": 3,
+            "gate": 0.001,
+            "use_parser": false,
+            "hybrid": 3,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips_refill/rf_bird1_004.mp4",
+            "k": 1,
+            "parser": 2,
+            "llm": 2,
+            "gate": 0.036,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips_refill/rf_bicycle_005.mp4",
+            "k": 3,
+            "parser": 6,
+            "llm": 3,
+            "gate": 0.001,
+            "use_parser": false,
+            "hybrid": 3,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips_refill/rf_bicycle_007.mp4",
+            "k": 2,
+            "parser": 4,
+            "llm": 3,
+            "gate": 0.003,
+            "use_parser": false,
+            "hybrid": 3,
+            "correct": false
+          }
+        ]
+      },
+      "gt_no_transitions": {
+        "gate_auc_parser_correct": 0.2692307692307692,
+        "gate": [
+          0.986,
+          0.985,
+          0.985,
+          0.985,
+          1.0,
+          1.0,
+          0.728,
+          0.003,
+          0.003,
+          0.597,
+          0.728,
+          0.001,
+          0.001,
+          0.006,
+          0.597,
+          0.987,
+          0.0,
+          0.004
+        ],
+        "results": {
+          "thr_0.0": {
+            "acc": 0.7222222222222222,
+            "correct": 13,
+            "parser_used": 18
+          },
+          "thr_0.3": {
+            "acc": 0.7222222222222222,
+            "correct": 13,
+            "parser_used": 11
+          },
+          "thr_0.5": {
+            "acc": 0.7222222222222222,
+            "correct": 13,
+            "parser_used": 11
+          },
+          "thr_0.7": {
+            "acc": 0.7222222222222222,
+            "correct": 13,
+            "parser_used": 9
+          },
+          "thr_0.9": {
+            "acc": 0.7222222222222222,
+            "correct": 13,
+            "parser_used": 7
+          }
+        },
+        "per_clip": [
+          {
+            "file": "realcount_v1/clips/rc_bird1_k1_001.mp4",
+            "k": 1,
+            "parser": 1,
+            "llm": 1,
+            "gate": 0.986,
+            "use_parser": true,
+            "hybrid": 1,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_boat_k1_002.mp4",
+            "k": 1,
+            "parser": 1,
+            "llm": 1,
+            "gate": 0.985,
+            "use_parser": true,
+            "hybrid": 1,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_car1_k1_004.mp4",
+            "k": 1,
+            "parser": 1,
+            "llm": 1,
+            "gate": 0.985,
+            "use_parser": true,
+            "hybrid": 1,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_helicopter_k1_011.mp4",
+            "k": 1,
+            "parser": 1,
+            "llm": 1,
+            "gate": 0.985,
+            "use_parser": true,
+            "hybrid": 1,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_ballet_k2_020.mp4",
+            "k": 2,
+            "parser": 1,
+            "llm": 2,
+            "gate": 1.0,
+            "use_parser": true,
+            "hybrid": 1,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips/rc_freesbiedog_k2_030.mp4",
+            "k": 2,
+            "parser": 1,
+            "llm": 3,
+            "gate": 1.0,
+            "use_parser": true,
+            "hybrid": 1,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips/rc_skiing_k2_034.mp4",
+            "k": 2,
+            "parser": 2,
+            "llm": 2,
+            "gate": 0.728,
+            "use_parser": true,
+            "hybrid": 2,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_uav1_k2_037.mp4",
+            "k": 2,
+            "parser": 2,
+            "llm": 2,
+            "gate": 0.003,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_wingsuit_k2_039.mp4",
+            "k": 2,
+            "parser": 2,
+            "llm": 2,
+            "gate": 0.003,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_ballet_k3_040.mp4",
+            "k": 3,
+            "parser": 2,
+            "llm": 2,
+            "gate": 0.597,
+            "use_parser": true,
+            "hybrid": 2,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips/rc_skiing_k3_053.mp4",
+            "k": 3,
+            "parser": 2,
+            "llm": 2,
+            "gate": 0.728,
+            "use_parser": true,
+            "hybrid": 2,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips/rc_yamaha_k3_058.mp4",
+            "k": 3,
+            "parser": 3,
+            "llm": 3,
+            "gate": 0.001,
+            "use_parser": false,
+            "hybrid": 3,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_yamaha_k3_059.mp4",
+            "k": 3,
+            "parser": 3,
+            "llm": 3,
+            "gate": 0.001,
+            "use_parser": false,
+            "hybrid": 3,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips_refill/rf_skiing_000.mp4",
+            "k": 2,
+            "parser": 2,
+            "llm": 2,
+            "gate": 0.006,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips_refill/rf_freesbiedog_001.mp4",
+            "k": 3,
+            "parser": 2,
+            "llm": 2,
+            "gate": 0.597,
+            "use_parser": true,
+            "hybrid": 2,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips_refill/rf_bird1_004.mp4",
+            "k": 1,
+            "parser": 1,
+            "llm": 1,
+            "gate": 0.987,
+            "use_parser": true,
+            "hybrid": 1,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips_refill/rf_bicycle_005.mp4",
+            "k": 3,
+            "parser": 3,
+            "llm": 3,
+            "gate": 0.0,
+            "use_parser": false,
+            "hybrid": 3,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips_refill/rf_bicycle_007.mp4",
+            "k": 2,
+            "parser": 2,
+            "llm": 2,
+            "gate": 0.004,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": true
+          }
+        ]
+      },
+      "head": {
+        "gate_auc_parser_correct": 0.7469135802469136,
+        "gate": [
+          0.982,
+          1.0,
+          1.0,
+          0.0,
+          0.002,
+          0.876,
+          1.0,
+          0.058,
+          0.658,
+          0.0,
+          0.894,
+          0.78,
+          0.225,
+          0.0,
+          1.0,
+          0.991,
+          0.001,
+          0.502
+        ],
+        "results": {
+          "thr_0.0": {
+            "acc": 0.5,
+            "correct": 9,
+            "parser_used": 18
+          },
+          "thr_0.3": {
+            "acc": 0.7222222222222222,
+            "correct": 13,
+            "parser_used": 11
+          },
+          "thr_0.5": {
+            "acc": 0.7222222222222222,
+            "correct": 13,
+            "parser_used": 11
+          },
+          "thr_0.7": {
+            "acc": 0.7222222222222222,
+            "correct": 13,
+            "parser_used": 9
+          },
+          "thr_0.9": {
+            "acc": 0.6666666666666666,
+            "correct": 12,
+            "parser_used": 6
+          }
+        },
+        "per_clip": [
+          {
+            "file": "realcount_v1/clips/rc_bird1_k1_001.mp4",
+            "k": 1,
+            "parser": 1,
+            "llm": 1,
+            "gate": 0.982,
+            "use_parser": true,
+            "hybrid": 1,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_boat_k1_002.mp4",
+            "k": 1,
+            "parser": 1,
+            "llm": 1,
+            "gate": 1.0,
+            "use_parser": true,
+            "hybrid": 1,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_car1_k1_004.mp4",
+            "k": 1,
+            "parser": 1,
+            "llm": 1,
+            "gate": 1.0,
+            "use_parser": true,
+            "hybrid": 1,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_helicopter_k1_011.mp4",
+            "k": 1,
+            "parser": 3,
+            "llm": 2,
+            "gate": 0.0,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips/rc_ballet_k2_020.mp4",
+            "k": 2,
+            "parser": 3,
+            "llm": 2,
+            "gate": 0.002,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_freesbiedog_k2_030.mp4",
+            "k": 2,
+            "parser": 2,
+            "llm": 3,
+            "gate": 0.876,
+            "use_parser": true,
+            "hybrid": 2,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_skiing_k2_034.mp4",
+            "k": 2,
+            "parser": 1,
+            "llm": 2,
+            "gate": 1.0,
+            "use_parser": true,
+            "hybrid": 1,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips/rc_uav1_k2_037.mp4",
+            "k": 2,
+            "parser": 2,
+            "llm": 2,
+            "gate": 0.058,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_wingsuit_k2_039.mp4",
+            "k": 2,
+            "parser": 2,
+            "llm": 2,
+            "gate": 0.658,
+            "use_parser": true,
+            "hybrid": 2,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_ballet_k3_040.mp4",
+            "k": 3,
+            "parser": 5,
+            "llm": 3,
+            "gate": 0.0,
+            "use_parser": false,
+            "hybrid": 3,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_skiing_k3_053.mp4",
+            "k": 3,
+            "parser": 2,
+            "llm": 2,
+            "gate": 0.894,
+            "use_parser": true,
+            "hybrid": 2,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips/rc_yamaha_k3_058.mp4",
+            "k": 3,
+            "parser": 3,
+            "llm": 3,
+            "gate": 0.78,
+            "use_parser": true,
+            "hybrid": 3,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_yamaha_k3_059.mp4",
+            "k": 3,
+            "parser": 2,
+            "llm": 3,
+            "gate": 0.225,
+            "use_parser": false,
+            "hybrid": 3,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips_refill/rf_skiing_000.mp4",
+            "k": 2,
+            "parser": 5,
+            "llm": 3,
+            "gate": 0.0,
+            "use_parser": false,
+            "hybrid": 3,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips_refill/rf_freesbiedog_001.mp4",
+            "k": 3,
+            "parser": 1,
+            "llm": 2,
+            "gate": 1.0,
+            "use_parser": true,
+            "hybrid": 1,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips_refill/rf_bird1_004.mp4",
+            "k": 1,
+            "parser": 1,
+            "llm": 2,
+            "gate": 0.991,
+            "use_parser": true,
+            "hybrid": 1,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips_refill/rf_bicycle_005.mp4",
+            "k": 3,
+            "parser": 5,
+            "llm": 3,
+            "gate": 0.001,
+            "use_parser": false,
+            "hybrid": 3,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips_refill/rf_bicycle_007.mp4",
+            "k": 2,
+            "parser": 2,
+            "llm": 2,
+            "gate": 0.502,
+            "use_parser": true,
+            "hybrid": 2,
+            "correct": true
+          }
+        ]
+      },
+      "head_patch_boundaries": {
+        "gate_auc_parser_correct": 0.961038961038961,
+        "gate": [
+          0.987,
+          0.234,
+          0.023,
+          0.039,
+          0.471,
+          0.001,
+          0.977,
+          0.018,
+          0.008,
+          0.008,
+          0.869,
+          0.926,
+          0.926,
+          0.01,
+          0.001,
+          0.981,
+          0.814,
+          0.822
+        ],
+        "results": {
+          "thr_0.0": {
+            "acc": 0.3888888888888889,
+            "correct": 7,
+            "parser_used": 18
+          },
+          "thr_0.3": {
+            "acc": 0.6111111111111112,
+            "correct": 11,
+            "parser_used": 9
+          },
+          "thr_0.5": {
+            "acc": 0.6111111111111112,
+            "correct": 11,
+            "parser_used": 8
+          },
+          "thr_0.7": {
+            "acc": 0.6111111111111112,
+            "correct": 11,
+            "parser_used": 8
+          },
+          "thr_0.9": {
+            "acc": 0.7222222222222222,
+            "correct": 13,
+            "parser_used": 5
+          }
+        },
+        "per_clip": [
+          {
+            "file": "realcount_v1/clips/rc_bird1_k1_001.mp4",
+            "k": 1,
+            "parser": 1,
+            "llm": 1,
+            "gate": 0.987,
+            "use_parser": true,
+            "hybrid": 1,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_boat_k1_002.mp4",
+            "k": 1,
+            "parser": 2,
+            "llm": 2,
+            "gate": 0.234,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips/rc_car1_k1_004.mp4",
+            "k": 1,
+            "parser": 2,
+            "llm": 2,
+            "gate": 0.023,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips/rc_helicopter_k1_011.mp4",
+            "k": 1,
+            "parser": 3,
+            "llm": 2,
+            "gate": 0.039,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips/rc_ballet_k2_020.mp4",
+            "k": 2,
+            "parser": 2,
+            "llm": 2,
+            "gate": 0.471,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_freesbiedog_k2_030.mp4",
+            "k": 2,
+            "parser": 4,
+            "llm": 3,
+            "gate": 0.001,
+            "use_parser": false,
+            "hybrid": 3,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips/rc_skiing_k2_034.mp4",
+            "k": 2,
+            "parser": 2,
+            "llm": 2,
+            "gate": 0.977,
+            "use_parser": true,
+            "hybrid": 2,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_uav1_k2_037.mp4",
+            "k": 2,
+            "parser": 4,
+            "llm": 2,
+            "gate": 0.018,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_wingsuit_k2_039.mp4",
+            "k": 2,
+            "parser": 3,
+            "llm": 2,
+            "gate": 0.008,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_ballet_k3_040.mp4",
+            "k": 3,
+            "parser": 4,
+            "llm": 3,
+            "gate": 0.008,
+            "use_parser": false,
+            "hybrid": 3,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_skiing_k3_053.mp4",
+            "k": 3,
+            "parser": 4,
+            "llm": 3,
+            "gate": 0.869,
+            "use_parser": true,
+            "hybrid": 4,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips/rc_yamaha_k3_058.mp4",
+            "k": 3,
+            "parser": 3,
+            "llm": 3,
+            "gate": 0.926,
+            "use_parser": true,
+            "hybrid": 3,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_yamaha_k3_059.mp4",
+            "k": 3,
+            "parser": 3,
+            "llm": 3,
+            "gate": 0.926,
+            "use_parser": true,
+            "hybrid": 3,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips_refill/rf_skiing_000.mp4",
+            "k": 2,
+            "parser": 6,
+            "llm": 3,
+            "gate": 0.01,
+            "use_parser": false,
+            "hybrid": 3,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips_refill/rf_freesbiedog_001.mp4",
+            "k": 3,
+            "parser": 5,
+            "llm": 3,
+            "gate": 0.001,
+            "use_parser": false,
+            "hybrid": 3,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips_refill/rf_bird1_004.mp4",
+            "k": 1,
+            "parser": 1,
+            "llm": 2,
+            "gate": 0.981,
+            "use_parser": true,
+            "hybrid": 1,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips_refill/rf_bicycle_005.mp4",
+            "k": 3,
+            "parser": 4,
+            "llm": 3,
+            "gate": 0.814,
+            "use_parser": true,
+            "hybrid": 4,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips_refill/rf_bicycle_007.mp4",
+            "k": 2,
+            "parser": 2,
+            "llm": 2,
+            "gate": 0.822,
+            "use_parser": true,
+            "hybrid": 2,
+            "correct": true
+          }
+        ]
+      },
+      "head_patch_absences": {
+        "gate_auc_parser_correct": 0.8116883116883117,
+        "gate": [
+          0.982,
+          0.985,
+          0.985,
+          0.985,
+          0.357,
+          0.876,
+          0.728,
+          0.001,
+          0.002,
+          0.001,
+          0.728,
+          0.253,
+          0.225,
+          0.0,
+          0.597,
+          0.987,
+          0.007,
+          0.648
+        ],
+        "results": {
+          "thr_0.0": {
+            "acc": 0.6111111111111112,
+            "correct": 11,
+            "parser_used": 18
+          },
+          "thr_0.3": {
+            "acc": 0.8333333333333334,
+            "correct": 15,
+            "parser_used": 11
+          },
+          "thr_0.5": {
+            "acc": 0.8333333333333334,
+            "correct": 15,
+            "parser_used": 10
+          },
+          "thr_0.7": {
+            "acc": 0.8333333333333334,
+            "correct": 15,
+            "parser_used": 8
+          },
+          "thr_0.9": {
+            "acc": 0.7777777777777778,
+            "correct": 14,
+            "parser_used": 5
+          }
+        },
+        "per_clip": [
+          {
+            "file": "realcount_v1/clips/rc_bird1_k1_001.mp4",
+            "k": 1,
+            "parser": 1,
+            "llm": 1,
+            "gate": 0.982,
+            "use_parser": true,
+            "hybrid": 1,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_boat_k1_002.mp4",
+            "k": 1,
+            "parser": 1,
+            "llm": 1,
+            "gate": 0.985,
+            "use_parser": true,
+            "hybrid": 1,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_car1_k1_004.mp4",
+            "k": 1,
+            "parser": 1,
+            "llm": 1,
+            "gate": 0.985,
+            "use_parser": true,
+            "hybrid": 1,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_helicopter_k1_011.mp4",
+            "k": 1,
+            "parser": 1,
+            "llm": 1,
+            "gate": 0.985,
+            "use_parser": true,
+            "hybrid": 1,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_ballet_k2_020.mp4",
+            "k": 2,
+            "parser": 2,
+            "llm": 2,
+            "gate": 0.357,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_freesbiedog_k2_030.mp4",
+            "k": 2,
+            "parser": 2,
+            "llm": 3,
+            "gate": 0.876,
+            "use_parser": true,
+            "hybrid": 2,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_skiing_k2_034.mp4",
+            "k": 2,
+            "parser": 2,
+            "llm": 2,
+            "gate": 0.728,
+            "use_parser": true,
+            "hybrid": 2,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_uav1_k2_037.mp4",
+            "k": 2,
+            "parser": 2,
+            "llm": 2,
+            "gate": 0.001,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_wingsuit_k2_039.mp4",
+            "k": 2,
+            "parser": 2,
+            "llm": 2,
+            "gate": 0.002,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_ballet_k3_040.mp4",
+            "k": 3,
+            "parser": 4,
+            "llm": 3,
+            "gate": 0.001,
+            "use_parser": false,
+            "hybrid": 3,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_skiing_k3_053.mp4",
+            "k": 3,
+            "parser": 2,
+            "llm": 2,
+            "gate": 0.728,
+            "use_parser": true,
+            "hybrid": 2,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips/rc_yamaha_k3_058.mp4",
+            "k": 3,
+            "parser": 2,
+            "llm": 3,
+            "gate": 0.253,
+            "use_parser": false,
+            "hybrid": 3,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_yamaha_k3_059.mp4",
+            "k": 3,
+            "parser": 2,
+            "llm": 3,
+            "gate": 0.225,
+            "use_parser": false,
+            "hybrid": 3,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips_refill/rf_skiing_000.mp4",
+            "k": 2,
+            "parser": 4,
+            "llm": 3,
+            "gate": 0.0,
+            "use_parser": false,
+            "hybrid": 3,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips_refill/rf_freesbiedog_001.mp4",
+            "k": 3,
+            "parser": 2,
+            "llm": 2,
+            "gate": 0.597,
+            "use_parser": true,
+            "hybrid": 2,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips_refill/rf_bird1_004.mp4",
+            "k": 1,
+            "parser": 1,
+            "llm": 1,
+            "gate": 0.987,
+            "use_parser": true,
+            "hybrid": 1,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips_refill/rf_bicycle_005.mp4",
+            "k": 3,
+            "parser": 4,
+            "llm": 3,
+            "gate": 0.007,
+            "use_parser": false,
+            "hybrid": 3,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips_refill/rf_bicycle_007.mp4",
+            "k": 2,
+            "parser": 2,
+            "llm": 2,
+            "gate": 0.648,
+            "use_parser": true,
+            "hybrid": 2,
+            "correct": true
+          }
+        ]
+      },
+      "head_patch_both": {
+        "gate_auc_parser_correct": 0.9107142857142857,
+        "gate": [
+          0.987,
+          0.965,
+          0.984,
+          0.946,
+          0.471,
+          0.017,
+          0.977,
+          0.811,
+          0.41,
+          0.008,
+          0.938,
+          0.926,
+          0.926,
+          0.612,
+          0.958,
+          0.991,
+          0.814,
+          0.822
+        ],
+        "results": {
+          "thr_0.0": {
+            "acc": 0.7777777777777778,
+            "correct": 14,
+            "parser_used": 18
+          },
+          "thr_0.3": {
+            "acc": 0.8333333333333334,
+            "correct": 15,
+            "parser_used": 16
+          },
+          "thr_0.5": {
+            "acc": 0.8333333333333334,
+            "correct": 15,
+            "parser_used": 14
+          },
+          "thr_0.7": {
+            "acc": 0.8888888888888888,
+            "correct": 16,
+            "parser_used": 13
+          },
+          "thr_0.9": {
+            "acc": 0.9444444444444444,
+            "correct": 17,
+            "parser_used": 10
+          }
+        },
+        "per_clip": [
+          {
+            "file": "realcount_v1/clips/rc_bird1_k1_001.mp4",
+            "k": 1,
+            "parser": 1,
+            "llm": 1,
+            "gate": 0.987,
+            "use_parser": true,
+            "hybrid": 1,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_boat_k1_002.mp4",
+            "k": 1,
+            "parser": 1,
+            "llm": 1,
+            "gate": 0.965,
+            "use_parser": true,
+            "hybrid": 1,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_car1_k1_004.mp4",
+            "k": 1,
+            "parser": 1,
+            "llm": 1,
+            "gate": 0.984,
+            "use_parser": true,
+            "hybrid": 1,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_helicopter_k1_011.mp4",
+            "k": 1,
+            "parser": 1,
+            "llm": 1,
+            "gate": 0.946,
+            "use_parser": true,
+            "hybrid": 1,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_ballet_k2_020.mp4",
+            "k": 2,
+            "parser": 2,
+            "llm": 2,
+            "gate": 0.471,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_freesbiedog_k2_030.mp4",
+            "k": 2,
+            "parser": 3,
+            "llm": 3,
+            "gate": 0.017,
+            "use_parser": false,
+            "hybrid": 3,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips/rc_skiing_k2_034.mp4",
+            "k": 2,
+            "parser": 2,
+            "llm": 2,
+            "gate": 0.977,
+            "use_parser": true,
+            "hybrid": 2,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_uav1_k2_037.mp4",
+            "k": 2,
+            "parser": 2,
+            "llm": 2,
+            "gate": 0.811,
+            "use_parser": true,
+            "hybrid": 2,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_wingsuit_k2_039.mp4",
+            "k": 2,
+            "parser": 2,
+            "llm": 2,
+            "gate": 0.41,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_ballet_k3_040.mp4",
+            "k": 3,
+            "parser": 4,
+            "llm": 3,
+            "gate": 0.008,
+            "use_parser": false,
+            "hybrid": 3,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_skiing_k3_053.mp4",
+            "k": 3,
+            "parser": 3,
+            "llm": 3,
+            "gate": 0.938,
+            "use_parser": true,
+            "hybrid": 3,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_yamaha_k3_058.mp4",
+            "k": 3,
+            "parser": 3,
+            "llm": 3,
+            "gate": 0.926,
+            "use_parser": true,
+            "hybrid": 3,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_yamaha_k3_059.mp4",
+            "k": 3,
+            "parser": 3,
+            "llm": 3,
+            "gate": 0.926,
+            "use_parser": true,
+            "hybrid": 3,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips_refill/rf_skiing_000.mp4",
+            "k": 2,
+            "parser": 3,
+            "llm": 2,
+            "gate": 0.612,
+            "use_parser": true,
+            "hybrid": 3,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips_refill/rf_freesbiedog_001.mp4",
+            "k": 3,
+            "parser": 3,
+            "llm": 3,
+            "gate": 0.958,
+            "use_parser": true,
+            "hybrid": 3,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips_refill/rf_bird1_004.mp4",
+            "k": 1,
+            "parser": 1,
+            "llm": 1,
+            "gate": 0.991,
+            "use_parser": true,
+            "hybrid": 1,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips_refill/rf_bicycle_005.mp4",
+            "k": 3,
+            "parser": 4,
+            "llm": 3,
+            "gate": 0.814,
+            "use_parser": true,
+            "hybrid": 4,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips_refill/rf_bicycle_007.mp4",
+            "k": 2,
+            "parser": 2,
+            "llm": 2,
+            "gate": 0.822,
+            "use_parser": true,
+            "hybrid": 2,
+            "correct": true
+          }
+        ]
+      },
+      "head_gt_transitions": {
+        "gate_auc_parser_correct": 0.96875,
+        "gate": [
+          0.987,
+          0.069,
+          0.007,
+          0.0,
+          0.016,
+          0.87,
+          0.011,
+          0.001,
+          0.008,
+          0.0,
+          0.78,
+          0.018,
+          0.859,
+          0.002,
+          0.001,
+          0.168,
+          0.002,
+          0.082
+        ],
+        "results": {
+          "thr_0.0": {
+            "acc": 0.1111111111111111,
+            "correct": 2,
+            "parser_used": 18
+          },
+          "thr_0.3": {
+            "acc": 0.6111111111111112,
+            "correct": 11,
+            "parser_used": 4
+          },
+          "thr_0.5": {
+            "acc": 0.6111111111111112,
+            "correct": 11,
+            "parser_used": 4
+          },
+          "thr_0.7": {
+            "acc": 0.6111111111111112,
+            "correct": 11,
+            "parser_used": 4
+          },
+          "thr_0.9": {
+            "acc": 0.6666666666666666,
+            "correct": 12,
+            "parser_used": 1
+          }
+        },
+        "per_clip": [
+          {
+            "file": "realcount_v1/clips/rc_bird1_k1_001.mp4",
+            "k": 1,
+            "parser": 1,
+            "llm": 1,
+            "gate": 0.987,
+            "use_parser": true,
+            "hybrid": 1,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_boat_k1_002.mp4",
+            "k": 1,
+            "parser": 2,
+            "llm": 2,
+            "gate": 0.069,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips/rc_car1_k1_004.mp4",
+            "k": 1,
+            "parser": 2,
+            "llm": 2,
+            "gate": 0.007,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips/rc_helicopter_k1_011.mp4",
+            "k": 1,
+            "parser": 3,
+            "llm": 2,
+            "gate": 0.0,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips/rc_ballet_k2_020.mp4",
+            "k": 2,
+            "parser": 3,
+            "llm": 2,
+            "gate": 0.016,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_freesbiedog_k2_030.mp4",
+            "k": 2,
+            "parser": 3,
+            "llm": 3,
+            "gate": 0.87,
+            "use_parser": true,
+            "hybrid": 3,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips/rc_skiing_k2_034.mp4",
+            "k": 2,
+            "parser": 3,
+            "llm": 2,
+            "gate": 0.011,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_uav1_k2_037.mp4",
+            "k": 2,
+            "parser": 4,
+            "llm": 2,
+            "gate": 0.001,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_wingsuit_k2_039.mp4",
+            "k": 2,
+            "parser": 3,
+            "llm": 2,
+            "gate": 0.008,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_ballet_k3_040.mp4",
+            "k": 3,
+            "parser": 5,
+            "llm": 3,
+            "gate": 0.0,
+            "use_parser": false,
+            "hybrid": 3,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_skiing_k3_053.mp4",
+            "k": 3,
+            "parser": 4,
+            "llm": 3,
+            "gate": 0.78,
+            "use_parser": true,
+            "hybrid": 4,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips/rc_yamaha_k3_058.mp4",
+            "k": 3,
+            "parser": 5,
+            "llm": 3,
+            "gate": 0.018,
+            "use_parser": false,
+            "hybrid": 3,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_yamaha_k3_059.mp4",
+            "k": 3,
+            "parser": 3,
+            "llm": 3,
+            "gate": 0.859,
+            "use_parser": true,
+            "hybrid": 3,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips_refill/rf_skiing_000.mp4",
+            "k": 2,
+            "parser": 4,
+            "llm": 3,
+            "gate": 0.002,
+            "use_parser": false,
+            "hybrid": 3,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips_refill/rf_freesbiedog_001.mp4",
+            "k": 3,
+            "parser": 5,
+            "llm": 3,
+            "gate": 0.001,
+            "use_parser": false,
+            "hybrid": 3,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips_refill/rf_bird1_004.mp4",
+            "k": 1,
+            "parser": 2,
+            "llm": 2,
+            "gate": 0.168,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips_refill/rf_bicycle_005.mp4",
+            "k": 3,
+            "parser": 5,
+            "llm": 3,
+            "gate": 0.002,
+            "use_parser": false,
+            "hybrid": 3,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips_refill/rf_bicycle_007.mp4",
+            "k": 2,
+            "parser": 3,
+            "llm": 2,
+            "gate": 0.082,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": true
+          }
+        ]
+      },
+      "gt_drop_abs_25": {
+        "gate_auc_parser_correct": 0.9375,
+        "gate": [
+          0.0,
+          0.012,
+          0.0,
+          0.007,
+          0.471,
+          0.815,
+          0.977,
+          0.02,
+          0.066,
+          0.017,
+          0.78,
+          0.423,
+          0.415,
+          0.0,
+          0.001,
+          0.007,
+          0.041,
+          0.079
+        ],
+        "results": {
+          "thr_0.0": {
+            "acc": 0.1111111111111111,
+            "correct": 2,
+            "parser_used": 18
+          },
+          "thr_0.3": {
+            "acc": 0.4444444444444444,
+            "correct": 8,
+            "parser_used": 6
+          },
+          "thr_0.5": {
+            "acc": 0.5555555555555556,
+            "correct": 10,
+            "parser_used": 3
+          },
+          "thr_0.7": {
+            "acc": 0.5555555555555556,
+            "correct": 10,
+            "parser_used": 3
+          },
+          "thr_0.9": {
+            "acc": 0.6666666666666666,
+            "correct": 12,
+            "parser_used": 1
+          }
+        },
+        "per_clip": [
+          {
+            "file": "realcount_v1/clips/rc_bird1_k1_001.mp4",
+            "k": 1,
+            "parser": 4,
+            "llm": 2,
+            "gate": 0.0,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips/rc_boat_k1_002.mp4",
+            "k": 1,
+            "parser": 3,
+            "llm": 2,
+            "gate": 0.012,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips/rc_car1_k1_004.mp4",
+            "k": 1,
+            "parser": 4,
+            "llm": 2,
+            "gate": 0.0,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips/rc_helicopter_k1_011.mp4",
+            "k": 1,
+            "parser": 3,
+            "llm": 2,
+            "gate": 0.007,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips/rc_ballet_k2_020.mp4",
+            "k": 2,
+            "parser": 2,
+            "llm": 2,
+            "gate": 0.471,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_freesbiedog_k2_030.mp4",
+            "k": 2,
+            "parser": 3,
+            "llm": 2,
+            "gate": 0.815,
+            "use_parser": true,
+            "hybrid": 3,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips/rc_skiing_k2_034.mp4",
+            "k": 2,
+            "parser": 2,
+            "llm": 2,
+            "gate": 0.977,
+            "use_parser": true,
+            "hybrid": 2,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_uav1_k2_037.mp4",
+            "k": 2,
+            "parser": 3,
+            "llm": 2,
+            "gate": 0.02,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_wingsuit_k2_039.mp4",
+            "k": 2,
+            "parser": 3,
+            "llm": 2,
+            "gate": 0.066,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_ballet_k3_040.mp4",
+            "k": 3,
+            "parser": 4,
+            "llm": 3,
+            "gate": 0.017,
+            "use_parser": false,
+            "hybrid": 3,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_skiing_k3_053.mp4",
+            "k": 3,
+            "parser": 4,
+            "llm": 3,
+            "gate": 0.78,
+            "use_parser": true,
+            "hybrid": 4,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips/rc_yamaha_k3_058.mp4",
+            "k": 3,
+            "parser": 4,
+            "llm": 3,
+            "gate": 0.423,
+            "use_parser": false,
+            "hybrid": 3,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_yamaha_k3_059.mp4",
+            "k": 3,
+            "parser": 4,
+            "llm": 3,
+            "gate": 0.415,
+            "use_parser": false,
+            "hybrid": 3,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips_refill/rf_skiing_000.mp4",
+            "k": 2,
+            "parser": 6,
+            "llm": 3,
+            "gate": 0.0,
+            "use_parser": false,
+            "hybrid": 3,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips_refill/rf_freesbiedog_001.mp4",
+            "k": 3,
+            "parser": 5,
+            "llm": 3,
+            "gate": 0.001,
+            "use_parser": false,
+            "hybrid": 3,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips_refill/rf_bird1_004.mp4",
+            "k": 1,
+            "parser": 3,
+            "llm": 2,
+            "gate": 0.007,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips_refill/rf_bicycle_005.mp4",
+            "k": 3,
+            "parser": 4,
+            "llm": 3,
+            "gate": 0.041,
+            "use_parser": false,
+            "hybrid": 3,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips_refill/rf_bicycle_007.mp4",
+            "k": 2,
+            "parser": 3,
+            "llm": 2,
+            "gate": 0.079,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": true
+          }
+        ]
+      },
+      "gt_drop_trans_25": {
+        "gate_auc_parser_correct": null,
+        "gate": [
+          0.987,
+          0.989,
+          0.984,
+          0.982,
+          0.091,
+          0.876,
+          0.977,
+          0.045,
+          0.41,
+          0.012,
+          0.833,
+          0.157,
+          0.537,
+          0.887,
+          0.892,
+          0.991,
+          0.031,
+          0.886
+        ],
+        "results": {
+          "thr_0.0": {
+            "acc": 1.0,
+            "correct": 18,
+            "parser_used": 18
+          },
+          "thr_0.3": {
+            "acc": 0.8333333333333334,
+            "correct": 15,
+            "parser_used": 13
+          },
+          "thr_0.5": {
+            "acc": 0.8333333333333334,
+            "correct": 15,
+            "parser_used": 12
+          },
+          "thr_0.7": {
+            "acc": 0.8333333333333334,
+            "correct": 15,
+            "parser_used": 11
+          },
+          "thr_0.9": {
+            "acc": 0.7777777777777778,
+            "correct": 14,
+            "parser_used": 6
+          }
+        },
+        "per_clip": [
+          {
+            "file": "realcount_v1/clips/rc_bird1_k1_001.mp4",
+            "k": 1,
+            "parser": 1,
+            "llm": 1,
+            "gate": 0.987,
+            "use_parser": true,
+            "hybrid": 1,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_boat_k1_002.mp4",
+            "k": 1,
+            "parser": 1,
+            "llm": 1,
+            "gate": 0.989,
+            "use_parser": true,
+            "hybrid": 1,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_car1_k1_004.mp4",
+            "k": 1,
+            "parser": 1,
+            "llm": 1,
+            "gate": 0.984,
+            "use_parser": true,
+            "hybrid": 1,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_helicopter_k1_011.mp4",
+            "k": 1,
+            "parser": 1,
+            "llm": 1,
+            "gate": 0.982,
+            "use_parser": true,
+            "hybrid": 1,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_ballet_k2_020.mp4",
+            "k": 2,
+            "parser": 2,
+            "llm": 2,
+            "gate": 0.091,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_freesbiedog_k2_030.mp4",
+            "k": 2,
+            "parser": 2,
+            "llm": 2,
+            "gate": 0.876,
+            "use_parser": true,
+            "hybrid": 2,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_skiing_k2_034.mp4",
+            "k": 2,
+            "parser": 2,
+            "llm": 2,
+            "gate": 0.977,
+            "use_parser": true,
+            "hybrid": 2,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_uav1_k2_037.mp4",
+            "k": 2,
+            "parser": 2,
+            "llm": 2,
+            "gate": 0.045,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_wingsuit_k2_039.mp4",
+            "k": 2,
+            "parser": 2,
+            "llm": 2,
+            "gate": 0.41,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_ballet_k3_040.mp4",
+            "k": 3,
+            "parser": 3,
+            "llm": 2,
+            "gate": 0.012,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips/rc_skiing_k3_053.mp4",
+            "k": 3,
+            "parser": 3,
+            "llm": 3,
+            "gate": 0.833,
+            "use_parser": true,
+            "hybrid": 3,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_yamaha_k3_058.mp4",
+            "k": 3,
+            "parser": 3,
+            "llm": 2,
+            "gate": 0.157,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips/rc_yamaha_k3_059.mp4",
+            "k": 3,
+            "parser": 3,
+            "llm": 3,
+            "gate": 0.537,
+            "use_parser": true,
+            "hybrid": 3,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips_refill/rf_skiing_000.mp4",
+            "k": 2,
+            "parser": 2,
+            "llm": 2,
+            "gate": 0.887,
+            "use_parser": true,
+            "hybrid": 2,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips_refill/rf_freesbiedog_001.mp4",
+            "k": 3,
+            "parser": 3,
+            "llm": 2,
+            "gate": 0.892,
+            "use_parser": true,
+            "hybrid": 3,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips_refill/rf_bird1_004.mp4",
+            "k": 1,
+            "parser": 1,
+            "llm": 1,
+            "gate": 0.991,
+            "use_parser": true,
+            "hybrid": 1,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips_refill/rf_bicycle_005.mp4",
+            "k": 3,
+            "parser": 3,
+            "llm": 2,
+            "gate": 0.031,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips_refill/rf_bicycle_007.mp4",
+            "k": 2,
+            "parser": 2,
+            "llm": 2,
+            "gate": 0.886,
+            "use_parser": true,
+            "hybrid": 2,
+            "correct": true
+          }
+        ]
+      },
+      "gt_drop_abs_50": {
+        "gate_auc_parser_correct": null,
+        "gate": [
+          0.0,
+          0.023,
+          0.001,
+          0.0,
+          0.016,
+          0.001,
+          0.011,
+          0.02,
+          0.0,
+          0.019,
+          0.78,
+          0.011,
+          0.011,
+          0.0,
+          0.0,
+          0.0,
+          0.002,
+          0.011
+        ],
+        "results": {
+          "thr_0.0": {
+            "acc": 0.0,
+            "correct": 0,
+            "parser_used": 18
+          },
+          "thr_0.3": {
+            "acc": 0.5555555555555556,
+            "correct": 10,
+            "parser_used": 1
+          },
+          "thr_0.5": {
+            "acc": 0.5555555555555556,
+            "correct": 10,
+            "parser_used": 1
+          },
+          "thr_0.7": {
+            "acc": 0.5555555555555556,
+            "correct": 10,
+            "parser_used": 1
+          },
+          "thr_0.9": {
+            "acc": 0.6111111111111112,
+            "correct": 11,
+            "parser_used": 0
+          }
+        },
+        "per_clip": [
+          {
+            "file": "realcount_v1/clips/rc_bird1_k1_001.mp4",
+            "k": 1,
+            "parser": 5,
+            "llm": 2,
+            "gate": 0.0,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips/rc_boat_k1_002.mp4",
+            "k": 1,
+            "parser": 4,
+            "llm": 2,
+            "gate": 0.023,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips/rc_car1_k1_004.mp4",
+            "k": 1,
+            "parser": 3,
+            "llm": 2,
+            "gate": 0.001,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips/rc_helicopter_k1_011.mp4",
+            "k": 1,
+            "parser": 5,
+            "llm": 2,
+            "gate": 0.0,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips/rc_ballet_k2_020.mp4",
+            "k": 2,
+            "parser": 3,
+            "llm": 2,
+            "gate": 0.016,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_freesbiedog_k2_030.mp4",
+            "k": 2,
+            "parser": 4,
+            "llm": 2,
+            "gate": 0.001,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_skiing_k2_034.mp4",
+            "k": 2,
+            "parser": 3,
+            "llm": 2,
+            "gate": 0.011,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_uav1_k2_037.mp4",
+            "k": 2,
+            "parser": 3,
+            "llm": 2,
+            "gate": 0.02,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_wingsuit_k2_039.mp4",
+            "k": 2,
+            "parser": 6,
+            "llm": 2,
+            "gate": 0.0,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_ballet_k3_040.mp4",
+            "k": 3,
+            "parser": 4,
+            "llm": 3,
+            "gate": 0.019,
+            "use_parser": false,
+            "hybrid": 3,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_skiing_k3_053.mp4",
+            "k": 3,
+            "parser": 4,
+            "llm": 3,
+            "gate": 0.78,
+            "use_parser": true,
+            "hybrid": 4,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips/rc_yamaha_k3_058.mp4",
+            "k": 3,
+            "parser": 5,
+            "llm": 3,
+            "gate": 0.011,
+            "use_parser": false,
+            "hybrid": 3,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_yamaha_k3_059.mp4",
+            "k": 3,
+            "parser": 5,
+            "llm": 3,
+            "gate": 0.011,
+            "use_parser": false,
+            "hybrid": 3,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips_refill/rf_skiing_000.mp4",
+            "k": 2,
+            "parser": 7,
+            "llm": 3,
+            "gate": 0.0,
+            "use_parser": false,
+            "hybrid": 3,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips_refill/rf_freesbiedog_001.mp4",
+            "k": 3,
+            "parser": 6,
+            "llm": 3,
+            "gate": 0.0,
+            "use_parser": false,
+            "hybrid": 3,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips_refill/rf_bird1_004.mp4",
+            "k": 1,
+            "parser": 4,
+            "llm": 2,
+            "gate": 0.0,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips_refill/rf_bicycle_005.mp4",
+            "k": 3,
+            "parser": 6,
+            "llm": 3,
+            "gate": 0.002,
+            "use_parser": false,
+            "hybrid": 3,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips_refill/rf_bicycle_007.mp4",
+            "k": 2,
+            "parser": 4,
+            "llm": 3,
+            "gate": 0.011,
+            "use_parser": false,
+            "hybrid": 3,
+            "correct": false
+          }
+        ]
+      },
+      "gt_drop_trans_50": {
+        "gate_auc_parser_correct": null,
+        "gate": [
+          0.986,
+          0.989,
+          0.985,
+          0.982,
+          0.019,
+          0.876,
+          0.894,
+          0.019,
+          0.063,
+          0.001,
+          0.54,
+          0.406,
+          0.406,
+          0.236,
+          0.496,
+          0.987,
+          0.015,
+          0.216
+        ],
+        "results": {
+          "thr_0.0": {
+            "acc": 1.0,
+            "correct": 18,
+            "parser_used": 18
+          },
+          "thr_0.3": {
+            "acc": 0.9444444444444444,
+            "correct": 17,
+            "parser_used": 11
+          },
+          "thr_0.5": {
+            "acc": 0.8888888888888888,
+            "correct": 16,
+            "parser_used": 8
+          },
+          "thr_0.7": {
+            "acc": 0.8888888888888888,
+            "correct": 16,
+            "parser_used": 7
+          },
+          "thr_0.9": {
+            "acc": 0.8888888888888888,
+            "correct": 16,
+            "parser_used": 5
+          }
+        },
+        "per_clip": [
+          {
+            "file": "realcount_v1/clips/rc_bird1_k1_001.mp4",
+            "k": 1,
+            "parser": 1,
+            "llm": 1,
+            "gate": 0.986,
+            "use_parser": true,
+            "hybrid": 1,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_boat_k1_002.mp4",
+            "k": 1,
+            "parser": 1,
+            "llm": 1,
+            "gate": 0.989,
+            "use_parser": true,
+            "hybrid": 1,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_car1_k1_004.mp4",
+            "k": 1,
+            "parser": 1,
+            "llm": 1,
+            "gate": 0.985,
+            "use_parser": true,
+            "hybrid": 1,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_helicopter_k1_011.mp4",
+            "k": 1,
+            "parser": 1,
+            "llm": 1,
+            "gate": 0.982,
+            "use_parser": true,
+            "hybrid": 1,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_ballet_k2_020.mp4",
+            "k": 2,
+            "parser": 2,
+            "llm": 2,
+            "gate": 0.019,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_freesbiedog_k2_030.mp4",
+            "k": 2,
+            "parser": 2,
+            "llm": 2,
+            "gate": 0.876,
+            "use_parser": true,
+            "hybrid": 2,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_skiing_k2_034.mp4",
+            "k": 2,
+            "parser": 2,
+            "llm": 2,
+            "gate": 0.894,
+            "use_parser": true,
+            "hybrid": 2,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_uav1_k2_037.mp4",
+            "k": 2,
+            "parser": 2,
+            "llm": 2,
+            "gate": 0.019,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_wingsuit_k2_039.mp4",
+            "k": 2,
+            "parser": 2,
+            "llm": 2,
+            "gate": 0.063,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_ballet_k3_040.mp4",
+            "k": 3,
+            "parser": 3,
+            "llm": 2,
+            "gate": 0.001,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips/rc_skiing_k3_053.mp4",
+            "k": 3,
+            "parser": 3,
+            "llm": 3,
+            "gate": 0.54,
+            "use_parser": true,
+            "hybrid": 3,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_yamaha_k3_058.mp4",
+            "k": 3,
+            "parser": 3,
+            "llm": 3,
+            "gate": 0.406,
+            "use_parser": false,
+            "hybrid": 3,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_yamaha_k3_059.mp4",
+            "k": 3,
+            "parser": 3,
+            "llm": 3,
+            "gate": 0.406,
+            "use_parser": false,
+            "hybrid": 3,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips_refill/rf_skiing_000.mp4",
+            "k": 2,
+            "parser": 2,
+            "llm": 2,
+            "gate": 0.236,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips_refill/rf_freesbiedog_001.mp4",
+            "k": 3,
+            "parser": 3,
+            "llm": 2,
+            "gate": 0.496,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips_refill/rf_bird1_004.mp4",
+            "k": 1,
+            "parser": 1,
+            "llm": 1,
+            "gate": 0.987,
+            "use_parser": true,
+            "hybrid": 1,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips_refill/rf_bicycle_005.mp4",
+            "k": 3,
+            "parser": 3,
+            "llm": 3,
+            "gate": 0.015,
+            "use_parser": false,
+            "hybrid": 3,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips_refill/rf_bicycle_007.mp4",
+            "k": 2,
+            "parser": 2,
+            "llm": 2,
+            "gate": 0.216,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": true
+          }
+        ]
+      },
+      "gt_drop_abs_75": {
+        "gate_auc_parser_correct": null,
+        "gate": [
+          0.0,
+          0.002,
+          0.0,
+          0.001,
+          0.016,
+          0.882,
+          0.011,
+          0.0,
+          0.0,
+          0.0,
+          0.78,
+          0.011,
+          0.011,
+          0.0,
+          0.001,
+          0.001,
+          0.002,
+          0.048
+        ],
+        "results": {
+          "thr_0.0": {
+            "acc": 0.0,
+            "correct": 0,
+            "parser_used": 18
+          },
+          "thr_0.3": {
+            "acc": 0.5,
+            "correct": 9,
+            "parser_used": 2
+          },
+          "thr_0.5": {
+            "acc": 0.5,
+            "correct": 9,
+            "parser_used": 2
+          },
+          "thr_0.7": {
+            "acc": 0.5,
+            "correct": 9,
+            "parser_used": 2
+          },
+          "thr_0.9": {
+            "acc": 0.5555555555555556,
+            "correct": 10,
+            "parser_used": 0
+          }
+        },
+        "per_clip": [
+          {
+            "file": "realcount_v1/clips/rc_bird1_k1_001.mp4",
+            "k": 1,
+            "parser": 4,
+            "llm": 2,
+            "gate": 0.0,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips/rc_boat_k1_002.mp4",
+            "k": 1,
+            "parser": 4,
+            "llm": 2,
+            "gate": 0.002,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips/rc_car1_k1_004.mp4",
+            "k": 1,
+            "parser": 4,
+            "llm": 2,
+            "gate": 0.0,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips/rc_helicopter_k1_011.mp4",
+            "k": 1,
+            "parser": 3,
+            "llm": 2,
+            "gate": 0.001,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips/rc_ballet_k2_020.mp4",
+            "k": 2,
+            "parser": 3,
+            "llm": 2,
+            "gate": 0.016,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_freesbiedog_k2_030.mp4",
+            "k": 2,
+            "parser": 3,
+            "llm": 3,
+            "gate": 0.882,
+            "use_parser": true,
+            "hybrid": 3,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips/rc_skiing_k2_034.mp4",
+            "k": 2,
+            "parser": 3,
+            "llm": 2,
+            "gate": 0.011,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_uav1_k2_037.mp4",
+            "k": 2,
+            "parser": 5,
+            "llm": 2,
+            "gate": 0.0,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_wingsuit_k2_039.mp4",
+            "k": 2,
+            "parser": 5,
+            "llm": 3,
+            "gate": 0.0,
+            "use_parser": false,
+            "hybrid": 3,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips/rc_ballet_k3_040.mp4",
+            "k": 3,
+            "parser": 5,
+            "llm": 3,
+            "gate": 0.0,
+            "use_parser": false,
+            "hybrid": 3,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_skiing_k3_053.mp4",
+            "k": 3,
+            "parser": 4,
+            "llm": 3,
+            "gate": 0.78,
+            "use_parser": true,
+            "hybrid": 4,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips/rc_yamaha_k3_058.mp4",
+            "k": 3,
+            "parser": 5,
+            "llm": 3,
+            "gate": 0.011,
+            "use_parser": false,
+            "hybrid": 3,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_yamaha_k3_059.mp4",
+            "k": 3,
+            "parser": 5,
+            "llm": 3,
+            "gate": 0.011,
+            "use_parser": false,
+            "hybrid": 3,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips_refill/rf_skiing_000.mp4",
+            "k": 2,
+            "parser": 6,
+            "llm": 3,
+            "gate": 0.0,
+            "use_parser": false,
+            "hybrid": 3,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips_refill/rf_freesbiedog_001.mp4",
+            "k": 3,
+            "parser": 5,
+            "llm": 3,
+            "gate": 0.001,
+            "use_parser": false,
+            "hybrid": 3,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips_refill/rf_bird1_004.mp4",
+            "k": 1,
+            "parser": 3,
+            "llm": 2,
+            "gate": 0.001,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips_refill/rf_bicycle_005.mp4",
+            "k": 3,
+            "parser": 5,
+            "llm": 3,
+            "gate": 0.002,
+            "use_parser": false,
+            "hybrid": 3,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips_refill/rf_bicycle_007.mp4",
+            "k": 2,
+            "parser": 3,
+            "llm": 2,
+            "gate": 0.048,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": true
+          }
+        ]
+      },
+      "gt_drop_trans_75": {
+        "gate_auc_parser_correct": 0.35294117647058826,
+        "gate": [
+          0.986,
+          0.985,
+          0.985,
+          0.985,
+          0.019,
+          0.876,
+          0.728,
+          0.019,
+          0.004,
+          0.823,
+          0.291,
+          0.001,
+          0.001,
+          0.058,
+          0.195,
+          0.987,
+          0.0,
+          0.075
+        ],
+        "results": {
+          "thr_0.0": {
+            "acc": 0.9444444444444444,
+            "correct": 17,
+            "parser_used": 18
+          },
+          "thr_0.3": {
+            "acc": 0.7777777777777778,
+            "correct": 14,
+            "parser_used": 8
+          },
+          "thr_0.5": {
+            "acc": 0.7777777777777778,
+            "correct": 14,
+            "parser_used": 8
+          },
+          "thr_0.7": {
+            "acc": 0.7777777777777778,
+            "correct": 14,
+            "parser_used": 8
+          },
+          "thr_0.9": {
+            "acc": 0.7777777777777778,
+            "correct": 14,
+            "parser_used": 5
+          }
+        },
+        "per_clip": [
+          {
+            "file": "realcount_v1/clips/rc_bird1_k1_001.mp4",
+            "k": 1,
+            "parser": 1,
+            "llm": 1,
+            "gate": 0.986,
+            "use_parser": true,
+            "hybrid": 1,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_boat_k1_002.mp4",
+            "k": 1,
+            "parser": 1,
+            "llm": 1,
+            "gate": 0.985,
+            "use_parser": true,
+            "hybrid": 1,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_car1_k1_004.mp4",
+            "k": 1,
+            "parser": 1,
+            "llm": 1,
+            "gate": 0.985,
+            "use_parser": true,
+            "hybrid": 1,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_helicopter_k1_011.mp4",
+            "k": 1,
+            "parser": 1,
+            "llm": 1,
+            "gate": 0.985,
+            "use_parser": true,
+            "hybrid": 1,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_ballet_k2_020.mp4",
+            "k": 2,
+            "parser": 2,
+            "llm": 2,
+            "gate": 0.019,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_freesbiedog_k2_030.mp4",
+            "k": 2,
+            "parser": 2,
+            "llm": 2,
+            "gate": 0.876,
+            "use_parser": true,
+            "hybrid": 2,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_skiing_k2_034.mp4",
+            "k": 2,
+            "parser": 2,
+            "llm": 2,
+            "gate": 0.728,
+            "use_parser": true,
+            "hybrid": 2,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_uav1_k2_037.mp4",
+            "k": 2,
+            "parser": 2,
+            "llm": 2,
+            "gate": 0.019,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_wingsuit_k2_039.mp4",
+            "k": 2,
+            "parser": 2,
+            "llm": 2,
+            "gate": 0.004,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_ballet_k3_040.mp4",
+            "k": 3,
+            "parser": 2,
+            "llm": 2,
+            "gate": 0.823,
+            "use_parser": true,
+            "hybrid": 2,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips/rc_skiing_k3_053.mp4",
+            "k": 3,
+            "parser": 3,
+            "llm": 3,
+            "gate": 0.291,
+            "use_parser": false,
+            "hybrid": 3,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_yamaha_k3_058.mp4",
+            "k": 3,
+            "parser": 3,
+            "llm": 2,
+            "gate": 0.001,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips/rc_yamaha_k3_059.mp4",
+            "k": 3,
+            "parser": 3,
+            "llm": 2,
+            "gate": 0.001,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips_refill/rf_skiing_000.mp4",
+            "k": 2,
+            "parser": 2,
+            "llm": 2,
+            "gate": 0.058,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips_refill/rf_freesbiedog_001.mp4",
+            "k": 3,
+            "parser": 3,
+            "llm": 3,
+            "gate": 0.195,
+            "use_parser": false,
+            "hybrid": 3,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips_refill/rf_bird1_004.mp4",
+            "k": 1,
+            "parser": 1,
+            "llm": 1,
+            "gate": 0.987,
+            "use_parser": true,
+            "hybrid": 1,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips_refill/rf_bicycle_005.mp4",
+            "k": 3,
+            "parser": 3,
+            "llm": 2,
+            "gate": 0.0,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips_refill/rf_bicycle_007.mp4",
+            "k": 2,
+            "parser": 2,
+            "llm": 2,
+            "gate": 0.075,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": true
+          }
+        ]
+      }
+    },
+    "deployed": {
+      "head": {
+        "gate_auc_parser_correct": 0.7469135802469136,
+        "gate": [
+          0.982,
+          1.0,
+          1.0,
+          0.0,
+          0.002,
+          0.876,
+          1.0,
+          0.058,
+          0.658,
+          0.0,
+          0.894,
+          0.78,
+          0.225,
+          0.0,
+          1.0,
+          0.991,
+          0.001,
+          0.502
+        ],
+        "results": {
+          "thr_0.0": {
+            "acc": 0.5,
+            "correct": 9,
+            "parser_used": 18
+          },
+          "thr_0.3": {
+            "acc": 0.7222222222222222,
+            "correct": 13,
+            "parser_used": 11
+          },
+          "thr_0.5": {
+            "acc": 0.7222222222222222,
+            "correct": 13,
+            "parser_used": 11
+          },
+          "thr_0.7": {
+            "acc": 0.7222222222222222,
+            "correct": 13,
+            "parser_used": 9
+          },
+          "thr_0.9": {
+            "acc": 0.6666666666666666,
+            "correct": 12,
+            "parser_used": 6
+          }
+        },
+        "per_clip": [
+          {
+            "file": "realcount_v1/clips/rc_bird1_k1_001.mp4",
+            "k": 1,
+            "parser": 1,
+            "llm": 1,
+            "gate": 0.982,
+            "use_parser": true,
+            "hybrid": 1,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_boat_k1_002.mp4",
+            "k": 1,
+            "parser": 1,
+            "llm": 2,
+            "gate": 1.0,
+            "use_parser": true,
+            "hybrid": 1,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_car1_k1_004.mp4",
+            "k": 1,
+            "parser": 1,
+            "llm": 1,
+            "gate": 1.0,
+            "use_parser": true,
+            "hybrid": 1,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_helicopter_k1_011.mp4",
+            "k": 1,
+            "parser": 3,
+            "llm": 2,
+            "gate": 0.0,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips/rc_ballet_k2_020.mp4",
+            "k": 2,
+            "parser": 3,
+            "llm": 2,
+            "gate": 0.002,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_freesbiedog_k2_030.mp4",
+            "k": 2,
+            "parser": 2,
+            "llm": 3,
+            "gate": 0.876,
+            "use_parser": true,
+            "hybrid": 2,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_skiing_k2_034.mp4",
+            "k": 2,
+            "parser": 1,
+            "llm": 2,
+            "gate": 1.0,
+            "use_parser": true,
+            "hybrid": 1,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips/rc_uav1_k2_037.mp4",
+            "k": 2,
+            "parser": 2,
+            "llm": 2,
+            "gate": 0.058,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_wingsuit_k2_039.mp4",
+            "k": 2,
+            "parser": 2,
+            "llm": 2,
+            "gate": 0.658,
+            "use_parser": true,
+            "hybrid": 2,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_ballet_k3_040.mp4",
+            "k": 3,
+            "parser": 5,
+            "llm": 3,
+            "gate": 0.0,
+            "use_parser": false,
+            "hybrid": 3,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_skiing_k3_053.mp4",
+            "k": 3,
+            "parser": 2,
+            "llm": 2,
+            "gate": 0.894,
+            "use_parser": true,
+            "hybrid": 2,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips/rc_yamaha_k3_058.mp4",
+            "k": 3,
+            "parser": 3,
+            "llm": 3,
+            "gate": 0.78,
+            "use_parser": true,
+            "hybrid": 3,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_yamaha_k3_059.mp4",
+            "k": 3,
+            "parser": 2,
+            "llm": 3,
+            "gate": 0.225,
+            "use_parser": false,
+            "hybrid": 3,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips_refill/rf_skiing_000.mp4",
+            "k": 2,
+            "parser": 5,
+            "llm": 3,
+            "gate": 0.0,
+            "use_parser": false,
+            "hybrid": 3,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips_refill/rf_freesbiedog_001.mp4",
+            "k": 3,
+            "parser": 1,
+            "llm": 2,
+            "gate": 1.0,
+            "use_parser": true,
+            "hybrid": 1,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips_refill/rf_bird1_004.mp4",
+            "k": 1,
+            "parser": 1,
+            "llm": 2,
+            "gate": 0.991,
+            "use_parser": true,
+            "hybrid": 1,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips_refill/rf_bicycle_005.mp4",
+            "k": 3,
+            "parser": 5,
+            "llm": 3,
+            "gate": 0.001,
+            "use_parser": false,
+            "hybrid": 3,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips_refill/rf_bicycle_007.mp4",
+            "k": 2,
+            "parser": 2,
+            "llm": 2,
+            "gate": 0.502,
+            "use_parser": true,
+            "hybrid": 2,
+            "correct": true
+          }
+        ]
+      },
+      "absbin_headedge": {
+        "gate_auc_parser_correct": 0.7222222222222222,
+        "gate": [
+          0.153,
+          1.0,
+          1.0,
+          0.001,
+          0.001,
+          0.0,
+          1.0,
+          0.002,
+          0.0,
+          0.002,
+          0.823,
+          0.682,
+          0.457,
+          0.0,
+          0.0,
+          0.153,
+          0.163,
+          0.419
+        ],
+        "results": {
+          "thr_0.0": {
+            "acc": 0.3333333333333333,
+            "correct": 6,
+            "parser_used": 18
+          },
+          "thr_0.3": {
+            "acc": 0.5555555555555556,
+            "correct": 10,
+            "parser_used": 7
+          },
+          "thr_0.5": {
+            "acc": 0.5555555555555556,
+            "correct": 10,
+            "parser_used": 5
+          },
+          "thr_0.7": {
+            "acc": 0.6111111111111112,
+            "correct": 11,
+            "parser_used": 4
+          },
+          "thr_0.9": {
+            "acc": 0.6111111111111112,
+            "correct": 11,
+            "parser_used": 3
+          }
+        },
+        "per_clip": [
+          {
+            "file": "realcount_v1/clips/rc_bird1_k1_001.mp4",
+            "k": 1,
+            "parser": 0,
+            "llm": 1,
+            "gate": 0.153,
+            "use_parser": false,
+            "hybrid": 1,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_boat_k1_002.mp4",
+            "k": 1,
+            "parser": 1,
+            "llm": 2,
+            "gate": 1.0,
+            "use_parser": true,
+            "hybrid": 1,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_car1_k1_004.mp4",
+            "k": 1,
+            "parser": 1,
+            "llm": 1,
+            "gate": 1.0,
+            "use_parser": true,
+            "hybrid": 1,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_helicopter_k1_011.mp4",
+            "k": 1,
+            "parser": 3,
+            "llm": 2,
+            "gate": 0.001,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips/rc_ballet_k2_020.mp4",
+            "k": 2,
+            "parser": 3,
+            "llm": 2,
+            "gate": 0.001,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_freesbiedog_k2_030.mp4",
+            "k": 2,
+            "parser": 4,
+            "llm": 3,
+            "gate": 0.0,
+            "use_parser": false,
+            "hybrid": 3,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips/rc_skiing_k2_034.mp4",
+            "k": 2,
+            "parser": 1,
+            "llm": 2,
+            "gate": 1.0,
+            "use_parser": true,
+            "hybrid": 1,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips/rc_uav1_k2_037.mp4",
+            "k": 2,
+            "parser": 2,
+            "llm": 2,
+            "gate": 0.002,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_wingsuit_k2_039.mp4",
+            "k": 2,
+            "parser": 5,
+            "llm": 2,
+            "gate": 0.0,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_ballet_k3_040.mp4",
+            "k": 3,
+            "parser": 3,
+            "llm": 3,
+            "gate": 0.002,
+            "use_parser": false,
+            "hybrid": 3,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_skiing_k3_053.mp4",
+            "k": 3,
+            "parser": 2,
+            "llm": 2,
+            "gate": 0.823,
+            "use_parser": true,
+            "hybrid": 2,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips/rc_yamaha_k3_058.mp4",
+            "k": 3,
+            "parser": 2,
+            "llm": 3,
+            "gate": 0.682,
+            "use_parser": true,
+            "hybrid": 2,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips/rc_yamaha_k3_059.mp4",
+            "k": 3,
+            "parser": 2,
+            "llm": 2,
+            "gate": 0.457,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips_refill/rf_skiing_000.mp4",
+            "k": 2,
+            "parser": 5,
+            "llm": 3,
+            "gate": 0.0,
+            "use_parser": false,
+            "hybrid": 3,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips_refill/rf_freesbiedog_001.mp4",
+            "k": 3,
+            "parser": 4,
+            "llm": 2,
+            "gate": 0.0,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips_refill/rf_bird1_004.mp4",
+            "k": 1,
+            "parser": 0,
+            "llm": 1,
+            "gate": 0.153,
+            "use_parser": false,
+            "hybrid": 1,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips_refill/rf_bicycle_005.mp4",
+            "k": 3,
+            "parser": 3,
+            "llm": 3,
+            "gate": 0.163,
+            "use_parser": false,
+            "hybrid": 3,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips_refill/rf_bicycle_007.mp4",
+            "k": 2,
+            "parser": 2,
+            "llm": 2,
+            "gate": 0.419,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": true
+          }
+        ]
+      },
+      "absbin_gtb": {
+        "gate_auc_parser_correct": 0.90625,
+        "gate": [
+          0.153,
+          0.069,
+          0.007,
+          0.0,
+          0.001,
+          0.0,
+          0.01,
+          0.024,
+          0.0,
+          0.001,
+          0.483,
+          0.51,
+          0.457,
+          0.002,
+          0.0,
+          0.153,
+          0.232,
+          0.822
+        ],
+        "results": {
+          "thr_0.0": {
+            "acc": 0.1111111111111111,
+            "correct": 2,
+            "parser_used": 18
+          },
+          "thr_0.3": {
+            "acc": 0.6111111111111112,
+            "correct": 11,
+            "parser_used": 4
+          },
+          "thr_0.5": {
+            "acc": 0.6666666666666666,
+            "correct": 12,
+            "parser_used": 2
+          },
+          "thr_0.7": {
+            "acc": 0.7222222222222222,
+            "correct": 13,
+            "parser_used": 1
+          },
+          "thr_0.9": {
+            "acc": 0.7222222222222222,
+            "correct": 13,
+            "parser_used": 0
+          }
+        },
+        "per_clip": [
+          {
+            "file": "realcount_v1/clips/rc_bird1_k1_001.mp4",
+            "k": 1,
+            "parser": 0,
+            "llm": 1,
+            "gate": 0.153,
+            "use_parser": false,
+            "hybrid": 1,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_boat_k1_002.mp4",
+            "k": 1,
+            "parser": 2,
+            "llm": 2,
+            "gate": 0.069,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips/rc_car1_k1_004.mp4",
+            "k": 1,
+            "parser": 2,
+            "llm": 1,
+            "gate": 0.007,
+            "use_parser": false,
+            "hybrid": 1,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_helicopter_k1_011.mp4",
+            "k": 1,
+            "parser": 4,
+            "llm": 2,
+            "gate": 0.0,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips/rc_ballet_k2_020.mp4",
+            "k": 2,
+            "parser": 3,
+            "llm": 2,
+            "gate": 0.001,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_freesbiedog_k2_030.mp4",
+            "k": 2,
+            "parser": 4,
+            "llm": 3,
+            "gate": 0.0,
+            "use_parser": false,
+            "hybrid": 3,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips/rc_skiing_k2_034.mp4",
+            "k": 2,
+            "parser": 3,
+            "llm": 2,
+            "gate": 0.01,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_uav1_k2_037.mp4",
+            "k": 2,
+            "parser": 3,
+            "llm": 2,
+            "gate": 0.024,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_wingsuit_k2_039.mp4",
+            "k": 2,
+            "parser": 5,
+            "llm": 2,
+            "gate": 0.0,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_ballet_k3_040.mp4",
+            "k": 3,
+            "parser": 4,
+            "llm": 3,
+            "gate": 0.001,
+            "use_parser": false,
+            "hybrid": 3,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_skiing_k3_053.mp4",
+            "k": 3,
+            "parser": 4,
+            "llm": 3,
+            "gate": 0.483,
+            "use_parser": false,
+            "hybrid": 3,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_yamaha_k3_058.mp4",
+            "k": 3,
+            "parser": 2,
+            "llm": 3,
+            "gate": 0.51,
+            "use_parser": true,
+            "hybrid": 2,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips/rc_yamaha_k3_059.mp4",
+            "k": 3,
+            "parser": 2,
+            "llm": 2,
+            "gate": 0.457,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips_refill/rf_skiing_000.mp4",
+            "k": 2,
+            "parser": 4,
+            "llm": 2,
+            "gate": 0.002,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips_refill/rf_freesbiedog_001.mp4",
+            "k": 3,
+            "parser": 7,
+            "llm": 2,
+            "gate": 0.0,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips_refill/rf_bird1_004.mp4",
+            "k": 1,
+            "parser": 0,
+            "llm": 1,
+            "gate": 0.153,
+            "use_parser": false,
+            "hybrid": 1,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips_refill/rf_bicycle_005.mp4",
+            "k": 3,
+            "parser": 3,
+            "llm": 3,
+            "gate": 0.232,
+            "use_parser": false,
+            "hybrid": 3,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips_refill/rf_bicycle_007.mp4",
+            "k": 2,
+            "parser": 2,
+            "llm": 2,
+            "gate": 0.822,
+            "use_parser": true,
+            "hybrid": 2,
+            "correct": true
+          }
+        ]
+      },
+      "absbin_nopipe": {
+        "gate_auc_parser_correct": 0.577922077922078,
+        "gate": [
+          0.153,
+          1.0,
+          1.0,
+          0.0,
+          0.001,
+          0.219,
+          1.0,
+          0.002,
+          0.0,
+          0.0,
+          0.597,
+          0.001,
+          0.001,
+          1.0,
+          0.0,
+          0.153,
+          0.0,
+          0.005
+        ],
+        "results": {
+          "thr_0.0": {
+            "acc": 0.3888888888888889,
+            "correct": 7,
+            "parser_used": 18
+          },
+          "thr_0.3": {
+            "acc": 0.5555555555555556,
+            "correct": 10,
+            "parser_used": 5
+          },
+          "thr_0.5": {
+            "acc": 0.5555555555555556,
+            "correct": 10,
+            "parser_used": 5
+          },
+          "thr_0.7": {
+            "acc": 0.5555555555555556,
+            "correct": 10,
+            "parser_used": 4
+          },
+          "thr_0.9": {
+            "acc": 0.5555555555555556,
+            "correct": 10,
+            "parser_used": 4
+          }
+        },
+        "per_clip": [
+          {
+            "file": "realcount_v1/clips/rc_bird1_k1_001.mp4",
+            "k": 1,
+            "parser": 0,
+            "llm": 1,
+            "gate": 0.153,
+            "use_parser": false,
+            "hybrid": 1,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_boat_k1_002.mp4",
+            "k": 1,
+            "parser": 1,
+            "llm": 2,
+            "gate": 1.0,
+            "use_parser": true,
+            "hybrid": 1,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_car1_k1_004.mp4",
+            "k": 1,
+            "parser": 1,
+            "llm": 1,
+            "gate": 1.0,
+            "use_parser": true,
+            "hybrid": 1,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_helicopter_k1_011.mp4",
+            "k": 1,
+            "parser": 4,
+            "llm": 2,
+            "gate": 0.0,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips/rc_ballet_k2_020.mp4",
+            "k": 2,
+            "parser": 3,
+            "llm": 2,
+            "gate": 0.001,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_freesbiedog_k2_030.mp4",
+            "k": 2,
+            "parser": 3,
+            "llm": 3,
+            "gate": 0.219,
+            "use_parser": false,
+            "hybrid": 3,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips/rc_skiing_k2_034.mp4",
+            "k": 2,
+            "parser": 1,
+            "llm": 2,
+            "gate": 1.0,
+            "use_parser": true,
+            "hybrid": 1,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips/rc_uav1_k2_037.mp4",
+            "k": 2,
+            "parser": 2,
+            "llm": 2,
+            "gate": 0.002,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_wingsuit_k2_039.mp4",
+            "k": 2,
+            "parser": 5,
+            "llm": 2,
+            "gate": 0.0,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_ballet_k3_040.mp4",
+            "k": 3,
+            "parser": 4,
+            "llm": 3,
+            "gate": 0.0,
+            "use_parser": false,
+            "hybrid": 3,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips/rc_skiing_k3_053.mp4",
+            "k": 3,
+            "parser": 2,
+            "llm": 2,
+            "gate": 0.597,
+            "use_parser": true,
+            "hybrid": 2,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips/rc_yamaha_k3_058.mp4",
+            "k": 3,
+            "parser": 3,
+            "llm": 2,
+            "gate": 0.001,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips/rc_yamaha_k3_059.mp4",
+            "k": 3,
+            "parser": 3,
+            "llm": 2,
+            "gate": 0.001,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips_refill/rf_skiing_000.mp4",
+            "k": 2,
+            "parser": 1,
+            "llm": 2,
+            "gate": 1.0,
+            "use_parser": true,
+            "hybrid": 1,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips_refill/rf_freesbiedog_001.mp4",
+            "k": 3,
+            "parser": 4,
+            "llm": 2,
+            "gate": 0.0,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": false
+          },
+          {
+            "file": "realcount_v1/clips_refill/rf_bird1_004.mp4",
+            "k": 1,
+            "parser": 0,
+            "llm": 1,
+            "gate": 0.153,
+            "use_parser": false,
+            "hybrid": 1,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips_refill/rf_bicycle_005.mp4",
+            "k": 3,
+            "parser": 3,
+            "llm": 3,
+            "gate": 0.0,
+            "use_parser": false,
+            "hybrid": 3,
+            "correct": true
+          },
+          {
+            "file": "realcount_v1/clips_refill/rf_bicycle_007.mp4",
+            "k": 2,
+            "parser": 2,
+            "llm": 2,
+            "gate": 0.005,
+            "use_parser": false,
+            "hybrid": 2,
+            "correct": true
+          }
+        ]
+      }
+    }
+  }
+}

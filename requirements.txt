@@ -1,0 +1,18 @@
+# Python 3.11; these are the versions used for the reported runs.
+torch==2.14.0
+torchvision==0.29.0
+transformers==5.17.0
+accelerate==1.15.0
+av==18.1.0
+numpy==2.4.6
+scipy==1.17.1
+matplotlib==3.11.2
+pillow==12.3.0
+safetensors==0.8.0
+huggingface-hub==1.32.0
+soundfile==0.14.0
+librosa==0.11.0
+tqdm==4.70.1
+regex==2026.9.10
+# Optional, for the 30B (4-bit MLX) baseline, installed in the system Python:
+# mlx-vlm

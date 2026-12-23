@@ -1,0 +1,37 @@
+{
+  "n": 18,
+  "chance": 0.3333333333333333,
+  "protocol": "slot-cap 50 + REALCOUNT head v2 for symbol arms",
+  "acc": {
+    "run11": 0.5,
+    "arm2": 0.556,
+    "oracle": 0.5,
+    "deploy": 0.444
+  },
+  "paired": {
+    "arm2_minus_run11": {
+      "mean": 0.056,
+      "ci": [
+        -0.222,
+        0.333
+      ],
+      "P(d<=0)": 0.42
+    },
+    "oracle_minus_arm2": {
+      "mean": -0.056,
+      "ci": [
+        -0.167,
+        0.0
+      ],
+      "P(d<=0)": 1.0
+    },
+    "deploy_minus_arm2": {
+      "mean": -0.111,
+      "ci": [
+        -0.278,
+        0.0
+      ],
+      "P(d<=0)": 1.0
+    }
+  }
+}

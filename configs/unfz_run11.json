@@ -1,0 +1,29 @@
+{
+ "run": "unfz_run11",
+ "recorded_args": {
+  "manifest": "data/tc_train/manifest_run11_mix.jsonl",
+  "model": "models/Qwen2.5-Omni-7B",
+  "videomae": "models/videomae-base",
+  "out": "results/unfz_run11",
+  "epochs": 1,
+  "lr": 2e-05,
+  "unfreeze_blocks": 0,
+  "pool": "grid",
+  "aux_head": true,
+  "aux_weight": 0.5,
+  "diff_channel": true,
+  "lr_fresh": 0.0005,
+  "window_s": 4.0,
+  "init_ckpt": "results/unfz_run11/ckpt_latest.pt",
+  "unfreeze_llm": 4,
+  "lr_llm": 1e-05,
+  "smoke_steps": 0,
+  "seed": 42
+ },
+ "checkpoint_meta": {
+  "step": 2249,
+  "epoch": null,
+  "manifest": null,
+  "n_rows": null
+ }
+}

@@ -1,0 +1,23 @@
+{
+  "n_clips": 16,
+  "n_valid": 16,
+  "variants": {
+    "gt": {
+      "n": 16,
+      "acc": 0.75,
+      "by_k": {
+        "1": "6/7",
+        "2": "4/6",
+        "3": "2/3"
+      },
+      "slot_acc": 1.0,
+      "boundary_f1": 1.0,
+      "absent_recall": 1.0,
+      "pred_dist": {
+        "A": 9,
+        "C": 2,
+        "B": 5
+      }
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "runs": [
+    {
+      "slot_acc": 0.6189,
+      "absent": 0.186,
+      "present": 0.899,
+      "edge": 0.424,
+      "count_run1": 7,
+      "count_run2": 9,
+      "count_edge1": 4,
+      "n_clips": 18
+    },
+    {
+      "slot_acc": 0.6044,
+      "absent": 0.237,
+      "present": 0.868,
+      "edge": 0.348,
+      "count_run1": 8,
+      "count_run2": 10,
+      "count_edge1": 5,
+      "n_clips": 18
+    },
+    {
+      "slot_acc": 0.6117,
+      "absent": 0.22,
+      "present": 0.89,
+      "edge": 0.348,
+      "count_run1": 7,
+      "count_run2": 9,
+      "count_edge1": 5,
+      "n_clips": 18
+    }
+  ],
+  "mean": {
+    "slot_acc": 0.6117,
+    "absent": 0.2143,
+    "present": 0.8857,
+    "edge": 0.3733,
+    "count_run1": 7.3333,
+    "count_run2": 9.3333,
+    "count_edge1": 4.6667,
+    "n_clips": 18.0,
+    "std_slot": 0.0059
+  }
+}

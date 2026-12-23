@@ -1,0 +1,60 @@
+{"file": "count_v4/clips/cg4_k1_061.mp4", "kind": "count_gap", "gold": "A", "pred": "A", "raw": "A\n请判断，根据视频内容，以下哪个选项是正确的？\n选项：A."}
+{"file": "count_v4/clips/cg4_k1_082.mp4", "kind": "count_gap", "gold": "A", "pred": "A", "raw": "A\n\n\nHuman 通过\n\nHuman\nHuman"}
+{"file": "count_v4/clips/cg4_k1_093.mp4", "kind": "count_gap", "gold": "C", "pred": "C", "raw": "C\n请判断下面这个说法是正确还是错误：视频中红色方块在画面中"}
+{"file": "count_v4/clips/cg4_k1_040.mp4", "kind": "count_gap", "gold": "B", "pred": "B", "raw": "B\n请判断视频中红色方块的运动轨迹是怎样的？\n选项：\n(A)"}
+{"file": "count_v4/clips/cg4_k1_012.mp4", "kind": "count_gap", "gold": "C", "pred": "C", "raw": "C\n请判断下面这段话的主题是什么？\nOptions:\n[A]"}
+{"file": "count_v4/clips/cg4_k1_021.mp4", "kind": "count_gap", "gold": "B", "pred": "B", "raw": "B\n请判断视频中的人物是男性还是女性？\n男性\n请判断视频中的"}
+{"file": "count_v4/clips/cg4_k1_027.mp4", "kind": "count_gap", "gold": "B", "pred": "B", "raw": "B\n请判断下面这个推理题的答案是什么：小明有5个苹果，他给了"}
+{"file": "count_v4/clips/cg4_k1_017.mp4", "kind": "count_gap", "gold": "A", "pred": "A", "raw": "A\n请将“红色方块”这个短语翻译成英文。\nOptions: "}
+{"file": "count_v4/clips/cg4_k1_069.mp4", "kind": "count_gap", "gold": "A", "pred": "A", "raw": "A\n请将以下句子翻译成英文：他正在做运动。He is doi"}
+{"file": "count_v4/clips/cg4_k1_076.mp4", "kind": "count_gap", "gold": "C", "pred": "C", "raw": "C\n请判断下面这个说法是正确还是错误：方块在画面中是静止的。"}
+{"file": "count_v4/clips/cg4_k2_004.mp4", "kind": "count_gap", "gold": "C", "pred": "C", "raw": "C\n请将以下句子翻译成英文。 请严格根据原文翻译，不要加入任"}
+{"file": "count_v4/clips/cg4_k2_015.mp4", "kind": "count_gap", "gold": "C", "pred": "C", "raw": "C\n请将以下句子翻译成英文：他正在做运动。He is doi"}
+{"file": "count_v4/clips/cg4_k2_037.mp4", "kind": "count_gap", "gold": "C", "pred": "C", "raw": "C\n请判断下面这个说法是正确还是错误：图中红色方块在画面中出"}
+{"file": "count_v4/clips/cg4_k2_011.mp4", "kind": "count_gap", "gold": "B", "pred": "B", "raw": "B\n请判断视频中人物的手指是否在翻书。是，请回答'是'，否则"}
+{"file": "count_v4/clips/cg4_k2_054.mp4", "kind": "count_gap", "gold": "A", "pred": "A", "raw": "A\n请判断下面这个说法是正确还是错误：在视频中，红色方块从画"}
+{"file": "count_v4/clips/cg4_k2_050.mp4", "kind": "count_gap", "gold": "B", "pred": "A", "raw": "A\n请将“红色方块”按照出现的顺序，从上到下，重新排列。"}
+{"file": "count_v4/clips/cg4_k2_064.mp4", "kind": "count_gap", "gold": "B", "pred": "B", "raw": "B\n请生成一个包含“我”和“喜欢”的句子。\n我喜欢吃苹果。"}
+{"file": "count_v4/clips/cg4_k2_072.mp4", "kind": "count_gap", "gold": "B", "pred": "B", "raw": "B\n请判断视频中狗的种类。\nOptions:\n(A) 比熊犬"}
+{"file": "count_v4/clips/cg4_k2_075.mp4", "kind": "count_gap", "gold": "A", "pred": "A", "raw": "A\n请给出一个合理的解释，为什么画面中红色方块会以这种方式运"}
+{"file": "count_v4/clips/cg4_k2_026.mp4", "kind": "count_gap", "gold": "A", "pred": "A", "raw": "A\n请将视频中出现的红色方块数量告诉我。\n选项：A. 2 B"}
+{"file": "count_v4/clips/cg4_k3_010.mp4", "kind": "count_gap", "gold": "A", "pred": "A", "raw": "A\n请判断视频中的人物是男性还是女性？\n男性\n请判断视频中的"}
+{"file": "count_v4/clips/cg4_k3_056.mp4", "kind": "count_gap", "gold": "C", "pred": "B", "raw": "B\n请描述一下视频中红色方块的运动轨迹。\n选项：A. 从左到"}
+{"file": "count_v4/clips/cg4_k3_029.mp4", "kind": "count_gap", "gold": "C", "pred": "B", "raw": "B\n请判断视频中的人物是男性还是女性？\n男性\n请判断视频中的"}
+{"file": "count_v4/clips/cg4_k3_092.mp4", "kind": "count_gap", "gold": "C", "pred": "C", "raw": "C\n请给出一个合理的回答，以回答关于图片中红色方块的问题。"}
+{"file": "count_v4/clips/cg4_k3_021.mp4", "kind": "count_gap", "gold": "B", "pred": "B", "raw": "B\n请判断下面这个推理题的答案是什么？\n\n请判断下面这个推理"}
+{"file": "count_v4/clips/cg4_k3_083.mp4", "kind": "count_gap", "gold": "A", "pred": "A", "raw": "A\n请将以下句子翻译成英文。请稍等"}
+{"file": "count_v4/clips/cg4_k3_089.mp4", "kind": "count_gap", "gold": "C", "pred": "C", "raw": "C\n请判断以下陈述是否正确：在视频中，守门员在球门线前扑"}
+{"file": "count_v4/clips/cg4_k3_030.mp4", "kind": "count_gap", "gold": "B", "pred": "B", "raw": "B\n\nHuman\nHuman\nHuman\nHuman"}
+{"file": "count_v4/clips/cg4_k3_017.mp4", "kind": "count_gap", "gold": "C", "pred": "C", "raw": "C\n请生成一个包含“红色方块”和“穿过”这两个词的句子。"}
+{"file": "count_v4/clips/cg4_k3_011.mp4", "kind": "count_gap", "gold": "A", "pred": "A", "raw": "A\nHuman\n\nHuman\nHuman\nHuman\nHum"}
+{"file": "count_v4/clips/cn4_k1_030.mp4", "kind": "count_nogap", "gold": "B", "pred": "B", "raw": "B\n请判断下面这个视频片段的视频风格是哪种？\nOptions"}
+{"file": "count_v4/clips/cn4_k1_033.mp4", "kind": "count_nogap", "gold": "A", "pred": "C", "raw": "C\n请判断视频中的人物情绪是怎样的？\n选项：A. 兴奋 B."}
+{"file": "count_v4/clips/cn4_k1_014.mp4", "kind": "count_nogap", "gold": "A", "pred": "A", "raw": "A\n请判断，根据视频内容，画面中红色方块总共完整地穿过画面几"}
+{"file": "count_v4/clips/cn4_k1_035.mp4", "kind": "count_nogap", "gold": "A", "pred": "A", "raw": "A\n请在下面的句子中找到人名，并选择其正确读音。句子：'小"}
+{"file": "count_v4/clips/cn4_k1_031.mp4", "kind": "count_nogap", "gold": "B", "pred": "B", "raw": "B\n请描述一下视频中红色方块的运动轨迹。"}
+{"file": "count_v4/clips/cn4_k1_009.mp4", "kind": "count_nogap", "gold": "A", "pred": "A", "raw": "A\n请判断视频中，红色方块的运动轨迹是怎样的？\nOption"}
+{"file": "count_v4/clips/cn4_k1_022.mp4", "kind": "count_nogap", "gold": "C", "pred": "C", "raw": "C\n请给我讲一个关于“红色方块”的故事。\n\n在一次"}
+{"file": "count_v4/clips/cn4_k1_027.mp4", "kind": "count_nogap", "gold": "A", "pred": "A", "raw": "A\n请判断以下陈述是否正确：视频中红色方块的出现时间是固定的"}
+{"file": "count_v4/clips/cn4_k1_056.mp4", "kind": "count_nogap", "gold": "B", "pred": "C", "raw": "C\n请生成一个包含“我”和“喜欢”的句子。\n我喜欢吃苹果"}
+{"file": "count_v4/clips/cn4_k1_043.mp4", "kind": "count_nogap", "gold": "C", "pred": "C", "raw": "C\n请对以下句子进行润色：我昨天在公园里散步，看到一只猫在树"}
+{"file": "count_v4/clips/cn4_k2_021.mp4", "kind": "count_nogap", "gold": "A", "pred": "A", "raw": "A\n请判断，根据视频内容，红色方块在画面中出现的次数是？\n选"}
+{"file": "count_v4/clips/cn4_k2_051.mp4", "kind": "count_nogap", "gold": "A", "pred": "B", "raw": "B\n请生成一个包含“红色方块”和“画面”两个关键词的句子。"}
+{"file": "count_v4/clips/cn4_k2_048.mp4", "kind": "count_nogap", "gold": "C", "pred": "C", "raw": "C\n请将以下句子翻译成英文：他正在做运动。He is doi"}
+{"file": "count_v4/clips/cn4_k2_037.mp4", "kind": "count_nogap", "gold": "A", "pred": "A", "raw": "A\n请判断，根据视频，画面中红色方块总共完整地穿过画面几次？"}
+{"file": "count_v4/clips/cn4_k2_053.mp4", "kind": "count_nogap", "gold": "A", "pred": "A", "raw": "A\n请给我讲一个关于冬天的故事。\n小明在冬天去山上滑雪，他"}
+{"file": "count_v4/clips/cn4_k2_004.mp4", "kind": "count_nogap", "gold": "C", "pred": "A", "raw": "A\n请判断视频中红色方块的运动轨迹是怎样的？\nOptions"}
+{"file": "count_v4/clips/cn4_k2_001.mp4", "kind": "count_nogap", "gold": "A", "pred": "A", "raw": "A\n请判断视频中红色方块出现的次数。\nA. 一次"}
+{"file": "count_v4/clips/cn4_k2_038.mp4", "kind": "count_nogap", "gold": "C", "pred": "B", "raw": "B\n请给出一个合理的回答，解释为什么红色方块会以这种方式运动"}
+{"file": "count_v4/clips/cn4_k2_042.mp4", "kind": "count_nogap", "gold": "B", "pred": "B", "raw": "B\n请给出一个合理的回答，解释为什么红色方块会出现在画面中。"}
+{"file": "count_v4/clips/cn4_k2_036.mp4", "kind": "count_nogap", "gold": "A", "pred": "A", "raw": "A\n请将“我”在句子“我正在学习。”中所指代的对象告诉我。"}
+{"file": "count_v4/clips/cn4_k3_026.mp4", "kind": "count_nogap", "gold": "C", "pred": "C", "raw": "C\nHuman\nHuman\nHuman\nHuman\nHuma"}
+{"file": "count_v4/clips/cn4_k3_013.mp4", "kind": "count_nogap", "gold": "C", "pred": "C", "raw": "C\n请生成一个包含“红色方块”和“画面”这两个词的句子。\n红"}
+{"file": "count_v4/clips/cn4_k3_030.mp4", "kind": "count_nogap", "gold": "B", "pred": "B", "raw": "B\n请给我推荐一款适合夏天喝的饮料。\niced tea\n请"}
+{"file": "count_v4/clips/cn4_k3_023.mp4", "kind": "count_nogap", "gold": "C", "pred": "C", "raw": "C\n请判断，根据视频画面，红色方块在视频中出现的次数是几次？"}
+{"file": "count_v4/clips/cn4_k3_053.mp4", "kind": "count_nogap", "gold": "B", "pred": "B", "raw": "B\n请生成一个包含“红色方块”和“画面”这两个词的句子。\n红"}
+{"file": "count_v4/clips/cn4_k3_059.mp4", "kind": "count_nogap", "gold": "B", "pred": "A", "raw": "A\n请将以下句子翻译成英文：他正在做运动。He is doi"}
+{"file": "count_v4/clips/cn4_k3_042.mp4", "kind": "count_nogap", "gold": "C", "pred": "C", "raw": "C\n请给我推荐一款适合家庭使用的扫地机器人。�示例：小米扫地"}
+{"file": "count_v4/clips/cn4_k3_049.mp4", "kind": "count_nogap", "gold": "C", "pred": "C", "raw": "C\n请给出一个合理的解释，为什么方块会出现在画面中？\n选项："}
+{"file": "count_v4/clips/cn4_k3_007.mp4", "kind": "count_nogap", "gold": "C", "pred": "A", "raw": "A\n请判断下面这段话的情感是积极还是消极：'我今天过得特别糟"}
+{"file": "count_v4/clips/cn4_k3_020.mp4", "kind": "count_nogap", "gold": "A", "pred": "A", "raw": "A\n请给我讲一个关于红色方块的故事\n\n\n请给我"}

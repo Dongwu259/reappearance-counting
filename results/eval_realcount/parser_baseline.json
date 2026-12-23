@@ -1,0 +1,281 @@
+{
+ "source": "results/eval_realcount/probes/parser_gate.json",
+ "clips": 18,
+ "conditions": {
+  "seq/gt": {
+   "n": 18,
+   "parser_correct": 18,
+   "reader_correct": 17,
+   "parser_acc": 1.0,
+   "reader_acc": 0.9444,
+   "parser_only": 1,
+   "reader_only": 0,
+   "mcnemar_p": 1.0,
+   "group": "clean"
+  },
+  "seq/gt_flip_10": {
+   "n": 18,
+   "parser_correct": 6,
+   "reader_correct": 12,
+   "parser_acc": 0.3333,
+   "reader_acc": 0.6667,
+   "parser_only": 0,
+   "reader_only": 6,
+   "mcnemar_p": 0.0312,
+   "group": "corrupted"
+  },
+  "seq/gt_flip_20": {
+   "n": 18,
+   "parser_correct": 5,
+   "reader_correct": 9,
+   "parser_acc": 0.2778,
+   "reader_acc": 0.5,
+   "parser_only": 1,
+   "reader_only": 5,
+   "mcnemar_p": 0.2188,
+   "group": "corrupted"
+  },
+  "seq/gt_flip_30": {
+   "n": 18,
+   "parser_correct": 3,
+   "reader_correct": 8,
+   "parser_acc": 0.1667,
+   "reader_acc": 0.4444,
+   "parser_only": 1,
+   "reader_only": 6,
+   "mcnemar_p": 0.125,
+   "group": "corrupted"
+  },
+  "seq/gt_flip_40": {
+   "n": 18,
+   "parser_correct": 1,
+   "reader_correct": 7,
+   "parser_acc": 0.0556,
+   "reader_acc": 0.3889,
+   "parser_only": 1,
+   "reader_only": 7,
+   "mcnemar_p": 0.0703,
+   "group": "corrupted"
+  },
+  "seq/gt_flip_50": {
+   "n": 18,
+   "parser_correct": 2,
+   "reader_correct": 9,
+   "parser_acc": 0.1111,
+   "reader_acc": 0.5,
+   "parser_only": 1,
+   "reader_only": 8,
+   "mcnemar_p": 0.0391,
+   "group": "corrupted"
+  },
+  "seq/gt_jitter_p1": {
+   "n": 18,
+   "parser_correct": 2,
+   "reader_correct": 14,
+   "parser_acc": 0.1111,
+   "reader_acc": 0.7778,
+   "parser_only": 1,
+   "reader_only": 13,
+   "mcnemar_p": 0.0018,
+   "group": "corrupted"
+  },
+  "seq/gt_jitter_m1": {
+   "n": 18,
+   "parser_correct": 7,
+   "reader_correct": 16,
+   "parser_acc": 0.3889,
+   "reader_acc": 0.8889,
+   "parser_only": 0,
+   "reader_only": 9,
+   "mcnemar_p": 0.0039,
+   "group": "corrupted"
+  },
+  "seq/gt_all_present": {
+   "n": 18,
+   "parser_correct": 0,
+   "reader_correct": 11,
+   "parser_acc": 0.0,
+   "reader_acc": 0.6111,
+   "parser_only": 0,
+   "reader_only": 11,
+   "mcnemar_p": 0.001,
+   "group": "structural"
+  },
+  "seq/gt_no_transitions": {
+   "n": 18,
+   "parser_correct": 13,
+   "reader_correct": 14,
+   "parser_acc": 0.7222,
+   "reader_acc": 0.7778,
+   "parser_only": 0,
+   "reader_only": 1,
+   "mcnemar_p": 1.0,
+   "group": "structural"
+  },
+  "seq/head": {
+   "n": 18,
+   "parser_correct": 9,
+   "reader_correct": 12,
+   "parser_acc": 0.5,
+   "reader_acc": 0.6667,
+   "parser_only": 2,
+   "reader_only": 5,
+   "mcnemar_p": 0.4531,
+   "group": "deployed"
+  },
+  "seq/head_patch_boundaries": {
+   "n": 18,
+   "parser_correct": 7,
+   "reader_correct": 12,
+   "parser_acc": 0.3889,
+   "reader_acc": 0.6667,
+   "parser_only": 1,
+   "reader_only": 6,
+   "mcnemar_p": 0.125,
+   "group": "head repair"
+  },
+  "seq/head_patch_absences": {
+   "n": 18,
+   "parser_correct": 11,
+   "reader_correct": 14,
+   "parser_acc": 0.6111,
+   "reader_acc": 0.7778,
+   "parser_only": 1,
+   "reader_only": 4,
+   "mcnemar_p": 0.375,
+   "group": "head repair"
+  },
+  "seq/head_patch_both": {
+   "n": 18,
+   "parser_correct": 14,
+   "reader_correct": 17,
+   "parser_acc": 0.7778,
+   "reader_acc": 0.9444,
+   "parser_only": 0,
+   "reader_only": 3,
+   "mcnemar_p": 0.25,
+   "group": "head repair"
+  },
+  "seq/head_gt_transitions": {
+   "n": 18,
+   "parser_correct": 2,
+   "reader_correct": 12,
+   "parser_acc": 0.1111,
+   "reader_acc": 0.6667,
+   "parser_only": 0,
+   "reader_only": 10,
+   "mcnemar_p": 0.002,
+   "group": "head repair"
+  },
+  "seq/gt_drop_abs_25": {
+   "n": 18,
+   "parser_correct": 2,
+   "reader_correct": 12,
+   "parser_acc": 0.1111,
+   "reader_acc": 0.6667,
+   "parser_only": 0,
+   "reader_only": 10,
+   "mcnemar_p": 0.002,
+   "group": "corrupted"
+  },
+  "seq/gt_drop_trans_25": {
+   "n": 18,
+   "parser_correct": 18,
+   "reader_correct": 14,
+   "parser_acc": 1.0,
+   "reader_acc": 0.7778,
+   "parser_only": 4,
+   "reader_only": 0,
+   "mcnemar_p": 0.125,
+   "group": "corrupted"
+  },
+  "seq/gt_drop_abs_50": {
+   "n": 18,
+   "parser_correct": 0,
+   "reader_correct": 11,
+   "parser_acc": 0.0,
+   "reader_acc": 0.6111,
+   "parser_only": 0,
+   "reader_only": 11,
+   "mcnemar_p": 0.001,
+   "group": "corrupted"
+  },
+  "seq/gt_drop_trans_50": {
+   "n": 18,
+   "parser_correct": 18,
+   "reader_correct": 16,
+   "parser_acc": 1.0,
+   "reader_acc": 0.8889,
+   "parser_only": 2,
+   "reader_only": 0,
+   "mcnemar_p": 0.5,
+   "group": "corrupted"
+  },
+  "seq/gt_drop_abs_75": {
+   "n": 18,
+   "parser_correct": 0,
+   "reader_correct": 10,
+   "parser_acc": 0.0,
+   "reader_acc": 0.5556,
+   "parser_only": 0,
+   "reader_only": 10,
+   "mcnemar_p": 0.002,
+   "group": "corrupted"
+  },
+  "seq/gt_drop_trans_75": {
+   "n": 18,
+   "parser_correct": 17,
+   "reader_correct": 14,
+   "parser_acc": 0.9444,
+   "reader_acc": 0.7778,
+   "parser_only": 3,
+   "reader_only": 0,
+   "mcnemar_p": 0.25,
+   "group": "corrupted"
+  },
+  "deployed/head": {
+   "n": 18,
+   "parser_correct": 9,
+   "reader_correct": 11,
+   "parser_acc": 0.5,
+   "reader_acc": 0.6111,
+   "parser_only": 3,
+   "reader_only": 5,
+   "mcnemar_p": 0.7266,
+   "group": "deployed"
+  },
+  "deployed/absbin_headedge": {
+   "n": 18,
+   "parser_correct": 6,
+   "reader_correct": 11,
+   "parser_acc": 0.3333,
+   "reader_acc": 0.6111,
+   "parser_only": 1,
+   "reader_only": 6,
+   "mcnemar_p": 0.125,
+   "group": "other"
+  },
+  "deployed/absbin_gtb": {
+   "n": 18,
+   "parser_correct": 2,
+   "reader_correct": 13,
+   "parser_acc": 0.1111,
+   "reader_acc": 0.7222,
+   "parser_only": 0,
+   "reader_only": 11,
+   "mcnemar_p": 0.001,
+   "group": "other"
+  },
+  "deployed/absbin_nopipe": {
+   "n": 18,
+   "parser_correct": 7,
+   "reader_correct": 11,
+   "parser_acc": 0.3889,
+   "reader_acc": 0.6111,
+   "parser_only": 3,
+   "reader_only": 7,
+   "mcnemar_p": 0.3438,
+   "group": "other"
+  }
+ }
+}

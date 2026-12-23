@@ -1,0 +1,61 @@
+{
+  "sweep": {
+    "absent1(基线复刻)": {
+      "slot_acc": 0.6052,
+      "absent": 0.1807,
+      "present": 0.905,
+      "edge": 0.328,
+      "count_run1": 8.6667,
+      "count_run2": 8.3333,
+      "n_clips": 18.0,
+      "std_slot": 0.008
+    },
+    "absent2": {
+      "slot_acc": 0.6165,
+      "absent": 0.226,
+      "present": 0.9167,
+      "edge": 0.2777,
+      "count_run1": 8.3333,
+      "count_run2": 10.6667,
+      "n_clips": 18.0,
+      "std_slot": 0.0053
+    },
+    "absent4": {
+      "slot_acc": 0.6076,
+      "absent": 0.22,
+      "present": 0.9123,
+      "edge": 0.2473,
+      "count_run1": 8.6667,
+      "count_run2": 9.6667,
+      "n_clips": 18.0,
+      "std_slot": 0.0132
+    },
+    "absent8": {
+      "slot_acc": 0.6141,
+      "absent": 0.2483,
+      "present": 0.908,
+      "edge": 0.2523,
+      "count_run1": 8.0,
+      "count_run2": 8.3333,
+      "n_clips": 18.0,
+      "std_slot": 0.0105
+    },
+    "inv_freq": {
+      "slot_acc": 0.5995,
+      "absent": 0.1863,
+      "present": 0.8873,
+      "edge": 0.3433,
+      "count_run1": 7.3333,
+      "count_run2": 8.6667,
+      "n_clips": 18.0,
+      "std_slot": 0.0137
+    }
+  },
+  "best": "absent8",
+  "n_train_windows": 1000,
+  "slot_dist": [
+    1113,
+    13066,
+    1821
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "n": 18,
+  "k_match": 0.556,
+  "recall_iou50": 0.189,
+  "precision_iou50": 0.163,
+  "parseable": 18
+}

@@ -1,0 +1,146 @@
+[
+ {
+  "file": "realcount_v1/clips/rc_bird1_k1_001.mp4",
+  "condition": "gt",
+  "gold": "A",
+  "pred": "C",
+  "correct": false,
+  "sec": 1.4
+ },
+ {
+  "file": "realcount_v1/clips/rc_boat_k1_002.mp4",
+  "condition": "gt",
+  "gold": "A",
+  "pred": "C",
+  "correct": false,
+  "sec": 0.7
+ },
+ {
+  "file": "realcount_v1/clips/rc_car1_k1_004.mp4",
+  "condition": "gt",
+  "gold": "B",
+  "pred": "C",
+  "correct": false,
+  "sec": 0.8
+ },
+ {
+  "file": "realcount_v1/clips/rc_helicopter_k1_011.mp4",
+  "condition": "gt",
+  "gold": "C",
+  "pred": "B",
+  "correct": false,
+  "sec": 0.9
+ },
+ {
+  "file": "realcount_v1/clips/rc_ballet_k2_020.mp4",
+  "condition": "gt",
+  "gold": "A",
+  "pred": "B",
+  "correct": false,
+  "sec": 1.0
+ },
+ {
+  "file": "realcount_v1/clips/rc_freesbiedog_k2_030.mp4",
+  "condition": "gt",
+  "gold": "B",
+  "pred": "B",
+  "correct": true,
+  "sec": 1.6
+ },
+ {
+  "file": "realcount_v1/clips/rc_skiing_k2_034.mp4",
+  "condition": "gt",
+  "gold": "A",
+  "pred": "C",
+  "correct": false,
+  "sec": 1.3
+ },
+ {
+  "file": "realcount_v1/clips/rc_uav1_k2_037.mp4",
+  "condition": "gt",
+  "gold": "A",
+  "pred": "C",
+  "correct": false,
+  "sec": 1.2
+ },
+ {
+  "file": "realcount_v1/clips/rc_wingsuit_k2_039.mp4",
+  "condition": "gt",
+  "gold": "A",
+  "pred": "C",
+  "correct": false,
+  "sec": 1.3
+ },
+ {
+  "file": "realcount_v1/clips/rc_ballet_k3_040.mp4",
+  "condition": "gt",
+  "gold": "B",
+  "pred": "B",
+  "correct": true,
+  "sec": 1.7
+ },
+ {
+  "file": "realcount_v1/clips/rc_skiing_k3_053.mp4",
+  "condition": "gt",
+  "gold": "B",
+  "pred": "B",
+  "correct": true,
+  "sec": 2.1
+ },
+ {
+  "file": "realcount_v1/clips/rc_yamaha_k3_058.mp4",
+  "condition": "gt",
+  "gold": "C",
+  "pred": "C",
+  "correct": true,
+  "sec": 1.0
+ },
+ {
+  "file": "realcount_v1/clips/rc_yamaha_k3_059.mp4",
+  "condition": "gt",
+  "gold": "A",
+  "pred": "B",
+  "correct": false,
+  "sec": 1.0
+ },
+ {
+  "file": "realcount_v1/clips_refill/rf_skiing_000.mp4",
+  "condition": "gt",
+  "gold": "B",
+  "pred": "B",
+  "correct": true,
+  "sec": 1.4
+ },
+ {
+  "file": "realcount_v1/clips_refill/rf_freesbiedog_001.mp4",
+  "condition": "gt",
+  "gold": "B",
+  "pred": "B",
+  "correct": true,
+  "sec": 1.8
+ },
+ {
+  "file": "realcount_v1/clips_refill/rf_bird1_004.mp4",
+  "condition": "gt",
+  "gold": "C",
+  "pred": "B",
+  "correct": false,
+  "sec": 0.6
+ },
+ {
+  "file": "realcount_v1/clips_refill/rf_bicycle_005.mp4",
+  "condition": "gt",
+  "gold": "B",
+  "pred": "B",
+  "correct": true,
+  "sec": 1.6
+ },
+ {
+  "file": "realcount_v1/clips_refill/rf_bicycle_007.mp4",
+  "condition": "gt",
+  "gold": "A",
+  "pred": "B",
+  "correct": false,
+  "sec": 1.1
+ }
+]

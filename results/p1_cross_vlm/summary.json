@@ -1,0 +1,35 @@
+{
+ "model": "Qwen2.5-VL-7B-Instruct",
+ "n": 18,
+ "none": {
+  "acc": 0.333,
+  "pred": {
+   "C": 8,
+   "B": 10
+  }
+ },
+ "gt_synthetic": {
+  "acc": 0.333,
+  "pred": {
+   "C": 8,
+   "B": 10
+  }
+ },
+ "gt_generic": {
+  "acc": 0.389,
+  "pred": {
+   "C": 7,
+   "B": 11
+  }
+ },
+ "shuffled": {
+  "acc": 0.389,
+  "pred": {
+   "C": 7,
+   "B": 11
+  }
+ },
+ "none_eq_gt_synthetic": 18,
+ "none_eq_gt_generic": 17,
+ "none_eq_shuffled": 17
+}

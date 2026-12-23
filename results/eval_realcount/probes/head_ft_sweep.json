@@ -1,0 +1,20 @@
+{
+  "ft2_s800_init1": {
+    "slot_acc": 0.6286,
+    "absent": 0.254,
+    "present": 0.93,
+    "edge": 0.258,
+    "count_run1": 11,
+    "count_run2": 11,
+    "n_clips": 18
+  },
+  "ft4_s600_init1": {
+    "slot_acc": 0.6214,
+    "absent": 0.246,
+    "present": 0.912,
+    "edge": 0.288,
+    "count_run1": 9,
+    "count_run2": 11,
+    "n_clips": 18
+  }
+}

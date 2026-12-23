@@ -1,0 +1,42 @@
+{
+ "run": "loc_real143",
+ "recorded_args": {
+  "manifest": "data/realcount_v1/manifest_loc_real.jsonl",
+  "model": "models/Qwen2.5-Omni-7B",
+  "videomae": "models/videomae-base",
+  "out": "results/loc_real143",
+  "epochs": 1,
+  "lr": 2e-05,
+  "unfreeze_blocks": 0,
+  "pool": "grid",
+  "aux_head": true,
+  "aux_weight": 0.5,
+  "diff_channel": true,
+  "lr_fresh": 0.0005,
+  "window_s": 4.0,
+  "init_ckpt": "results/arm2_run/ckpt_final.pt",
+  "unfreeze_llm": 0,
+  "lr_llm": 1e-05,
+  "lora_rank": 16,
+  "lora_alpha": null,
+  "lora_dropout": 0.05,
+  "lora_targets": "attn",
+  "lora_layers": 0,
+  "lr_lora": 0.0001,
+  "freeze_connector": true,
+  "save_llm_top": 4,
+  "smoke_steps": 0,
+  "event_symbols": false,
+  "symbol_flip_p": 0.1,
+  "presence_head": "results/presence_head.pt",
+  "symbols_source": "gt",
+  "no_fast_flow": false,
+  "seed": 42
+ },
+ "checkpoint_meta": {
+  "step": 143,
+  "epoch": 0,
+  "manifest": "data/realcount_v1/manifest_loc_real.jsonl",
+  "n_rows": 143
+ }
+}

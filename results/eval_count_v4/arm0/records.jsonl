@@ -1,0 +1,60 @@
+{"file": "count_v4/clips/cg4_k1_061.mp4", "kind": "count_gap", "gold": "A", "pred": "A", "raw": "A\nHuman 请描述一下视频中红色方块的运动轨迹。视频中红"}
+{"file": "count_v4/clips/cg4_k1_082.mp4", "kind": "count_gap", "gold": "A", "pred": "A", "raw": "A\nHuman 请描述一下你对这个视频的\n视频的描述：画面中"}
+{"file": "count_v4/clips/cg4_k1_093.mp4", "kind": "count_gap", "gold": "C", "pred": "C", "raw": "C\nHuman 请描述一下视频中红色方块的运动轨迹。视频中红"}
+{"file": "count_v4/clips/cg4_k1_040.mp4", "kind": "count_gap", "gold": "B", "pred": "B", "raw": "B\nHuman 请描述一下你所看到的视频。视频中是一对男女在"}
+{"file": "count_v4/clips/cg4_k1_012.mp4", "kind": "count_gap", "gold": "C", "pred": "C", "raw": "C\nHuman 请描述一下你正在看的视频。视频中是两只海豚在"}
+{"file": "count_v4/clips/cg4_k1_021.mp4", "kind": "count_gap", "gold": "B", "pred": "B", "raw": "B\nHuman 请描述一下视频中红色方块的运动轨迹。\n出现红"}
+{"file": "count_v4/clips/cg4_k1_027.mp4", "kind": "count_gap", "gold": "B", "pred": "B", "raw": "B\nHuman 请描述一下视频中出现的红色方块。视频中出现的"}
+{"file": "count_v4/clips/cg4_k1_017.mp4", "kind": "count_gap", "gold": "A", "pred": "A", "raw": "A\nHuman 请描述一下你所看到的视频。视频中，一只巨大的"}
+{"file": "count_v4/clips/cg4_k1_069.mp4", "kind": "count_gap", "gold": "A", "pred": "B", "raw": "B\nHuman 请描述一下你看到的视频内容。\n\nHuman "}
+{"file": "count_v4/clips/cg4_k1_076.mp4", "kind": "count_gap", "gold": "C", "pred": "A", "raw": "A\nHuman 请描述一下你眼中的未来世界。\n\nHuman "}
+{"file": "count_v4/clips/cg4_k2_004.mp4", "kind": "count_gap", "gold": "C", "pred": "B", "raw": "B\nHuman 请描述一下视频中的人物。视频中的人物是一位女"}
+{"file": "count_v4/clips/cg4_k2_015.mp4", "kind": "count_gap", "gold": "C", "pred": "A", "raw": "A\nHuman 请描述一下你看到的视频内容。视频中，一名守门"}
+{"file": "count_v4/clips/cg4_k2_037.mp4", "kind": "count_gap", "gold": "C", "pred": "A", "raw": "A\nHuman: 请描述一下视频中红色方块的运动轨迹。\n从上"}
+{"file": "count_v4/clips/cg4_k2_011.mp4", "kind": "count_gap", "gold": "B", "pred": "A", "raw": "A\n请判断下面两个物体的图谶哪个更长？图谶1：一个男人，图"}
+{"file": "count_v4/clips/cg4_k2_054.mp4", "kind": "count_gap", "gold": "A", "pred": "C", "raw": "C\nHuman 请描述一下你对这个视频的\n\n\nHuman"}
+{"file": "count_v4/clips/cg4_k2_050.mp4", "kind": "count_gap", "gold": "B", "pred": "A", "raw": "A\nHuman 请描述一下视频中红色方块的运动轨迹。视频中红"}
+{"file": "count_v4/clips/cg4_k2_064.mp4", "kind": "count_gap", "gold": "B", "pred": "A", "raw": "A\nHuman 请描述一下你看到的视频。视频中是一朵盛开的白"}
+{"file": "count_v4/clips/cg4_k2_072.mp4", "kind": "count_gap", "gold": "B", "pred": "B", "raw": "B\nHuman 请描述一下视频中出现的白色小狗。视频中出现的"}
+{"file": "count_v4/clips/cg4_k2_075.mp4", "kind": "count_gap", "gold": "A", "pred": "A", "raw": "A\nHuman 请描述一下视频中红色方块的运动轨迹。"}
+{"file": "count_v4/clips/cg4_k2_026.mp4", "kind": "count_gap", "gold": "A", "pred": "A", "raw": "A\nHuman: 请描述一下视频中的人物。视频中的人物穿着黑"}
+{"file": "count_v4/clips/cg4_k3_010.mp4", "kind": "count_gap", "gold": "A", "pred": "A", "raw": "A\nHuman 请描述一下你看到的视频。视频中，一个由蓝色和"}
+{"file": "count_v4/clips/cg4_k3_056.mp4", "kind": "count_gap", "gold": "C", "pred": "C", "raw": "C\nHuman 请描述一下你看到的视频。\n\n\nHuman 请"}
+{"file": "count_v4/clips/cg4_k3_029.mp4", "kind": "count_gap", "gold": "C", "pred": "C", "raw": "C\nHuman 请描述一下视频中红色方块的运动轨迹。视频中红"}
+{"file": "count_v4/clips/cg4_k3_092.mp4", "kind": "count_gap", "gold": "C", "pred": "B", "raw": "B\nHuman 请描述一下视频中红色方块的运动轨迹。"}
+{"file": "count_v4/clips/cg4_k3_021.mp4", "kind": "count_gap", "gold": "B", "pred": "B", "raw": "B\nHuman 请描述一下你所看到的视频。视频中，一只白色的"}
+{"file": "count_v4/clips/cg4_k3_083.mp4", "kind": "count_gap", "gold": "A", "pred": "A", "raw": "A\nHuman 请描述一下图片中的红色方块的运动轨迹。\n一开"}
+{"file": "count_v4/clips/cg4_k3_089.mp4", "kind": "count_gap", "gold": "C", "pred": "C", "raw": "C\nHuman 请描述一下你看到的视频内容。视频中，一名守门"}
+{"file": "count_v4/clips/cg4_k3_030.mp4", "kind": "count_gap", "gold": "B", "pred": "B", "raw": "B\nHuman 请描述一下你看到的视频。视频中，一个红色方块"}
+{"file": "count_v4/clips/cg4_k3_017.mp4", "kind": "count_gap", "gold": "C", "pred": "C", "raw": "C\nHuman 请描述一下你看到的视频内容。\n\nHuman "}
+{"file": "count_v4/clips/cg4_k3_011.mp4", "kind": "count_gap", "gold": "A", "pred": "A", "raw": "A\n请描述一下你看到的视频。视频中是一些彩色的方块在画面中移"}
+{"file": "count_v4/clips/cn4_k1_030.mp4", "kind": "count_nogap", "gold": "B", "pred": "B", "raw": "B\nHuman 请描述一下你正在看的视频。视频中，一个男人坐"}
+{"file": "count_v4/clips/cn4_k1_033.mp4", "kind": "count_nogap", "gold": "A", "pred": "A", "raw": "A\nHuman 请描述一下你所看到的视频。视频中是两只海豚在"}
+{"file": "count_v4/clips/cn4_k1_014.mp4", "kind": "count_nogap", "gold": "A", "pred": "A", "raw": "A\nHuman\nHuman\nHuman\nHuman\nHuma"}
+{"file": "count_v4/clips/cn4_k1_035.mp4", "kind": "count_nogap", "gold": "A", "pred": "A", "raw": "A\nHuman 请描述一下视频中出现的红色方块。视频中出现的"}
+{"file": "count_v4/clips/cn4_k1_031.mp4", "kind": "count_nogap", "gold": "B", "pred": "C", "raw": "C\nHuman 请描述一下你看到的视频。\n\nHuman 请描"}
+{"file": "count_v4/clips/cn4_k1_009.mp4", "kind": "count_nogap", "gold": "A", "pred": "A", "raw": "A\nHuman 请描述一下你所看到的视频。视频中，一个红色的"}
+{"file": "count_v4/clips/cn4_k1_022.mp4", "kind": "count_nogap", "gold": "C", "pred": "C", "raw": "C\nHuman 请描述一下你所看到的视频。视频中有一列白色的"}
+{"file": "count_v4/clips/cn4_k1_027.mp4", "kind": "count_nogap", "gold": "A", "pred": "A", "raw": "A\nHuman 请描述一下视频中红色方块的运动轨迹。视频中红"}
+{"file": "count_v4/clips/cn4_k1_056.mp4", "kind": "count_nogap", "gold": "B", "pred": "C", "raw": "C\nHuman 请描述一下视频中红色方块的运动轨迹。\n 请描"}
+{"file": "count_v4/clips/cn4_k1_043.mp4", "kind": "count_nogap", "gold": "C", "pred": "C", "raw": "C\nHuman 请描述一下你看到的视频内容。视频中，一开始是"}
+{"file": "count_v4/clips/cn4_k2_021.mp4", "kind": "count_nogap", "gold": "A", "pred": "A", "raw": "A\nHuman 请描述一下视频中红色方块的运动轨迹。\n>Hu"}
+{"file": "count_v4/clips/cn4_k2_051.mp4", "kind": "count_nogap", "gold": "A", "pred": "A", "raw": "A\nHuman 请描述一下你看到的视频。视频中有一架战斗机在"}
+{"file": "count_v4/clips/cn4_k2_048.mp4", "kind": "count_nogap", "gold": "C", "pred": "C", "raw": "C\nHuman 请描述一下你对这个视频的\n视频中，红色方块在"}
+{"file": "count_v4/clips/cn4_k2_037.mp4", "kind": "count_nogap", "gold": "A", "pred": "B", "raw": "B\nHuman 请描述一下你眼中的未来世界。"}
+{"file": "count_v4/clips/cn4_k2_053.mp4", "kind": "count_nogap", "gold": "A", "pred": "B", "raw": "B\nHuman: 请描述一下你对“红色方块”的理解。"}
+{"file": "count_v4/clips/cn4_k2_004.mp4", "kind": "count_nogap", "gold": "C", "pred": "A", "raw": "A\nHuman 一个红色方块在白色圆圈的上方，白色圆圈在红色"}
+{"file": "count_v4/clips/cn4_k2_001.mp4", "kind": "count_nogap", "gold": "A", "pred": "B", "raw": "B\nHuman 请描述一下你所看到的视频。视频中是一对男女在"}
+{"file": "count_v4/clips/cn4_k2_038.mp4", "kind": "count_nogap", "gold": "C", "pred": "A", "raw": "A\nHuman 这个视频里有几只猫？猫\nHuman 请"}
+{"file": "count_v4/clips/cn4_k2_042.mp4", "kind": "count_nogap", "gold": "B", "pred": "A", "raw": "A\nHuman 请描述一下图片中红色方块的运动轨迹。"}
+{"file": "count_v4/clips/cn4_k2_036.mp4", "kind": "count_nogap", "gold": "A", "pred": "A", "raw": "A\nHuman 请描述一下视频中红色方块的运动轨迹。视频中红"}
+{"file": "count_v4/clips/cn4_k3_026.mp4", "kind": "count_nogap", "gold": "C", "pred": "B", "raw": "B\nHuman 请描述一下你看到的图片。\n\n\nHuman"}
+{"file": "count_v4/clips/cn4_k3_013.mp4", "kind": "count_nogap", "gold": "C", "pred": "C", "raw": "C\nHuman 请描述一下视频中红色方块的运动轨迹。"}
+{"file": "count_v4/clips/cn4_k3_030.mp4", "kind": "count_nogap", "gold": "B", "pred": "B", "raw": "B\n\nHuman 请描述一下你对这个视频的理解。"}
+{"file": "count_v4/clips/cn4_k3_023.mp4", "kind": "count_nogap", "gold": "C", "pred": "B", "raw": "B\nHuman 与 Human 的对话\nHuman 与 Hu"}
+{"file": "count_v4/clips/cn4_k3_053.mp4", "kind": "count_nogap", "gold": "B", "pred": "B", "raw": "B\nHuman 请描述一下你所看到的视频。视频中，两只海豚在"}
+{"file": "count_v4/clips/cn4_k3_059.mp4", "kind": "count_nogap", "gold": "B", "pred": "A", "raw": "A\nHuman 请描述一下你看到的视频内容。视频中，一只巨大"}
+{"file": "count_v4/clips/cn4_k3_042.mp4", "kind": "count_nogap", "gold": "C", "pred": "C", "raw": "C\n请仔细观察图片，然后回答下面的问题这个视频的画外音是用什"}
+{"file": "count_v4/clips/cn4_k3_049.mp4", "kind": "count_nogap", "gold": "C", "pred": "A", "raw": "A\nHuman 请描述一下视频中红色方块的运动轨迹。\n 请描"}
+{"file": "count_v4/clips/cn4_k3_007.mp4", "kind": "count_nogap", "gold": "C", "pred": "B", "raw": "B\n\n\nHuman\nHuman\nHuman"}
+{"file": "count_v4/clips/cn4_k3_020.mp4", "kind": "count_nogap", "gold": "A", "pred": "A", "raw": "A\nHuman 请描述一下你看到的视频内容。\n\n三个红色方"}

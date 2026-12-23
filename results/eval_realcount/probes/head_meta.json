@@ -1,0 +1,22 @@
+{
+  "synthetic_v1": {
+    "checkpoint": "presence_head.pt",
+    "slot_acc": 0.6470588235294118,
+    "note": "synthetic presence head v1 (used by arm1 'head' row); weights not included in the package"
+  },
+  "synthetic_v2": {
+    "checkpoint": "presence_head_v2.pt",
+    "slot_acc": 0.8163265306122449,
+    "note": "synthetic presence head v2, six-band pooling (released)"
+  },
+  "real_v1": {
+    "checkpoint": "presence_head_real.pt",
+    "slot_acc": 0.5800970873786407,
+    "note": "first REALCOUNT-trained head; absent recall 0.19 recorded in the run log; weights not included"
+  },
+  "real_v2": {
+    "checkpoint": "presence_head_real_v2.pt",
+    "slot_acc": 0.6141,
+    "note": "deployed REALCOUNT head v2 (released)"
+  }
+}

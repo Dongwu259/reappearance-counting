@@ -1,0 +1,34 @@
+{
+ "run": "rsft_real_run",
+ "recorded_args": {
+  "manifest": "data/realcount_v1/manifest_train.jsonl",
+  "model": "models/Qwen2.5-Omni-7B",
+  "videomae": "models/videomae-base",
+  "out": "results/rsft_real_run",
+  "epochs": 1,
+  "lr": 2e-05,
+  "unfreeze_blocks": 0,
+  "pool": "grid",
+  "aux_head": true,
+  "aux_weight": 0.5,
+  "diff_channel": true,
+  "lr_fresh": 0.0005,
+  "window_s": 4.0,
+  "init_ckpt": "results/arm2_run/ckpt_final.pt",
+  "unfreeze_llm": 4,
+  "lr_llm": 5e-06,
+  "smoke_steps": 0,
+  "event_symbols": false,
+  "symbol_flip_p": 0.1,
+  "presence_head": "results/presence_head.pt",
+  "symbols_source": "gt",
+  "no_fast_flow": false,
+  "seed": 43
+ },
+ "checkpoint_meta": {
+  "step": 131,
+  "epoch": 0,
+  "manifest": "data/realcount_v1/manifest_train.jsonl",
+  "n_rows": 131
+ }
+}

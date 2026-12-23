@@ -1,0 +1,49 @@
+{
+  "edge_binary_ctx0": {
+    "auc": 0.578,
+    "recall": 0.258,
+    "precision": 0.233,
+    "base_rate": 0.16
+  },
+  "edge_binary_perm_ctx0": {
+    "auc": 0.392
+  },
+  "three_class_ctx0": {
+    "acc": 0.556,
+    "recall": {
+      "absent": 0.254,
+      "present": 0.798,
+      "edge": 0.258
+    },
+    "majority": 0.553
+  },
+  "edge_binary_ctx1": {
+    "auc": 0.62,
+    "recall": 0.333,
+    "precision": 0.324,
+    "base_rate": 0.16
+  },
+  "edge_binary_perm_ctx1": {
+    "auc": 0.508
+  },
+  "three_class_ctx1": {
+    "acc": 0.575,
+    "recall": {
+      "absent": 0.212,
+      "present": 0.829,
+      "edge": 0.348
+    },
+    "majority": 0.553
+  },
+  "mlp_head_ref": {
+    "variant": "absent8",
+    "slot_acc": 0.6141,
+    "absent": 0.2483,
+    "present": 0.908,
+    "edge": 0.2523,
+    "count_run1": 8.0,
+    "count_run2": 8.3333,
+    "n_clips": 18.0,
+    "std_slot": 0.0105
+  }
+}

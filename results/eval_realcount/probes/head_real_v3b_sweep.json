@@ -1,0 +1,46 @@
+{
+  "ctx1_abs8": {
+    "slot_acc": 0.5987,
+    "absent": 0.229,
+    "present": 0.873,
+    "edge": 0.313,
+    "count_run1": 7.6667,
+    "count_run2": 8.3333,
+    "count_edge1": 2.0,
+    "n_clips": 18.0,
+    "std_slot": 0.0089
+  },
+  "ctx1_abs16": {
+    "slot_acc": 0.6206,
+    "absent": 0.243,
+    "present": 0.909,
+    "edge": 0.2977,
+    "count_run1": 8.3333,
+    "count_run2": 10.0,
+    "count_edge1": 5.0,
+    "n_clips": 18.0,
+    "std_slot": 0.0075
+  },
+  "d1_abs8": {
+    "slot_acc": 0.6117,
+    "absent": 0.277,
+    "present": 0.8813,
+    "edge": 0.2777,
+    "count_run1": 6.6667,
+    "count_run2": 9.0,
+    "count_edge1": 2.6667,
+    "n_clips": 18.0,
+    "std_slot": 0.0059
+  },
+  "d1_abs16": {
+    "slot_acc": 0.6003,
+    "absent": 0.2827,
+    "present": 0.867,
+    "edge": 0.2477,
+    "count_run1": 8.6667,
+    "count_run2": 10.6667,
+    "count_edge1": 3.3333,
+    "n_clips": 18.0,
+    "std_slot": 0.0063
+  }
+}

@@ -1,0 +1,59 @@
+{
+ "protocol": "两层：1fps 条带图全查（60/60）→ 存疑者视频级盲评（3 个独立复核代理，帧级核对边界，不告知 GT）",
+ "audited": 78,
+ "accepted": 18,
+ "reject_taxonomy": {
+  "multi_instance": [
+   "rc_carchase_k1_005/006(公路多车)",
+   "rc_group3_k1_010",
+   "rc_person19_k1_015",
+   "rc_warmup_k2_038",
+   "rc_group2_k3_046",
+   "rc_person19_k3_052",
+   "rc_boat_k1_003(多船)",
+   "rc_boat_rf_008(摩托艇+船)",
+   "rc_yamaha_rf_006(两台不同摩托)",
+   "rc_ballet_rf_009/010(2-3 舞者同台)",
+   "rc_deer_k2_026/rc_deer_k3_041(双鹿不可分辨)",
+   "rc_wingsuit_k3_057(15.7s 双飞行者)"
+  ],
+  "first_person_or_onboard": [
+   "rc_f1_k1_009",
+   "rc_rollerman_k1_016",
+   "rc_tightrope_k2_035",
+   "rc_tightrope_k3_054/055"
+  ],
+  "occlusion_vs_exit_ambiguity": [
+   "rc_dog_k2_027/028(隧道=遮挡非出画,GT 计 2 观察计 1)",
+   "rc_skiing_rf_003(雪雾遮蔽)"
+  ],
+  "gt_vs_visual_mismatch": [
+   "rc_bird1_k1_000(GT=1 实测 2)",
+   "rc_freestyle_k3_044/045(GT=3 实测 2)",
+   "rc_longboard_k3_049/050/051(GT=3 实测 1/0/1)"
+  ],
+  "class_mismatch": [
+   "rc_dragon_k1_007/008(名为 dragon 实为室内猫)",
+   "rc_liverRun_k1_013/k2_033/k3_047(夜路车景非狗)",
+   "rc_following_k3_042/043(跟随汽车非骑车人)"
+  ],
+  "tiny_or_unverifiable": [
+   "rc_bird1_k1_000(极小)",
+   "rc_horseride_k1_012/k2_032",
+   "rc_parachute_k1_014",
+   "rc_uav1_k2_036(7-11px)",
+   "rc_helicopter_k2_031(结尾双机+主角不可辨)",
+   "rc_bicycle_k2_023(首段 0.05s 不可数)"
+  ],
+  "sitcom_query_ambiguity": [
+   "rc_sitcom_k1_017/018(常驻人物与进入者同为“人”)"
+  ]
+ },
+ "accepted_k": {
+  "1": 5,
+  "2": 7,
+  "3": 6
+ },
+ "sequences": 11,
+ "note": "k=3 候选系统性差：NaN 转换次数与人类可数出现期不一致（标签滞后/边缘触碰）；18 条全部通过双代理独立盲评（observed==GT）"
+}

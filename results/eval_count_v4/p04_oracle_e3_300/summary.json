@@ -1,0 +1,20 @@
+{
+  "n": 60,
+  "overall": 0.7333,
+  "by_kind": {
+    "count_gap": {
+      "acc": 0.767,
+      "n": 30
+    },
+    "count_nogap": {
+      "acc": 0.7,
+      "n": 30
+    }
+  },
+  "pred_dist": {
+    "C": 18,
+    "A": 21,
+    "B": 20,
+    "None": 1
+  }
+}

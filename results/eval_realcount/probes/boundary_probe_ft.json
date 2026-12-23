@@ -1,0 +1,18 @@
+{
+  "frozen": {
+    "variant": "frozen",
+    "auc": 0.766,
+    "recall": 0.636,
+    "precision": 0.382,
+    "base_rate": 0.16,
+    "n_slots": 412
+  },
+  "fine_tuned": {
+    "variant": "fine-tuned",
+    "auc": 0.766,
+    "recall": 0.636,
+    "precision": 0.375,
+    "base_rate": 0.16,
+    "n_slots": 412
+  }
+}
