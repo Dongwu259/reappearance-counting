@@ -22,8 +22,9 @@ If you use this package, please cite the paper:
 > Dongwu Qian. *Repairing Reappearance Counting in Video LLMs and Measuring Its
 > Dependence on Event Evidence.* arXiv:2611.09949v3, 2026.
 
-A machine-readable `CITATION.cff` is included. The archived artifact DOI is
-assigned by Zenodo for each GitHub release.
+A machine-readable `CITATION.cff` is included. Archived on Zenodo:
+[10.5281/zenodo.25562596](https://doi.org/10.5281/zenodo.25562596)
+(concept DOI: [10.5281/zenodo.25562595](https://doi.org/10.5281/zenodo.25562595)).
 
 This package contains the **data manifests, data factories, training and
 evaluation entry points, released detector heads, exact run configurations, and
@@ -368,5 +369,5 @@ The package deliberately ships the negative results too:
   no raw frames are redistributed here.
 - **Qwen2.5-Omni, VideoMAE:** governed by their upstream licences.
 
-This repository is archived on Zenodo via the GitHub release webhook. See the
-latest GitHub release for the versioned DOI.
+This repository is archived on Zenodo via the GitHub release webhook. Version
+DOI: [10.5281/zenodo.25562596](https://doi.org/10.5281/zenodo.25562596).

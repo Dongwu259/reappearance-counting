@@ -11,6 +11,7 @@ authors:
 repository-code: "https://github.com/Dongwu259/reappearance-counting"
 url: "https://arxiv.org/abs/2611.09949"
 license: "MIT"
+doi: "10.5281/zenodo.25562596"
 keywords:
   - "video LLMs"
   - "temporal perception"
